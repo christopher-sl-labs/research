@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.23443994",
+ "record": 23443995,
+ "version": "1.0.0",
+ "publication_date": "2026-10-18",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "zenodo_shifted_xi_hb_v1.0.0_2026-10-18.tar.gz.sha256",
+   "size": 112,
+   "checksum": "md5:c43f8b5dfec76cbb7695fd7def02e243",
+   "url": "https://zenodo.org/api/records/23443995/files/zenodo_shifted_xi_hb_v1.0.0_2026-10-18.tar.gz.sha256/content"
+  },
+  {
+   "key": "README.md",
+   "size": 3811,
+   "checksum": "md5:58a77bc8954624eb907154903101dccc",
+   "url": "https://zenodo.org/api/records/23443995/files/README.md/content"
+  },
+  {
+   "key": "debranges_hb.pdf",
+   "size": 157306,
+   "checksum": "md5:dd58e74038bea8841b78ba9be1be2b77",
+   "url": "https://zenodo.org/api/records/23443995/files/debranges_hb.pdf/content"
+  },
+  {
+   "key": "zenodo_shifted_xi_hb_v1.0.0_2026-10-18.tar.gz",
+   "size": 299881,
+   "checksum": "md5:c778c6ea3881ced6c80739036dea304b",
+   "url": "https://zenodo.org/api/records/23443995/files/zenodo_shifted_xi_hb_v1.0.0_2026-10-18.tar.gz/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1180,
+   "checksum": "md5:f88a9de7cc7808ace6f03459702bf739",
+   "url": "https://zenodo.org/api/records/23443995/files/LICENSE.md/content"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "concept_doi": "10.5281/zenodo.23164507",
+ "record": 23179127,
+ "version": "3.0",
+ "publication_date": "2026-10-06",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Ward, Gregory J.",
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn M."
+ ],
+ "files": [
+  {
+   "key": "real_network_bounds.pdf",
+   "size": 376801,
+   "checksum": "md5:2774b2506fce8fc43f8e3b7af31c394f",
+   "url": "https://zenodo.org/api/records/23179127/files/real_network_bounds.pdf/content"
+  },
+  {
+   "key": "real_network_bounds_reproduction_v3_2026-10-06.tar.gz.sha256",
+   "size": 120,
+   "checksum": "md5:fbffaf9f351332965d2dda4fc37506c2",
+   "url": "https://zenodo.org/api/records/23179127/files/real_network_bounds_reproduction_v3_2026-10-06.tar.gz.sha256/content"
+  },
+  {
+   "key": "real_network_bounds.tex",
+   "size": 35464,
+   "checksum": "md5:fcdc86dd375f22973dd4b8b370574f9c",
+   "url": "https://zenodo.org/api/records/23179127/files/real_network_bounds.tex/content"
+  },
+  {
+   "key": "real_network_bounds_reproduction_v3_2026-10-06.tar.gz",
+   "size": 159791464,
+   "checksum": "md5:63d283078cdff38d41265e34610e9d5a",
+   "url": "https://zenodo.org/api/records/23179127/files/real_network_bounds_reproduction_v3_2026-10-06.tar.gz/content"
+  }
+ ]
+}

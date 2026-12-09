@@ -1,0 +1,20 @@
+{
+ "concept_doi": "10.5281/zenodo.23217444",
+ "record": 23217445,
+ "version": "1.0",
+ "publication_date": "2026-10-07",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "002_Monster_Logarithm_Bounds.pdf",
+   "size": 255596,
+   "checksum": "md5:e4b9a70e8c572dc22852bfd9a660833a",
+   "url": "https://zenodo.org/api/records/23217445/files/002_Monster_Logarithm_Bounds.pdf/content"
+  }
+ ]
+}

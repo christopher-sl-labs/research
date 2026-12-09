@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.23483793",
+ "record": 23667665,
+ "version": "1.5",
+ "publication_date": "2026-10-26",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Ward, Gregory J.",
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn M."
+ ],
+ "files": [
+  {
+   "key": "vanishing-roots-v1.5.zip",
+   "size": 28102992,
+   "checksum": "md5:72790cb15837cbf921d04d116fd45886",
+   "url": "https://zenodo.org/api/records/23667665/files/vanishing-roots-v1.5.zip/content"
+  },
+  {
+   "key": "vanishing-roots-v1.5.zip.sha256",
+   "size": 91,
+   "checksum": "md5:d1daa931fd5929ebd1516096d9783c0c",
+   "url": "https://zenodo.org/api/records/23667665/files/vanishing-roots-v1.5.zip.sha256/content"
+  },
+  {
+   "key": "Minimal-vanishing-sums-of-roots-of-unity.pdf",
+   "size": 434820,
+   "checksum": "md5:02606fe2f2e34fdd5dea2a25dfb72685",
+   "url": "https://zenodo.org/api/records/23667665/files/Minimal-vanishing-sums-of-roots-of-unity.pdf/content"
+  }
+ ]
+}

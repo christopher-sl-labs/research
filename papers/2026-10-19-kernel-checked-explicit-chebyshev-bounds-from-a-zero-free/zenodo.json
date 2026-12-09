@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.23475183",
+ "record": 23475184,
+ "version": "1.0.0",
+ "publication_date": "2026-10-19",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "README.md",
+   "size": 4930,
+   "checksum": "md5:c5a1b8fbb6b74c4c4bb28cc336d5fab2",
+   "url": "https://zenodo.org/api/records/23475184/files/README.md/content"
+  },
+  {
+   "key": "psi_halfplane.pdf",
+   "size": 137305,
+   "checksum": "md5:a086fe9c18ea8b5123f8a130b4d60e78",
+   "url": "https://zenodo.org/api/records/23475184/files/psi_halfplane.pdf/content"
+  },
+  {
+   "key": "zenodo_psi_halfplane_v1.0.0_2026-10-19.tar.gz",
+   "size": 447890,
+   "checksum": "md5:d9b97108821838c39d7954efc0c1e7b7",
+   "url": "https://zenodo.org/api/records/23475184/files/zenodo_psi_halfplane_v1.0.0_2026-10-19.tar.gz/content"
+  },
+  {
+   "key": "zenodo_psi_halfplane_v1.0.0_2026-10-19.tar.gz.sha256",
+   "size": 112,
+   "checksum": "md5:07d9339fcd31c4f5ff22817df930c902",
+   "url": "https://zenodo.org/api/records/23475184/files/zenodo_psi_halfplane_v1.0.0_2026-10-19.tar.gz.sha256/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 999,
+   "checksum": "md5:5ceb0fdb56b7951acc5757843a7a0342",
+   "url": "https://zenodo.org/api/records/23475184/files/LICENSE.md/content"
+  }
+ ]
+}

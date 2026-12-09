@@ -1,0 +1,62 @@
+{
+ "concept_doi": "10.5281/zenodo.23163222",
+ "record": 23164583,
+ "version": "1.1",
+ "publication_date": "2026-10-05",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "cw1_witnesses_2026-10-05.tar.gz.sha256",
+   "size": 98,
+   "checksum": "md5:9148036e9a4dde6d2e98421d496f79ff",
+   "url": "https://zenodo.org/api/records/23164583/files/cw1_witnesses_2026-10-05.tar.gz.sha256/content"
+  },
+  {
+   "key": "external_reproduction_one_beam_2026-10-05.txt",
+   "size": 3767,
+   "checksum": "md5:57e759fb5bdb83a88bb86716c891c9a4",
+   "url": "https://zenodo.org/api/records/23164583/files/external_reproduction_one_beam_2026-10-05.txt/content"
+  },
+  {
+   "key": "hardsquare_reproduction_release_2026-10-05.tar.gz.sha256",
+   "size": 116,
+   "checksum": "md5:1d5af6137f87b7e468a94aedc5c02aa3",
+   "url": "https://zenodo.org/api/records/23164583/files/hardsquare_reproduction_release_2026-10-05.tar.gz.sha256/content"
+  },
+  {
+   "key": "hardsquare_reproduction_release_2026-10-05.tar.gz",
+   "size": 703779,
+   "checksum": "md5:745000047052b77a6fabeaf549ba8dc9",
+   "url": "https://zenodo.org/api/records/23164583/files/hardsquare_reproduction_release_2026-10-05.tar.gz/content"
+  },
+  {
+   "key": "hardsquare_connective_constant.pdf",
+   "size": 178643,
+   "checksum": "md5:7f4d34e4f7e753659e23304f43ba2200",
+   "url": "https://zenodo.org/api/records/23164583/files/hardsquare_connective_constant.pdf/content"
+  },
+  {
+   "key": "hardsquare_connective_constant_latex.zip",
+   "size": 29827,
+   "checksum": "md5:41c8c9ab2e8625a8336ac9275d14f705",
+   "url": "https://zenodo.org/api/records/23164583/files/hardsquare_connective_constant_latex.zip/content"
+  },
+  {
+   "key": "cw1_witnesses_2026-10-05.tar.gz",
+   "size": 19053,
+   "checksum": "md5:bfe3003939844252feece206aa1334ad",
+   "url": "https://zenodo.org/api/records/23164583/files/cw1_witnesses_2026-10-05.tar.gz/content"
+  },
+  {
+   "key": "CHANGELOG_v1.1.md",
+   "size": 6121,
+   "checksum": "md5:b018f530d732e2faed6e74dee2a16c34",
+   "url": "https://zenodo.org/api/records/23164583/files/CHANGELOG_v1.1.md/content"
+  }
+ ]
+}

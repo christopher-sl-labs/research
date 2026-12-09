@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24814117",
+ "record": 24814118,
+ "version": "1.0.0",
+ "publication_date": "2026-12-03",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "LICENSE.md",
+   "size": 1163,
+   "checksum": "md5:6bf615fa40b65319cbc5647f7f191e27",
+   "url": "https://zenodo.org/api/records/24814118/files/LICENSE.md/content"
+  },
+  {
+   "key": "spectral_screening.pdf",
+   "size": 80033,
+   "checksum": "md5:303e5272b45454430b5699419dab5cbf",
+   "url": "https://zenodo.org/api/records/24814118/files/spectral_screening.pdf/content"
+  },
+  {
+   "key": "README.md",
+   "size": 2813,
+   "checksum": "md5:80a8963913afba0d4032b2f85b8441b2",
+   "url": "https://zenodo.org/api/records/24814118/files/README.md/content"
+  },
+  {
+   "key": "spec_screen_v1.0.0_2026-12-03.zip",
+   "size": 241324,
+   "checksum": "md5:6b2e33e61404d99e5ec7ce5b96afd066",
+   "url": "https://zenodo.org/api/records/24814118/files/spec_screen_v1.0.0_2026-12-03.zip/content"
+  },
+  {
+   "key": "spec_screen_v1.0.0_2026-12-03.zip.sha256",
+   "size": 100,
+   "checksum": "md5:9ad57dcabd198b3870acf9506c4993b2",
+   "url": "https://zenodo.org/api/records/24814118/files/spec_screen_v1.0.0_2026-12-03.zip.sha256/content"
+  }
+ ]
+}

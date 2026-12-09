@@ -1,0 +1,26 @@
+{
+ "concept_doi": "10.5281/zenodo.23677397",
+ "record": 23677398,
+ "version": "Draft 11 (snapshot 32)",
+ "publication_date": "2026-10-26",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "ns-tg-lean-snapshot32.zip",
+   "size": 1973150,
+   "checksum": "md5:738c043e1becc43f0504b739bea80db7",
+   "url": "https://zenodo.org/api/records/23677398/files/ns-tg-lean-snapshot32.zip/content"
+  },
+  {
+   "key": "NS_TaylorGreen_Lean_paper_DRAFT11.pdf",
+   "size": 773129,
+   "checksum": "md5:67dc2366f62bd4f944485717f0ed1142",
+   "url": "https://zenodo.org/api/records/23677398/files/NS_TaylorGreen_Lean_paper_DRAFT11.pdf/content"
+  }
+ ]
+}

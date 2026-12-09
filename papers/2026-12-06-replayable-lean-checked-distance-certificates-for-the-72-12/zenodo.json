@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24947389",
+ "record": 24947390,
+ "version": "1.0.0",
+ "publication_date": "2026-12-06",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "LICENSE.md",
+   "size": 494,
+   "checksum": "md5:9b2d266587bb54e3beacafdd0a75797d",
+   "url": "https://zenodo.org/api/records/24947390/files/LICENSE.md/content"
+  },
+  {
+   "key": "bb_distance_lean.pdf",
+   "size": 63806,
+   "checksum": "md5:fd135b28df4f95c466b6b612faafeed4",
+   "url": "https://zenodo.org/api/records/24947390/files/bb_distance_lean.pdf/content"
+  },
+  {
+   "key": "bb_distance_lean_v1.0.0_2026-12-06.zip",
+   "size": 750823066,
+   "checksum": "md5:400b8c075f148a155f29deb47f5bee2f",
+   "url": "https://zenodo.org/api/records/24947390/files/bb_distance_lean_v1.0.0_2026-12-06.zip/content"
+  },
+  {
+   "key": "bb_distance_lean_v1.0.0_2026-12-06.zip.sha256",
+   "size": 105,
+   "checksum": "md5:dec1d103d3734146fe5955b945fc6936",
+   "url": "https://zenodo.org/api/records/24947390/files/bb_distance_lean_v1.0.0_2026-12-06.zip.sha256/content"
+  },
+  {
+   "key": "README.md",
+   "size": 4473,
+   "checksum": "md5:5492af247f9119b0fb2681e6d2128fec",
+   "url": "https://zenodo.org/api/records/24947390/files/README.md/content"
+  }
+ ]
+}

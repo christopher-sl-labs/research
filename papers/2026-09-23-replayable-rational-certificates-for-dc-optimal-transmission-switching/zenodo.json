@@ -1,0 +1,24 @@
+{
+ "concept_doi": "10.5281/zenodo.22920204",
+ "record": 22924989,
+ "version": null,
+ "publication_date": "2026-09-23",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Bryan, Daugherty"
+ ],
+ "files": [
+  {
+   "key": "Replayable_rational_certificates_for_DC_optimal_transmission_switching.pdf",
+   "size": 640539,
+   "checksum": "md5:8304a1fa1bcb6775dfe97ce181ade7c3",
+   "url": "https://zenodo.org/api/records/22924989/files/Replayable_rational_certificates_for_DC_optimal_transmission_switching.pdf/content"
+  },
+  {
+   "key": "ots_certificates_verification_package.zip",
+   "size": 5184130,
+   "checksum": "md5:02376362f6ecded8c229e00d94a94007",
+   "url": "https://zenodo.org/api/records/22924989/files/ots_certificates_verification_package.zip/content"
+  }
+ ]
+}

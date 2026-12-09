@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.23197034",
+ "record": 23197035,
+ "version": "1.0",
+ "publication_date": "2026-10-06",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Ward, Gregory J.",
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn M."
+ ],
+ "files": [
+  {
+   "key": "refinement-law.pdf",
+   "size": 481620,
+   "checksum": "md5:137c0fbffbf91698cb73a37dcebdc177",
+   "url": "https://zenodo.org/api/records/23197035/files/refinement-law.pdf/content"
+  },
+  {
+   "key": "refinement-law.sha256",
+   "size": 170,
+   "checksum": "md5:07e0da52e8b4ce27aac53ed2c12b0efd",
+   "url": "https://zenodo.org/api/records/23197035/files/refinement-law.sha256/content"
+  },
+  {
+   "key": "refinement-law.zip",
+   "size": 3877067,
+   "checksum": "md5:d44c8fff3c175028fcde9e03d0f9b9a0",
+   "url": "https://zenodo.org/api/records/23197035/files/refinement-law.zip/content"
+  }
+ ]
+}

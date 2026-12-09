@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.23597996",
+ "record": 23597997,
+ "version": "1.0.0",
+ "publication_date": "2026-10-23",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "ym_strong_coupling_gaps.pdf",
+   "size": 223451,
+   "checksum": "md5:28b144b92715b71f45d9926598eeacfc",
+   "url": "https://zenodo.org/api/records/23597997/files/ym_strong_coupling_gaps.pdf/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 963,
+   "checksum": "md5:585a23cbbed24ab2975944bd99c7936e",
+   "url": "https://zenodo.org/api/records/23597997/files/LICENSE.md/content"
+  },
+  {
+   "key": "README.md",
+   "size": 1742,
+   "checksum": "md5:d531b84dab1dbe2fd9a786167cceb30d",
+   "url": "https://zenodo.org/api/records/23597997/files/README.md/content"
+  },
+  {
+   "key": "zenodo_ymgap_v1.0.0_2026-10-23.zip.sha256",
+   "size": 101,
+   "checksum": "md5:5d236ce4f6a8ccaa9f4a30cd9d82fda5",
+   "url": "https://zenodo.org/api/records/23597997/files/zenodo_ymgap_v1.0.0_2026-10-23.zip.sha256/content"
+  },
+  {
+   "key": "zenodo_ymgap_v1.0.0_2026-10-23.zip",
+   "size": 1080975,
+   "checksum": "md5:629bf92911bf72a4292c292e51d66980",
+   "url": "https://zenodo.org/api/records/23597997/files/zenodo_ymgap_v1.0.0_2026-10-23.zip/content"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "concept_doi": "10.5281/zenodo.23552322",
+ "record": 23552323,
+ "version": "1.0.0",
+ "publication_date": "2026-10-22",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "LICENSE.md",
+   "size": 2741,
+   "checksum": "md5:5b1806091a56b394cd4e6832165018ae",
+   "url": "https://zenodo.org/api/records/23552323/files/LICENSE.md/content"
+  },
+  {
+   "key": "transmission_switching_certificates.pdf",
+   "size": 570218,
+   "checksum": "md5:c9a248cfc786007090e07126ec2e2425",
+   "url": "https://zenodo.org/api/records/23552323/files/transmission_switching_certificates.pdf/content"
+  },
+  {
+   "key": "README.md",
+   "size": 7905,
+   "checksum": "md5:2e10682fc418c1400e47aaa255ca8c7a",
+   "url": "https://zenodo.org/api/records/23552323/files/README.md/content"
+  },
+  {
+   "key": "RELEASE_INTEGRITY.md",
+   "size": 2404,
+   "checksum": "md5:357dec0c23099385eabc684df30a5874",
+   "url": "https://zenodo.org/api/records/23552323/files/RELEASE_INTEGRITY.md/content"
+  },
+  {
+   "key": "zenodo_ots_v1.0.0_2026-10-22.tar.gz",
+   "size": 1163661949,
+   "checksum": "md5:1cfbe5251d5a5a6219e4f232d0007a21",
+   "url": "https://zenodo.org/api/records/23552323/files/zenodo_ots_v1.0.0_2026-10-22.tar.gz/content"
+  },
+  {
+   "key": "zenodo_ots_v1.0.0_2026-10-22.tar.gz.sha256",
+   "size": 102,
+   "checksum": "md5:06b97def534fe8c99ae4b869369f3304",
+   "url": "https://zenodo.org/api/records/23552323/files/zenodo_ots_v1.0.0_2026-10-22.tar.gz.sha256/content"
+  }
+ ]
+}

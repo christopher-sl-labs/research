@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.24590890",
+ "record": 24621015,
+ "version": "1.4",
+ "publication_date": "2026-11-28",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "dnnf_ham_lower_bounds_v1.4.pdf",
+   "size": 114891,
+   "checksum": "md5:c8d7f317f6272bfd8cba075e56485fc1",
+   "url": "https://zenodo.org/api/records/24621015/files/dnnf_ham_lower_bounds_v1.4.pdf/content"
+  },
+  {
+   "key": "dnnf-ham-bundle-v1.4.tar.gz.sha256",
+   "size": 94,
+   "checksum": "md5:a7a5c9dc3c3f8eeee61b16d9e5cd8e47",
+   "url": "https://zenodo.org/api/records/24621015/files/dnnf-ham-bundle-v1.4.tar.gz.sha256/content"
+  },
+  {
+   "key": "dnnf-ham-bundle-v1.4.tar.gz",
+   "size": 1400828939,
+   "checksum": "md5:bc5f07ce1d09a624febbf9d9ee54fc83",
+   "url": "https://zenodo.org/api/records/24621015/files/dnnf-ham-bundle-v1.4.tar.gz/content"
+  }
+ ]
+}

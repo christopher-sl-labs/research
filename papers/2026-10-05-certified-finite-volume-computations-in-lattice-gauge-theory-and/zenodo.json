@@ -1,0 +1,68 @@
+{
+ "concept_doi": "10.5281/zenodo.23163224",
+ "record": 23189411,
+ "version": "1.2",
+ "publication_date": "2026-10-06",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "lattice_certified_computations.pdf",
+   "size": 305310,
+   "checksum": "md5:e5b75a5e6f95da91a7f2ed3a9a682ce3",
+   "url": "https://zenodo.org/api/records/23189411/files/lattice_certified_computations.pdf/content"
+  },
+  {
+   "key": "lattice_qcd_section_5_4_1_code_2026-10-06.tar.gz",
+   "size": 15613,
+   "checksum": "md5:79bf3e0b552355bc537b4e43457adb0e",
+   "url": "https://zenodo.org/api/records/23189411/files/lattice_qcd_section_5_4_1_code_2026-10-06.tar.gz/content"
+  },
+  {
+   "key": "lattice_qcd_section_5_4_1_code_2026-10-06.tar.gz.sha256",
+   "size": 137,
+   "checksum": "md5:f3b5c3c4a08e0bbbfad7164af51104f2",
+   "url": "https://zenodo.org/api/records/23189411/files/lattice_qcd_section_5_4_1_code_2026-10-06.tar.gz.sha256/content"
+  },
+  {
+   "key": "CHANGELOG_v1.2.md",
+   "size": 5204,
+   "checksum": "md5:0a550351eccfa31f66fc1bb2221b01d7",
+   "url": "https://zenodo.org/api/records/23189411/files/CHANGELOG_v1.2.md/content"
+  },
+  {
+   "key": "lattice_certified_computations_latex.zip",
+   "size": 51615,
+   "checksum": "md5:153080aaca7e431871a4e1505d9d8251",
+   "url": "https://zenodo.org/api/records/23189411/files/lattice_certified_computations_latex.zip/content"
+  },
+  {
+   "key": "lattice_qcd_public_reproduction_bundle_2026-10-05.tar.gz.sha256",
+   "size": 123,
+   "checksum": "md5:b8c72d76120ee120c9fd5852934d77a6",
+   "url": "https://zenodo.org/api/records/23189411/files/lattice_qcd_public_reproduction_bundle_2026-10-05.tar.gz.sha256/content"
+  },
+  {
+   "key": "lattice_qcd_public_reproduction_bundle_2026-10-05.tar.gz",
+   "size": 1314635,
+   "checksum": "md5:d933009b8e93548d03bb6277f8f6fc45",
+   "url": "https://zenodo.org/api/records/23189411/files/lattice_qcd_public_reproduction_bundle_2026-10-05.tar.gz/content"
+  },
+  {
+   "key": "external_reproduction_one_beam_2026-10-05.txt",
+   "size": 3767,
+   "checksum": "md5:57e759fb5bdb83a88bb86716c891c9a4",
+   "url": "https://zenodo.org/api/records/23189411/files/external_reproduction_one_beam_2026-10-05.txt/content"
+  },
+  {
+   "key": "CHANGELOG_v1.1.md",
+   "size": 6121,
+   "checksum": "md5:b018f530d732e2faed6e74dee2a16c34",
+   "url": "https://zenodo.org/api/records/23189411/files/CHANGELOG_v1.1.md/content"
+  }
+ ]
+}

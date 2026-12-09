@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.23590481",
+ "record": 23590482,
+ "version": "1.0.0",
+ "publication_date": "2026-10-23",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "zenodo_acots_v1.0.0_2026-10-23.zip.sha256",
+   "size": 101,
+   "checksum": "md5:d82807c2c0f77bdf35752b4cf28e44cd",
+   "url": "https://zenodo.org/api/records/23590482/files/zenodo_acots_v1.0.0_2026-10-23.zip.sha256/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1726,
+   "checksum": "md5:d9259129a3446d740f25d42f778eb830",
+   "url": "https://zenodo.org/api/records/23590482/files/LICENSE.md/content"
+  },
+  {
+   "key": "ac_ots_certificates.pdf",
+   "size": 165710,
+   "checksum": "md5:72c4cffa5a5ec89de0c7a6af61f5efef",
+   "url": "https://zenodo.org/api/records/23590482/files/ac_ots_certificates.pdf/content"
+  },
+  {
+   "key": "zenodo_acots_v1.0.0_2026-10-23.zip",
+   "size": 9235593,
+   "checksum": "md5:2ffbc0c609f114bf9b326ae6d9020b55",
+   "url": "https://zenodo.org/api/records/23590482/files/zenodo_acots_v1.0.0_2026-10-23.zip/content"
+  },
+  {
+   "key": "README.md",
+   "size": 1936,
+   "checksum": "md5:821e2ae2fd6334208b0ac4161925f688",
+   "url": "https://zenodo.org/api/records/23590482/files/README.md/content"
+  }
+ ]
+}

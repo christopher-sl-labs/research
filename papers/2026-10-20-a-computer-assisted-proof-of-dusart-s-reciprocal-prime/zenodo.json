@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.23501708",
+ "record": 23501709,
+ "version": "1.0.0",
+ "publication_date": "2026-10-20",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "README.md",
+   "size": 7289,
+   "checksum": "md5:375726ab49a43de802ced5968a164684",
+   "url": "https://zenodo.org/api/records/23501709/files/README.md/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1729,
+   "checksum": "md5:bce60fa960befe4ccb75634e2b135b31",
+   "url": "https://zenodo.org/api/records/23501709/files/LICENSE.md/content"
+  },
+  {
+   "key": "dusart_ch.pdf",
+   "size": 241783,
+   "checksum": "md5:c0ac6db8786f449c415fca31af6c1316",
+   "url": "https://zenodo.org/api/records/23501709/files/dusart_ch.pdf/content"
+  },
+  {
+   "key": "zenodo_dusart_ch_v1.0.0_2026-10-20.tar.gz",
+   "size": 2285609,
+   "checksum": "md5:09c80cffb581620b7796c1b705e06032",
+   "url": "https://zenodo.org/api/records/23501709/files/zenodo_dusart_ch_v1.0.0_2026-10-20.tar.gz/content"
+  },
+  {
+   "key": "zenodo_dusart_ch_v1.0.0_2026-10-20.tar.gz.sha256",
+   "size": 108,
+   "checksum": "md5:4be75da6fd70b7357c6e125554cbf294",
+   "url": "https://zenodo.org/api/records/23501709/files/zenodo_dusart_ch_v1.0.0_2026-10-20.tar.gz.sha256/content"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.23424382",
+ "record": 23459046,
+ "version": "2.0.0",
+ "publication_date": "2026-10-18",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "zenodo_qrh_formal_v2.0.0_2026-10-18.tar.gz",
+   "size": 557433,
+   "checksum": "md5:eceb05f963697fd4d191461408263842",
+   "url": "https://zenodo.org/api/records/23459046/files/zenodo_qrh_formal_v2.0.0_2026-10-18.tar.gz/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 959,
+   "checksum": "md5:ad296727f4b69aa4a188c5640ae46979",
+   "url": "https://zenodo.org/api/records/23459046/files/LICENSE.md/content"
+  },
+  {
+   "key": "README.md",
+   "size": 5870,
+   "checksum": "md5:d396b439e412311a9b6fb713c4107dfe",
+   "url": "https://zenodo.org/api/records/23459046/files/README.md/content"
+  },
+  {
+   "key": "zenodo_qrh_formal_v2.0.0_2026-10-18.tar.gz.sha256",
+   "size": 109,
+   "checksum": "md5:86015dbecad77b8312069c36e45c63b1",
+   "url": "https://zenodo.org/api/records/23459046/files/zenodo_qrh_formal_v2.0.0_2026-10-18.tar.gz.sha256/content"
+  },
+  {
+   "key": "qrh_formal.pdf",
+   "size": 173865,
+   "checksum": "md5:1281d340cef95172d0382ee8e67fe9c2",
+   "url": "https://zenodo.org/api/records/23459046/files/qrh_formal.pdf/content"
+  }
+ ]
+}

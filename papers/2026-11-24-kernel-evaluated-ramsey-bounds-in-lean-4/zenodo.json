@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24505784",
+ "record": 24521277,
+ "version": "2.0.0",
+ "publication_date": "2026-11-25",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "ramsey_formal_v2.0.0_2026-11-25.zip",
+   "size": 150081,
+   "checksum": "md5:d3877097212816724a8fdddd55ef2621",
+   "url": "https://zenodo.org/api/records/24521277/files/ramsey_formal_v2.0.0_2026-11-25.zip/content"
+  },
+  {
+   "key": "ramsey_formal_v2.0.0_2026-11-25.zip.sha256",
+   "size": 102,
+   "checksum": "md5:a3b991a87301af6f436e56aaccff15aa",
+   "url": "https://zenodo.org/api/records/24521277/files/ramsey_formal_v2.0.0_2026-11-25.zip.sha256/content"
+  },
+  {
+   "key": "Kernel_Evaluated_Ramsey_Bounds_v2.pdf",
+   "size": 76158,
+   "checksum": "md5:733ec76908d525c281a10baaeb67b610",
+   "url": "https://zenodo.org/api/records/24521277/files/Kernel_Evaluated_Ramsey_Bounds_v2.pdf/content"
+  },
+  {
+   "key": "README.md",
+   "size": 3151,
+   "checksum": "md5:06352d487374b427739f15f0c460fee2",
+   "url": "https://zenodo.org/api/records/24521277/files/README.md/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1377,
+   "checksum": "md5:323eab1277a4bd19bb0ea06ca5476015",
+   "url": "https://zenodo.org/api/records/24521277/files/LICENSE.md/content"
+  }
+ ]
+}

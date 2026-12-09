@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24807546",
+ "record": 24807547,
+ "version": "1.0.0",
+ "publication_date": "2026-12-03",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "aes_certified_bounds.pdf",
+   "size": 70954,
+   "checksum": "md5:ddc99bf335b8cc678cb6cec036557e54",
+   "url": "https://zenodo.org/api/records/24807547/files/aes_certified_bounds.pdf/content"
+  },
+  {
+   "key": "README.md",
+   "size": 3633,
+   "checksum": "md5:fc832a782bb5e8d964a5162749231a4d",
+   "url": "https://zenodo.org/api/records/24807547/files/README.md/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1136,
+   "checksum": "md5:c38b385595a4e1aca5711fa81d68e3cc",
+   "url": "https://zenodo.org/api/records/24807547/files/LICENSE.md/content"
+  },
+  {
+   "key": "zenodo_aes_v1.0.0_2026-12-03.zip",
+   "size": 1184773200,
+   "checksum": "md5:13ccbc1f667a9e5f0a643d145467e1d2",
+   "url": "https://zenodo.org/api/records/24807547/files/zenodo_aes_v1.0.0_2026-12-03.zip/content"
+  },
+  {
+   "key": "zenodo_aes_v1.0.0_2026-12-03.zip.sha256",
+   "size": 99,
+   "checksum": "md5:a83088e280a159568427d712068d38e6",
+   "url": "https://zenodo.org/api/records/24807547/files/zenodo_aes_v1.0.0_2026-12-03.zip.sha256/content"
+  }
+ ]
+}

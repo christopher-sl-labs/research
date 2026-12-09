@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.23437270",
+ "record": 23437271,
+ "version": "1.0",
+ "publication_date": "2026-10-19",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Ward, Gregory J.",
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn M."
+ ],
+ "files": [
+  {
+   "key": "triangular-torus.sha256",
+   "size": 174,
+   "checksum": "md5:0080c22bf3c262132f57560353912551",
+   "url": "https://zenodo.org/api/records/23437271/files/triangular-torus.sha256/content"
+  },
+  {
+   "key": "triangular-torus.pdf",
+   "size": 278697,
+   "checksum": "md5:b9be9386b1a62edce01878f42ef9e2c9",
+   "url": "https://zenodo.org/api/records/23437271/files/triangular-torus.pdf/content"
+  },
+  {
+   "key": "triangular-torus.zip",
+   "size": 2025463,
+   "checksum": "md5:6d7030e205aa88aeffbe027bd81f5775",
+   "url": "https://zenodo.org/api/records/23437271/files/triangular-torus.zip/content"
+  }
+ ]
+}

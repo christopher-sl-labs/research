@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24452086",
+ "record": 24482742,
+ "version": "3.0.0",
+ "publication_date": "2026-11-23",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "README.md",
+   "size": 2726,
+   "checksum": "md5:a4d138d39ef1f341724a5d49adfad662",
+   "url": "https://zenodo.org/api/records/24482742/files/README.md/content"
+  },
+  {
+   "key": "DWR_formal_verification_v3.pdf",
+   "size": 82133,
+   "checksum": "md5:3a23efaa3f133e6bca84c00ca9bd23dc",
+   "url": "https://zenodo.org/api/records/24482742/files/DWR_formal_verification_v3.pdf/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1377,
+   "checksum": "md5:323eab1277a4bd19bb0ea06ca5476015",
+   "url": "https://zenodo.org/api/records/24482742/files/LICENSE.md/content"
+  },
+  {
+   "key": "dwr_formal_v3.0.0_2026-11-23.zip",
+   "size": 149487,
+   "checksum": "md5:108fd83e504f70778aa763146dd61a4a",
+   "url": "https://zenodo.org/api/records/24482742/files/dwr_formal_v3.0.0_2026-11-23.zip/content"
+  },
+  {
+   "key": "dwr_formal_v3.0.0_2026-11-23.zip.sha256",
+   "size": 99,
+   "checksum": "md5:97f2044edc91e0c4492d6c849761f2f0",
+   "url": "https://zenodo.org/api/records/24482742/files/dwr_formal_v3.0.0_2026-11-23.zip.sha256/content"
+  }
+ ]
+}

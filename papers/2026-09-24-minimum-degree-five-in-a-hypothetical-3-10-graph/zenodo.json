@@ -1,0 +1,20 @@
+{
+ "concept_doi": "10.5281/zenodo.22945441",
+ "record": 22945442,
+ "version": null,
+ "publication_date": "2026-09-24",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Daugherty, Bryan",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "Minimum_degree_five_in_a_hypothetical_3_10_graph_of_order_40.pdf",
+   "size": 525940,
+   "checksum": "md5:69ff5e301a1f6d2331103b7032f5baf1",
+   "url": "https://zenodo.org/api/records/22945442/files/Minimum_degree_five_in_a_hypothetical_3_10_graph_of_order_40.pdf/content"
+  }
+ ]
+}

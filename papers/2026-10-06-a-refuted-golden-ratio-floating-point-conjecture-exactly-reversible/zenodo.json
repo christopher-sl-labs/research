@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.23197036",
+ "record": 23197037,
+ "version": "1.0",
+ "publication_date": "2026-10-06",
+ "license": "cc-by-4.0",
+ "creators": [
+  "Ward, Gregory J.",
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn M."
+ ],
+ "files": [
+  {
+   "key": "reversible-integer.pdf",
+   "size": 448211,
+   "checksum": "md5:7c71d75f17b3955f06a0a094cedf1830",
+   "url": "https://zenodo.org/api/records/23197037/files/reversible-integer.pdf/content"
+  },
+  {
+   "key": "reversible-integer.zip",
+   "size": 637930,
+   "checksum": "md5:9a8d5e729af94eaf93e525b6dd92c548",
+   "url": "https://zenodo.org/api/records/23197037/files/reversible-integer.zip/content"
+  },
+  {
+   "key": "reversible-integer.sha256",
+   "size": 178,
+   "checksum": "md5:fe7c68fe9287fe08412829cdea4d948f",
+   "url": "https://zenodo.org/api/records/23197037/files/reversible-integer.sha256/content"
+  }
+ ]
+}

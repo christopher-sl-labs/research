@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24543149",
+ "record": 24543150,
+ "version": "1.0.0",
+ "publication_date": "2026-11-25",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "README.md",
+   "size": 4083,
+   "checksum": "md5:59fabc2c290463d72bbaa0fec87e45a8",
+   "url": "https://zenodo.org/api/records/24543150/files/README.md/content"
+  },
+  {
+   "key": "khrapchenko_formal_v1.0.0_2026-11-25.zip",
+   "size": 523352,
+   "checksum": "md5:d97ce11a661bde16474d19fb6f3b16ac",
+   "url": "https://zenodo.org/api/records/24543150/files/khrapchenko_formal_v1.0.0_2026-11-25.zip/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1377,
+   "checksum": "md5:323eab1277a4bd19bb0ea06ca5476015",
+   "url": "https://zenodo.org/api/records/24543150/files/LICENSE.md/content"
+  },
+  {
+   "key": "khrapchenko_formal_v1.0.0_2026-11-25.zip.sha256",
+   "size": 107,
+   "checksum": "md5:6b80f114228a3605d6740467d380ccfb",
+   "url": "https://zenodo.org/api/records/24543150/files/khrapchenko_formal_v1.0.0_2026-11-25.zip.sha256/content"
+  },
+  {
+   "key": "Khrapchenko_Formal_Lean4_v1.pdf",
+   "size": 150520,
+   "checksum": "md5:823e5189d8fb924bd9ba901c06125932",
+   "url": "https://zenodo.org/api/records/24543150/files/Khrapchenko_Formal_Lean4_v1.pdf/content"
+  }
+ ]
+}

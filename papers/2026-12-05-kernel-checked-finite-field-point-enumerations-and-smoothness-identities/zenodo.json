@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24882787",
+ "record": 24882788,
+ "version": "1.0.0",
+ "publication_date": "2026-12-05",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "curves_many_points_certified.pdf",
+   "size": 66274,
+   "checksum": "md5:0b06ffbef516379f6cd4c9546691607f",
+   "url": "https://zenodo.org/api/records/24882788/files/curves_many_points_certified.pdf/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 303,
+   "checksum": "md5:224e0b520afdb4a68295725c0c584722",
+   "url": "https://zenodo.org/api/records/24882788/files/LICENSE.md/content"
+  },
+  {
+   "key": "manypoints_cert_v1.0.0_2026-12-05.zip.sha256",
+   "size": 104,
+   "checksum": "md5:10c507cd5acf71b0f486b549eab151dc",
+   "url": "https://zenodo.org/api/records/24882788/files/manypoints_cert_v1.0.0_2026-12-05.zip.sha256/content"
+  },
+  {
+   "key": "manypoints_cert_v1.0.0_2026-12-05.zip",
+   "size": 87815,
+   "checksum": "md5:af99f9fcf93a399f126c4c1c1ba53138",
+   "url": "https://zenodo.org/api/records/24882788/files/manypoints_cert_v1.0.0_2026-12-05.zip/content"
+  },
+  {
+   "key": "README.md",
+   "size": 2393,
+   "checksum": "md5:6b3be9e0bccc4cc6d48f775ab332f6be",
+   "url": "https://zenodo.org/api/records/24882788/files/README.md/content"
+  }
+ ]
+}

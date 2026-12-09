@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.24545081",
+ "record": 24545082,
+ "version": "1.0.0",
+ "publication_date": "2026-11-25",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "Two_Constant_Language_Witnesses_P_in_EXPTIME_v1.pdf",
+   "size": 95560,
+   "checksum": "md5:d1942deeb78cd409a457902b3b30ed28",
+   "url": "https://zenodo.org/api/records/24545082/files/Two_Constant_Language_Witnesses_P_in_EXPTIME_v1.pdf/content"
+  },
+  {
+   "key": "README.md",
+   "size": 4233,
+   "checksum": "md5:df9a4eceedd73fbef2e17304ca4cd93f",
+   "url": "https://zenodo.org/api/records/24545082/files/README.md/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1377,
+   "checksum": "md5:323eab1277a4bd19bb0ea06ca5476015",
+   "url": "https://zenodo.org/api/records/24545082/files/LICENSE.md/content"
+  },
+  {
+   "key": "platform_witnesses_v1.0.0_2026-11-25.zip.sha256",
+   "size": 107,
+   "checksum": "md5:d0bf406100ceb7ffe059a0801086cee3",
+   "url": "https://zenodo.org/api/records/24545082/files/platform_witnesses_v1.0.0_2026-11-25.zip.sha256/content"
+  },
+  {
+   "key": "platform_witnesses_v1.0.0_2026-11-25.zip",
+   "size": 147570,
+   "checksum": "md5:07823a0e13f2abfb17422d8e12147301",
+   "url": "https://zenodo.org/api/records/24545082/files/platform_witnesses_v1.0.0_2026-11-25.zip/content"
+  }
+ ]
+}

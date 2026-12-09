@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.23381093",
+ "record": 23381094,
+ "version": "1.0.0",
+ "publication_date": "2026-10-14",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "README.md",
+   "size": 4335,
+   "checksum": "md5:d28da9fa44c1ec6caa3aaa6c269b7f1c",
+   "url": "https://zenodo.org/api/records/23381094/files/README.md/content"
+  },
+  {
+   "key": "zenodo_hubbard_v1.0.0_2026-10-14.tar.gz",
+   "size": 26127404,
+   "checksum": "md5:32c6999556ee77959832ac8ce5184a0c",
+   "url": "https://zenodo.org/api/records/23381094/files/zenodo_hubbard_v1.0.0_2026-10-14.tar.gz/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 881,
+   "checksum": "md5:8fd8b6b60581bbeb2aa38a9522bd4095",
+   "url": "https://zenodo.org/api/records/23381094/files/LICENSE.md/content"
+  },
+  {
+   "key": "zenodo_hubbard_v1.0.0_2026-10-14.tar.gz.sha256",
+   "size": 106,
+   "checksum": "md5:f3f2913da253f49e03f561bc9be58f82",
+   "url": "https://zenodo.org/api/records/23381094/files/zenodo_hubbard_v1.0.0_2026-10-14.tar.gz.sha256/content"
+  },
+  {
+   "key": "hubbard_certified_ground_states.pdf",
+   "size": 742024,
+   "checksum": "md5:d67631d6ddbc8f0042f573b72f21c6d9",
+   "url": "https://zenodo.org/api/records/23381094/files/hubbard_certified_ground_states.pdf/content"
+  }
+ ]
+}
