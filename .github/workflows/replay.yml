@@ -1,0 +1,118 @@
+name: Independent replay
+
+# Re-verifies every paper on GitHub's own clean servers: downloads each bundle from Zenodo, checks every file against the
+# published checksum, runs the bundle's replay (capped at 100 minutes), and publishes the outcome in STATUS.md.
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # weekly, Monday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: replay
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      papers: ${{ steps.ls.outputs.papers }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ls
+        run: echo "papers=$(ls papers | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+
+  replay:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        paper: ${{ fromJSON(needs.list.outputs.papers) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchains
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y zsh jq unzip >/dev/null
+          python3 -m pip install -q --break-system-packages numpy scipy sympy mpmath python-flint || true
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none >/dev/null
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify and replay
+        id: run
+        run: |
+          set +e
+          start=$(date -u +%FT%TZ)
+          timeout 100m tools/verify.sh "papers/${{ matrix.paper }}" --replay > replay.log 2>&1
+          code=$?
+          end=$(date -u +%FT%TZ)
+          case $code in
+            0)   status=pass ;;
+            3)   status=checksums-only ;;
+            10)  status=checksum-fail ;;
+            20)  status=replay-fail ;;
+            124) status=timeout ;;
+            *)   status=error ;;
+          esac
+          # records that hold only the paper (no bundle) verify as checksums-only
+          if [ "$code" = 3 ] && [ "$(jq '[.files[] | select(.key | test("\\.pdf$") | not)] | length' "papers/${{ matrix.paper }}/zenodo.json")" = 0 ]; then status=paper-only; fi
+          jq -n --arg paper "${{ matrix.paper }}" --arg status "$status" --argjson code "$code" \
+            --arg start "$start" --arg end "$end" \
+            --arg runner "$ImageOS $ImageVersion" --arg cpu "$(lscpu | sed -n 's/^Model name: *//p' | head -1)" \
+            --arg kernel "$(uname -r)" --arg log "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --arg doi "$(jq -r .concept_doi papers/${{ matrix.paper }}/zenodo.json)" \
+            '{paper:$paper, doi:$doi, status:$status, exit_code:$code, started:$start, finished:$end, runner:$runner, cpu:$cpu, kernel:$kernel, run:$log}' > status.json
+          cat status.json; tail -40 replay.log
+          mkdir -p out && cp status.json "out/${{ matrix.paper }}.json" && tail -200 replay.log > "out/${{ matrix.paper }}.log"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: status-${{ matrix.paper }}
+          path: out/
+          retention-days: 90
+
+  publish:
+    needs: replay
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: status-*
+          merge-multiple: true
+      - name: Build STATUS.md
+        run: |
+          jq -s 'sort_by(.paper)' artifacts/*.json > status/replay_status.json
+          pass=$(jq '[.[] | select(.status=="pass")] | length' status/replay_status.json)
+          total=$(jq 'length' status/replay_status.json)
+          ok=$(jq '[.[] | select(.status=="pass" or .status=="checksums-only" or .status=="paper-only")] | length' status/replay_status.json)
+          color=$([ "$ok" = "$total" ] && echo brightgreen || echo yellow)
+          jq -n --arg m "$pass replayed · $ok/$total verified" --arg c "$color" '{schemaVersion:1, label:"independent replay", message:$m, color:$c}' > status/badge.json
+          {
+            echo "# Independent replay status"
+            echo
+            echo "Every paper is re-verified on a fresh GitHub-hosted Ubuntu server, outside the programme's own machines. The job downloads the bundle from Zenodo, checks every file against the published checksum, and runs the bundle's replay, capped at 100 minutes. Each row links to the public run log."
+            echo
+            echo "*Last run: $(date -u '+%F %H:%M UTC') · **$pass** of $total bundles replayed in full · $ok of $total verified (replayed, or checksums verified where there is no replay script or the record holds only the paper).*"
+            echo
+            echo "| Paper | Status | Finished (UTC) | Runner | Log |"
+            echo "|---|---|---|---|---|"
+            jq -r '.[] | "| [\(.paper)](../papers/\(.paper)/) | \({"pass":"✅ replayed","checksums-only":"☑️ checksums verified","paper-only":"📄 paper only","timeout":"⏱ over 100 min: replay locally","replay-fail":"❌ replay failed","checksum-fail":"❌ checksum mismatch","error":"⚠️ error"}[.status]) | \(.finished) | \(.runner) | [run](\(.run)) |"' status/replay_status.json
+            echo
+            echo "Statuses:"
+            echo
+            echo "- **replayed:** the bundle's own replay script ran to completion and passed."
+            echo "- **checksums verified:** every file matches its published checksum, and the record has no replay script."
+            echo "- **paper only:** the record holds only the paper."
+            echo "- **over 100 min:** the replay is longer than this public job allows. It is replayed on local hardware; see the paper's README."
+            echo "- **replay failed** or **checksum mismatch:** something needs attention."
+          } > STATUS.md
+      - name: Commit
+        run: |
+          git config user.name "Christopher"; git config user.email "labs@smartledger.solutions"
+          git add STATUS.md status/
+          git diff --cached --quiet || { git commit -q -m "Replay status $(date -u +%F)"; git push -q; }

@@ -6,6 +6,8 @@
 
 **The papers of the Christopher programme, with one-command verification against their published bundles.**
 
+[![Independent replay](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fchristopher-sl-labs%2Fresearch%2Fmain%2Fstatus%2Fbadge.json)](STATUS.md)
+
 39 preprints · September–December 2026 · Daugherty, Ward, Ryan · [Origin Neural AI](https://github.com/christopher-sl-labs), a subsidiary of [SmartLedger Solutions](https://smartledger.technology)
 
 </div>
@@ -24,6 +26,8 @@ The verification bundles stay on **Zenodo**, the canonical, DOI-backed archive. 
 For the story behind the results, see the **[profile](https://github.com/christopher-sl-labs)** and the **[research record](https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md)**.
 
 ## Verify a result
+
+Every paper is also re-verified weekly on GitHub's own clean servers, outside the programme's machines. Results, timestamps and public run logs are in **[STATUS.md](STATUS.md)**.
 
 ```bash
 git clone https://github.com/christopher-sl-labs/research && cd research
