@@ -11,7 +11,8 @@
 # (Lean 4, Rust, Python...). Bundles can be large (up to ~1.3 GB); files are cached in $VERIFY_CACHE.
 #
 # Exit codes: 0 verified (and replayed, with --replay) · 10 a file does not match its published checksum ·
-#             3 no replay script in this record (checksums verified) · 20 the replay itself failed · 2 usage
+#             3 no replay script in this record (checksums verified) · 4 replay is documented as steps (REPLAY.md)
+#             · 20 the replay itself failed · 2 usage
 set -euo pipefail
 dir="${1:?usage: tools/verify.sh papers/<folder> [--replay [--prepare]]}"; replay="${2:-}"; prepare="${3:-}"
 man="$dir/zenodo.json"; [ -f "$man" ] || { echo "no $man" >&2; exit 2; }
@@ -58,7 +59,9 @@ if [ "$prepare" = "--prepare" ] && [ -n "$rp" ]; then
   export PYTHON="$(command -v python3)"
 fi
 if [ -z "$rp" ]; then
-  echo "== no replay.sh in this record; checksums verified. See its README / REPLAY.md under $work"; exit 3
+  doc=$(find "$work" -maxdepth 4 -type f \( -name REPLAY.md -o -name README_VERIFY.md \) | head -1)
+  if [ -n "$doc" ]; then echo "== documented replay: ${doc#$work/} (checksums verified; follow its steps)"; exit 4; fi
+  echo "== no replay script in this record; checksums verified. See its README under $work"; exit 3
 fi
 echo "== running ${rp#$work/}  (see the bundle README for required toolchains)"
 # honour the script's own interpreter line (some bundles use zsh); default to bash if it has none

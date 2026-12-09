@@ -64,6 +64,7 @@ jobs:
           case $code in
             0)   status=pass ;;
             3)   status=checksums-only ;;
+            4)   status=documented-replay ;;
             10)  status=checksum-fail ;;
             20)  status=replay-fail ;;
             124) status=timeout ;;
@@ -82,7 +83,7 @@ jobs:
           cat status.json; tail -40 replay.log
           mkdir -p out && cp status.json "out/${{ matrix.paper }}.json" && grep -v -E "LIBARCHIVE|Dload|--:--" replay.log | tail -300 > "out/${{ matrix.paper }}.log"
           # keep the bundle's own replay report and failure list, if it wrote one
-          for r in $(find /tmp -maxdepth 4 \( -name REPLAY_REPORT.md -o -name failures.txt \) 2>/dev/null | head -4); do cp "$r" "out/${{ matrix.paper }}.$(basename "$r")" || true; done
+          for r in $(find /tmp -maxdepth 6 \( -name REPLAY_REPORT.md -o -name failures.txt \) 2>/dev/null | head -4); do cp "$r" "out/${{ matrix.paper }}.$(basename "$r")" || true; done
       - uses: actions/upload-artifact@v4
         with:
           name: status-${{ matrix.paper }}
@@ -107,7 +108,7 @@ jobs:
           jq -n --argjson old "$old" --argjson new "$new" '($old + $new) | group_by(.paper) | map(.[-1]) | sort_by(.paper)' > status/replay_status.json
           pass=$(jq '[.[] | select(.status=="pass")] | length' status/replay_status.json)
           total=$(jq 'length' status/replay_status.json)
-          ok=$(jq '[.[] | select(.status=="pass" or .status=="checksums-only" or .status=="paper-only")] | length' status/replay_status.json)
+          ok=$(jq '[.[] | select(.status=="pass" or .status=="checksums-only" or .status=="documented-replay" or .status=="paper-only")] | length' status/replay_status.json)
           color=$([ "$ok" = "$total" ] && echo brightgreen || echo yellow)
           jq -n --arg m "$pass replayed · $ok/$total verified" --arg c "$color" '{schemaVersion:1, label:"independent replay", message:$m, color:$c}' > status/badge.json
           {
@@ -119,12 +120,13 @@ jobs:
             echo
             echo "| Paper | Status | Finished (UTC) | Runner | Log |"
             echo "|---|---|---|---|---|"
-            jq -r '.[] | "| [\(.paper)](../papers/\(.paper)/) | \({"pass":"✅ replayed","checksums-only":"☑️ checksums verified","paper-only":"📄 paper only","timeout":"⏱ over 100 min: replay locally","needs-local-lean":"🔧 needs local Lean project","replay-fail":"❌ replay failed","checksum-fail":"❌ checksum mismatch","error":"⚠️ error"}[.status]) | \(.finished) | \(.runner) | [run](\(.run)) |"' status/replay_status.json
+            jq -r '.[] | "| [\(.paper)](../papers/\(.paper)/) | \({"pass":"✅ replayed","checksums-only":"☑️ checksums verified","documented-replay":"📘 checksums verified · documented replay","paper-only":"📄 paper only","timeout":"⏱ over 100 min: replay locally","needs-local-lean":"🔧 needs local Lean project","replay-fail":"❌ replay failed","checksum-fail":"❌ checksum mismatch","error":"⚠️ error"}[.status]) | \(.finished) | \(.runner) | [run](\(.run)) |"' status/replay_status.json
             echo
             echo "Statuses:"
             echo
             echo "- **replayed:** the bundle's own replay script ran to completion and passed."
             echo "- **checksums verified:** every file matches its published checksum, and the record has no replay script."
+            echo "- **documented replay:** every file matches; the bundle documents its replay as steps in REPLAY.md (often per-certificate checkers) rather than one script."
             echo "- **paper only:** the record holds only the paper."
             echo "- **over 100 min:** the replay is longer than this public job allows. It is replayed on local hardware; see the paper's README."
             echo "- **needs local Lean project:** the replay builds Lean files against a local Mathlib project, as its README describes; checksums are verified."
