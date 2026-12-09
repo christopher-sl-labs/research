@@ -2,7 +2,10 @@
 # Verify a paper's published bundle straight from Zenodo (the canonical, DOI-backed copy).
 #
 #   tools/verify.sh papers/<folder>            download every bundle file and check it against the published MD5
-#   tools/verify.sh papers/<folder> --replay   then extract it into a fresh directory and run the bundle's replay.sh
+#   tools/verify.sh papers/<folder> --replay   then extract it into a fresh directory and run the bundle's replay script
+#   tools/verify.sh papers/<folder> --replay --prepare
+#                                              also install the bundle's pinned Lean toolchain (sets LEAN_BIN) and its
+#                                              pinned Python requirements (sets PYTHON) before replaying
 #
 # Needs: bash, curl, jq, md5 or md5sum; for --replay, tar/unzip plus whatever toolchain the bundle's README names
 # (Lean 4, Rust, Python...). Bundles can be large (up to ~1.3 GB); files are cached in $VERIFY_CACHE.
@@ -10,7 +13,7 @@
 # Exit codes: 0 verified (and replayed, with --replay) · 10 a file does not match its published checksum ·
 #             3 no replay script in this record (checksums verified) · 20 the replay itself failed · 2 usage
 set -euo pipefail
-dir="${1:?usage: tools/verify.sh papers/<folder> [--replay]}"; replay="${2:-}"
+dir="${1:?usage: tools/verify.sh papers/<folder> [--replay [--prepare]]}"; replay="${2:-}"; prepare="${3:-}"
 man="$dir/zenodo.json"; [ -f "$man" ] || { echo "no $man" >&2; exit 2; }
 command -v jq >/dev/null || { echo "jq is required" >&2; exit 2; }
 md5of() { if command -v md5sum >/dev/null; then md5sum "$1" | cut -d' ' -f1; else md5 -q "$1"; fi; }
@@ -38,12 +41,27 @@ for f in "$cache"/*; do
     *.zip) unzip -q "$f" -d "$work" ;;
   esac
 done
-rp=$(find "$work" -maxdepth 4 -name replay.sh | head -1)
+rp=$(find "$work" -maxdepth 6 -type f \( -name replay.sh -o -name verify_all.sh -o -name run_replay.sh \) | awk -F/ '{print NF" "$0}' | sort -n | head -1 | cut -d" " -f2-)
+if [ "$prepare" = "--prepare" ] && [ -n "$rp" ]; then
+  # pinned Lean toolchain(s): install each; export LEAN_BIN when the bundle pins exactly one
+  tcs=$(find "$work" -maxdepth 6 -name lean-toolchain -exec cat {} \; | sort -u)
+  if [ -n "$tcs" ] && command -v elan >/dev/null; then
+    for t in $tcs; do echo "== installing Lean toolchain $t"; elan toolchain install "$t" >/dev/null 2>&1 || true; done
+    if [ "$(echo "$tcs" | wc -l)" -eq 1 ]; then
+      d=$(echo "$tcs" | sed 's|/|--|; s|:|---|'); export LEAN_BIN="$HOME/.elan/toolchains/$d/bin/lean"; echo "== LEAN_BIN=$LEAN_BIN"
+    fi
+  fi
+  # pinned Python requirements
+  for req in $(find "$work" -maxdepth 4 \( -name 'requirements.txt' -o -name 'producer-requirements.txt' \)); do
+    echo "== installing Python requirements from ${req#$work/}"; python3 -m pip install -q -r "$req" 2>&1 | tail -2 || true
+  done
+  export PYTHON="$(command -v python3)"
+fi
 if [ -z "$rp" ]; then
   echo "== no replay.sh in this record; checksums verified. See its README / REPLAY.md under $work"; exit 3
 fi
-echo "== running $(dirname "$rp")/replay.sh  (see the bundle README for required toolchains)"
+echo "== running ${rp#$work/}  (see the bundle README for required toolchains)"
 # honour the script's own interpreter line (some bundles use zsh); default to bash if it has none
 interp=$(head -1 "$rp" | sed -n 's/^#! *//p'); [ -n "$interp" ] || interp="/usr/bin/env bash"
-( cd "$(dirname "$rp")" && $interp ./replay.sh ) || { echo "== REPLAY FAILED"; exit 20; }
+( cd "$(dirname "$rp")" && $interp "./$(basename "$rp")" ) || { echo "== REPLAY FAILED"; exit 20; }
 echo "== REPLAY PASSED"
