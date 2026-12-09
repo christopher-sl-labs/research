@@ -136,4 +136,4 @@ jobs:
         run: |
           git config user.name "Christopher"; git config user.email "labs@smartledger.solutions"
           git add STATUS.md status/
-          git diff --cached --quiet || { git commit -q -m "Replay status $(date -u +%F)"; git push -q; }
+          git diff --cached --quiet || { git commit -q -m "Replay status $(date -u +%F)"; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((i*10)); done; }
