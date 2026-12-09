@@ -1,45 +1,173 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/christopher-sl-labs/christopher-sl-labs/main/assets/banner.jpg" alt="Christopher" width="100%">
+<img src="assets/banner.jpg" alt="The research library of the Christopher programme" width="100%">
 
 # Research
 
-**The papers of the Christopher programme, with one-command verification against their published bundles.**
+### The papers of the Christopher programme, each one checkable with a single command.
 
 [![Independent replay](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fchristopher-sl-labs%2Fresearch%2Fmain%2Fstatus%2Fbadge.json)](STATUS.md)
+![39 preprints](https://img.shields.io/badge/preprints-39-111)
+![Lean 4](https://img.shields.io/badge/kernel--checked-Lean%204-111)
+![Zenodo](https://img.shields.io/badge/archive-Zenodo%20DOIs-111)
 
-39 preprints · September–December 2026 · Daugherty, Ward, Ryan · [Origin Neural AI](https://github.com/christopher-sl-labs), a subsidiary of [SmartLedger Solutions](https://smartledger.technology)
+<table>
+<tr>
+<td align="center" width="25%"><h2>39</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>27</h2>with Lean 4<br/>kernel-checked components</td>
+<td align="center" width="25%"><h2>37</h2>with a replay<br/>or verification bundle</td>
+<td align="center" width="25%"><h2>weekly</h2>independent replay<br/>on clean servers</td>
+</tr>
+</table>
+
+**[Headline discoveries](#headline-discoveries)** · **[How they differ](#how-these-papers-differ-from-a-typical-lean-paper)** · **[Verify a result](#verify-a-result)** · **[Replay status](STATUS.md)** · **[All papers](#papers)** · **[Christopher](https://github.com/christopher-sl-labs)**
 
 </div>
 
 ---
 
-Each paper has its own folder with:
+Daugherty, Ward and Ryan wrote these papers for the programme of **[Christopher](https://github.com/christopher-sl-labs)**, the autonomous mathematical research system of Origin Neural AI, a subsidiary of [SmartLedger Solutions](https://smartledger.technology). Every result is stated exactly as strongly as its paper proves it, together with the scope the paper declares.
 
-- the PDF;
-- a README stating the result, how it is verified and the scope the paper itself declares;
-- a BibTeX entry;
-- `zenodo.json`, the manifest of its Zenodo record with the published checksum of every file.
+## Headline discoveries
 
-The verification bundles stay on **Zenodo**, the canonical, DOI-backed archive. They total about 5.7 GB, with files up to 1.3 GB. This repository fetches them on demand and checks them against the published record, so there is exactly one source of truth.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-For the story behind the results, see the **[profile](https://github.com/christopher-sl-labs)** and the **[research record](https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md)**.
+<img src="assets/area_codes.jpg" width="80" align="right" alt="">
+
+#### New quantum error-correcting codes
+Two [[336,20,12]] codes and a [[360,24,12]] code with 25% and 50% more logical qubits than the best previously reported code of the same weight and distance. Exhaustive search shows they are the only such codes in their family up to 360 qubits.
+
+**[Paper folder](papers/2026-10-14-new-distance-12-bivariate-bicycle-codes-with-20-and/)** · [DOI](https://doi.org/10.5281/zenodo.23382174)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/area_aes.jpg" width="80" align="right" alt="">
+
+#### AES, settled exactly
+The minimum differential-characteristic weight is **169** for five rounds and **217** for seven, well above the 156 and 204 implied by active S-boxes. This is in the independent-key model; it is not a statement about AES security.
+
+**[Paper folder](papers/2026-12-05-the-exact-seven-round-differential-characteristic-minimum-of-aes/)** · [DOI](https://doi.org/10.5281/zenodo.24877928)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/area_grid.jpg" width="80" align="right" alt="">
+
+#### Power grids, certified to 10⁻¹⁰
+The last 0.39% optimality gap on the IEEE 118-bus transmission-switching benchmark is closed to below **5.33×10⁻¹⁰**, with exact replay scaling to 78,478 buses.
+
+**[Paper folder](papers/2026-10-22-independently-checkable-certificates-for-connected-dc-optimal-transmission-switching/)** · [DOI](https://doi.org/10.5281/zenodo.23552322)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/area_fluid.jpg" width="80" align="right" alt="">
+
+#### Fluid flow, proved by machine
+A Lean 4 proof that 3D Navier–Stokes stays smooth for the Taylor–Green family up to **\|A\|/ν = 28.5**, against about 17.59 from earlier published work. It covers that family only.
+
+**[Paper folder](papers/2026-10-26-global-regularity-for-the-taylor-green-family-up-to/)** · [DOI](https://doi.org/10.5281/zenodo.23677397)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/area_hubbard.jpg" width="80" align="right" alt="">
+
+#### A quantum material to 23 decimals
+The ground-state energy of the half-filled 4×4 Hubbard model is enclosed to better than 10⁻²⁴. At U = 4 the certified value **excludes a previously published figure**.
+
+**[Paper folder](papers/2026-10-14-twenty-three-certified-decimals-rigorous-ground-state-energies-correlations/)** · [DOI](https://doi.org/10.5281/zenodo.23381093)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/area_numbers.jpg" width="80" align="right" alt="">
+
+#### Littlewood bounds in the Lean kernel
+For primitive real characters mod q ≥ 10¹⁰⁰, **L(1,χ) ≥ 0.0621 / log log q**, proved unconditionally in Lean 4.
+
+**[Paper folder](papers/2026-10-16-unconditional-explicit-littlewood-bounds-in-lean-4/)** · [DOI](https://doi.org/10.5281/zenodo.23424382)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/area_ramsey.jpg" width="80" align="right" alt="">
+
+#### A step on R(3,10)
+A DRAT-certified refutation shows that a hypothetical (3,10)-graph of order 40 has **no vertex of degree 4**, removing a diameter-2 hypothesis from earlier work.
+
+**[Paper folder](papers/2026-09-24-minimum-degree-five-in-a-hypothetical-3-10-graph/)** · [DOI](https://doi.org/10.5281/zenodo.22945441)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/area_circuit.jpg" width="80" align="right" alt="">
+
+#### Lower bounds in Lean 4
+Exponential DNNF size lower bounds for directed and undirected Hamiltonicity, with matching upper-bound circuits, **117 audited theorems** and 130 DRAT-certified small cases.
+
+**[Paper folder](papers/2026-11-27-machine-checked-exponential-dnnf-lower-bounds-for-directed-and/)** · [DOI](https://doi.org/10.5281/zenodo.24590890)
+
+</td>
+</tr>
+</table>
+
+<div align="center"><b><a href="https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md">The full research record: all 39 results with their verification, scope and a milestone timeline →</a></b></div>
+
+## How these papers differ from a typical Lean paper
+
+Much of the formal-methods literature formalises a theorem that is already known: the result is established, and the contribution is a machine-checked proof of it. That work matters, and a few papers here are of that kind ([Khrapchenko's bound](https://doi.org/10.5281/zenodo.24543149), [classical Ramsey bounds](https://doi.org/10.5281/zenodo.24505784)), each saying so plainly. Most of these papers do something different.
+
+| | Typical Lean formalisation | These papers |
+|---|---|---|
+| **What is new** | A machine-checked proof of a known theorem | Mostly **new results**: codes that had not been reported, exact AES minima, a closed optimality gap, sharper explicit constants, and a certified value that **excludes a published figure** |
+| **What is checked** | A Lean proof | **Five kinds of certificate**, each with its own independent checker: Lean 4 kernel proofs, DRAT/LRAT refutations, exact rational witnesses, interval enclosures and SDP dual certificates |
+| **Where the computation goes** | Usually a modest computation | **Large computations carried into the kernel**: a 57,445-module certificate closure, a 3,416-segment sieve certificate, 130 DRAT refutations alongside 117 audited theorems |
+| **What a reader can rerun** | Build the Lean project | **One script regenerates every number in the paper** from the certificates, and a rejection suite checks that tampered inputs fail (14 tamper categories in one release) |
+| **What trust is declared** | Usually the standard axioms | **The exact axiom set of every headline theorem, compared to an allowlist**, with native evaluation and external numerical inputs named wherever they are used |
+| **Who else checks it** | The Lean kernel, and reviewers once published | **Weekly independent replay on clean GitHub servers**, with public logs ([status](STATUS.md)), and an [independent audit of a third-party Lean release](https://doi.org/10.5281/zenodo.23461827) rebuilding 2,926 modules. These are preprints and have not yet been peer reviewed. |
+| **Where it applies** | Mostly pure mathematics | Pure mathematics and also **power grids, cryptanalysis, quantum error correction and lattice physics**, where formal certificates are rarely used |
+
+Concrete examples:
+
+- **Correcting the record.** The certified 4×4 Hubbard ground-state energy [excludes a published value](https://doi.org/10.5281/zenodo.23381093). On 8 PGLib-OPF cases, a [widely used solver's reported objective falls below the certified lower bound](https://doi.org/10.5281/zenodo.23592204).
+- **Discovery with proof.** The new [[336,20,12]] and [[360,24,12]] codes come with an [exhaustive classification](https://doi.org/10.5281/zenodo.23382174) showing they are the only ones in their family up to 360 qubits, not just a single example.
+- **Closing open intervals.** AES five rounds moved from [157, 169] to [exactly 169](https://doi.org/10.5281/zenodo.24838040), and the IEEE 118-bus switching gap from 0.39% to [below 5.33×10⁻¹⁰](https://doi.org/10.5281/zenodo.23552322).
+- **Formal proofs past the published range.** [Taylor–Green regularity](https://doi.org/10.5281/zenodo.23677397) is proved in Lean up to \|A\|/ν = 28.5, against about 17.59 from earlier published work.
+
 
 ## Verify a result
 
-Every paper is also re-verified weekly on GitHub's own clean servers, outside the programme's machines. Results, timestamps and public run logs are in **[STATUS.md](STATUS.md)**.
+Each paper folder contains:
+
+- the PDF;
+- a README with the result, how it is verified and its stated scope;
+- a BibTeX entry;
+- `zenodo.json`, the published checksum of every file in its Zenodo record.
+
+The verification bundles, about 5.7 GB in total, stay on **Zenodo**, the canonical DOI-backed archive. `tools/verify.sh` fetches them on demand and checks them against the published record.
 
 ```bash
 git clone https://github.com/christopher-sl-labs/research && cd research
-tools/verify.sh papers/<folder>            # download the bundle and check every file against its published checksum
-tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay script
+tools/verify.sh papers/<folder>                       # check every file against its published checksum
+tools/verify.sh papers/<folder> --replay              # then run the bundle's own replay
+tools/verify.sh papers/<folder> --replay --prepare    # also install its pinned Lean toolchain and Python packages
 ```
 
-`verify.sh` needs `bash`, `curl` and `jq`. The replay step needs whatever toolchain the bundle's README names (Lean 4, Rust or Python), and stops at the first failure. Bundles never include the software that produced the results, only what is needed to check them.
+Every paper is also re-verified **weekly on GitHub's own clean servers**, outside the programme's machines. Results, timestamps and public run logs are in **[STATUS.md](STATUS.md)**. Bundles never include the software that produced the results, only what is needed to check them.
 
 ## Papers
 
-### Quantum error correction and quantum information (3)
+### <img src="assets/area_codes.jpg" width="36" align="center" alt=""> Quantum error correction and quantum information (3)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -47,7 +175,7 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 | 2026-10-14 | [New distance-12 bivariate-bicycle codes with 20 and 24 logical qubits: an exhaustive classification and checkable distances to 360 qubits (certificate release v1.0.0)](papers/2026-10-14-new-distance-12-bivariate-bicycle-codes-with-20-and/) | [PDF](papers/2026-10-14-new-distance-12-bivariate-bicycle-codes-with-20-and/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23382174) | CC BY-NC 4.0 |
 | 2026-10-05 | [Real quantum theory in the entanglement-swapping network: an exact strategy at 4√3 and machine-checked upper bounds](papers/2026-10-05-real-quantum-theory-in-the-entanglement-swapping-network-an/) | [PDF](papers/2026-10-05-real-quantum-theory-in-the-entanglement-swapping-network-an/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23164507) | CC BY 4.0 |
 
-### Cryptography (4)
+### <img src="assets/area_aes.jpg" width="36" align="center" alt=""> Cryptography (4)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -56,7 +184,7 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 | 2026-12-03 | [Certified AES Differential-Characteristic Bounds and S-Box Bispectral Screening](papers/2026-12-03-certified-aes-differential-characteristic-bounds-and-s-box-bispectral/) | [PDF](papers/2026-12-03-certified-aes-differential-characteristic-bounds-and-s-box-bispectral/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24807546) | CC BY-NC 4.0 |
 | 2026-12-03 | [Higher-Order Spectral Screening of Cryptographic Tables: Equivalence, Null Calibration and Exact Verification](papers/2026-12-03-higher-order-spectral-screening-of-cryptographic-tables-equivalence-null/) | [PDF](papers/2026-12-03-higher-order-spectral-screening-of-cryptographic-tables-equivalence-null/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24814117) | CC BY-NC 4.0 |
 
-### Analytic number theory (12)
+### <img src="assets/area_numbers.jpg" width="36" align="center" alt=""> Analytic number theory (12)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -73,7 +201,7 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 | 2026-10-15 | [Certified harmonic-measure barriers and explicit Littlewood bounds from zero-free regions (certificate release v1.0.0)](papers/2026-10-15-certified-harmonic-measure-barriers-and-explicit-littlewood-bounds-from/) | [PDF](papers/2026-10-15-certified-harmonic-measure-barriers-and-explicit-littlewood-bounds-from/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23400115) | CC BY-NC 4.0 |
 | 2026-10-07 | [CERT-002: Certified Bounds on the Logarithm of the Monster Group Order](papers/2026-10-07-cert-002-certified-bounds-on-the-logarithm-of-the/) | [PDF](papers/2026-10-07-cert-002-certified-bounds-on-the-logarithm-of-the/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23217444) | CC BY 4.0 |
 
-### Combinatorics and Ramsey theory (3)
+### <img src="assets/area_ramsey.jpg" width="36" align="center" alt=""> Combinatorics and Ramsey theory (3)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -81,7 +209,7 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 | 2026-10-19 | [Eigenvalue coincidences and a multiplicity bound for the triangular-lattice discrete torus (computer-assisted classification)](papers/2026-10-19-eigenvalue-coincidences-and-a-multiplicity-bound-for-the-triangular/) | [PDF](papers/2026-10-19-eigenvalue-coincidences-and-a-multiplicity-bound-for-the-triangular/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23437270) | CC BY-NC 4.0 |
 | 2026-09-24 | [Minimum degree five in a hypothetical (3,10)-graph of order 40](papers/2026-09-24-minimum-degree-five-in-a-hypothetical-3-10-graph/) | [PDF](papers/2026-09-24-minimum-degree-five-in-a-hypothetical-3-10-graph/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.22945441) | CC BY 4.0 |
 
-### Computational complexity in Lean 4 (3)
+### <img src="assets/area_circuit.jpg" width="36" align="center" alt=""> Computational complexity in Lean 4 (3)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -89,7 +217,7 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 | 2026-11-25 | [Khrapchenko's Formula-Size Bound in Lean 4](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/) | [PDF](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24543149) | CC BY-NC 4.0 |
 | 2026-11-25 | [Two Constant-Language Witnesses and the Inclusion of P in EXPTIME for Platform Definitions in Lean 4](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/) | [PDF](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24545081) | CC BY-NC 4.0 |
 
-### Mathematical physics and lattice models (7)
+### <img src="assets/area_hubbard.jpg" width="36" align="center" alt=""> Mathematical physics and lattice models (7)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -101,7 +229,7 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 | 2026-10-05 | [Certified structure and a certified algorithm for the hard-square lattice gas](papers/2026-10-05-certified-structure-and-a-certified-algorithm-for-the-hard/) | [PDF](papers/2026-10-05-certified-structure-and-a-certified-algorithm-for-the-hard/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23163222) | CC BY 4.0 |
 | 2026-10-05 | [Certified finite-volume computations in lattice gauge theory and a random-matrix sign-problem model](papers/2026-10-05-certified-finite-volume-computations-in-lattice-gauge-theory-and/) | [PDF](papers/2026-10-05-certified-finite-volume-computations-in-lattice-gauge-theory-and/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23163224) | CC BY 4.0 |
 
-### Certified optimisation and power systems (5)
+### <img src="assets/area_grid.jpg" width="36" align="center" alt=""> Certified optimisation and power systems (5)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -111,7 +239,7 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 | 2026-10-22 | [Independently Checkable Certificates for Connected DC Optimal Transmission Switching](papers/2026-10-22-independently-checkable-certificates-for-connected-dc-optimal-transmission-switching/) | [PDF](papers/2026-10-22-independently-checkable-certificates-for-connected-dc-optimal-transmission-switching/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23552322) | CC BY-NC 4.0 |
 | 2026-09-23 | [Replayable rational certificates for DC optimal transmission switching](papers/2026-09-23-replayable-rational-certificates-for-dc-optimal-transmission-switching/) | [PDF](papers/2026-09-23-replayable-rational-certificates-for-dc-optimal-transmission-switching/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.22920204) | CC BY 4.0 |
 
-### Numerical computing (2)
+### <img src="assets/area_numerics.jpg" width="36" align="center" alt=""> Numerical computing (2)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
@@ -120,12 +248,12 @@ tools/verify.sh papers/<folder> --replay   # then run the bundle's own replay sc
 
 ## Licence
 
-Each paper and its Zenodo record keep the licence stated on that record: CC BY-NC 4.0 for most, and CC BY 4.0 for nine early papers. The READMEs, index and tools in this repository are licensed under CC BY-NC 4.0; see [LICENSE.md](LICENSE.md).
+Each paper and its Zenodo record keep the licence stated on that record: CC BY-NC 4.0 for most, and CC BY 4.0 for nine early papers. The READMEs, index, graphics and tools in this repository are licensed under CC BY-NC 4.0; see [LICENSE.md](LICENSE.md).
 
 ---
 
 <div align="center">
 
-labs@smartledger.solutions · [smartledger.technology](https://smartledger.technology)
+labs@smartledger.solutions · [smartledger.technology](https://smartledger.technology) · [Christopher on GitHub](https://github.com/christopher-sl-labs)
 
 </div>
