@@ -1,0 +1,5 @@
+{
+ "ci": "skip",
+ "reason": "needs 32 GB RAM",
+ "note": "The bundle README asks for 32 GB RAM (the M=3 table groups use up to 20 GB); a GitHub-hosted runner has 16 GB. Checksums are verified here; the replay runs on local hardware."
+}

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Only papers whose folder name contains this text (empty = all)"
+        description: "Only papers whose folder name matches this extended regex (empty = all)"
         required: false
         default: ""
 
@@ -27,11 +27,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: ls
-        run: echo "papers=$(ls papers | grep -F -- "${{ github.event.inputs.only }}" | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+        # each entry: the paper folder plus its replay environment from papers/<folder>/replay.json, if any
+        # (runner: an Apple-silicon runner for bundles whose shipped outputs record that platform's rounding;
+        #  python: the exact Python version a paper records; ci: skip when the bundle needs more than a hosted runner)
+        run: |
+          for d in $(ls papers | grep -E -- "${{ github.event.inputs.only || '.' }}"); do
+            if [ -f "papers/$d/replay.json" ]; then c=$(cat "papers/$d/replay.json"); else c='{}'; fi
+            jq -cn --arg p "$d" --argjson c "$c" '{paper:$p, os:($c.runner // "ubuntu-latest"), python:($c.python // ""), ci:($c.ci // "replay"), reason:($c.reason // "")}'
+          done | jq -cs . | sed 's/^/papers=/' >> "$GITHUB_OUTPUT"
 
   replay:
     needs: list
-    runs-on: ubuntu-latest
+    name: replay (${{ matrix.paper.paper }})
+    runs-on: ${{ matrix.paper.os }}
     timeout-minutes: 120
     strategy:
       fail-fast: false
@@ -41,6 +49,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
+        if: runner.os == 'Linux'
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
           df -h / | tail -1
@@ -49,8 +58,29 @@ jobs:
           python-version: "3.13"
       - name: Toolchains
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y zsh jq unzip >/dev/null
+          if [ "$RUNNER_OS" = Linux ]; then
+            sudo apt-get -qq update && sudo apt-get -qq install -y zsh jq unzip time >/dev/null
+            # several bundles were sealed on macOS and time their checks with BSD `/usr/bin/time -l`; give Linux the same
+            # interface (wall time and peak memory in bytes, BSD layout) on top of GNU time; the checks themselves are untouched
+            sudo mv /usr/bin/time /usr/bin/gnu-time
+            printf '%s\n' '#!/bin/bash' \
+              '[ "${1:-}" = -l ] && shift' \
+              't=$(mktemp); /usr/bin/gnu-time -f "%e %U %S %M" -o "$t" "$@"; rc=$?' \
+              'read -r e u s m < <(tail -1 "$t"); rm -f "$t"' \
+              'printf "%10s real %10s user %10s sys\n%20s  maximum resident set size\n" "$e" "$u" "$s" "$((m * 1024))" >&2' \
+              'exit $rc' | sudo tee /usr/bin/time >/dev/null
+            sudo chmod 755 /usr/bin/time
+          else
+            command -v jq >/dev/null || brew install -q jq
+          fi
           python3 -m pip install -q numpy scipy sympy mpmath python-flint || true
+          if [ -n "${{ matrix.paper.python }}" ]; then
+            # the exact interpreter the paper records
+            curl -LsSf https://astral.sh/uv/install.sh | sh >/dev/null
+            "$HOME/.local/bin/uv" python install "${{ matrix.paper.python }}"
+            mkdir -p "$HOME/pybin"; ln -sf "$("$HOME/.local/bin/uv" python find "${{ matrix.paper.python }}")" "$HOME/pybin/python3"
+            echo "$HOME/pybin" >> "$GITHUB_PATH"
+          fi
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none >/dev/null
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Verify and replay
@@ -58,8 +88,16 @@ jobs:
         run: |
           set +e
           start=$(date -u +%FT%TZ)
-          timeout 100m tools/verify.sh "papers/${{ matrix.paper }}" --replay --prepare > replay.log 2>&1
-          code=$?
+          P="${{ matrix.paper.paper }}"
+          python3 --version
+          if [ "${{ matrix.paper.ci }}" = skip ]; then
+            tools/verify.sh "papers/$P" > replay.log 2>&1; code=$?; [ $code = 0 ] && code=5
+          else
+            # KEEP_WORK keeps a bundle's work directory, so its own failure notes can be attached below
+            # (perl alarm instead of coreutils timeout, which macOS runners lack; SIGALRM exit 142 = over the limit)
+            KEEP_WORK=1 perl -e 'alarm shift; exec @ARGV' 6000 tools/verify.sh "papers/$P" --replay --prepare > replay.log 2>&1
+            code=$?; [ $code = 142 ] && code=124
+          fi
           end=$(date -u +%FT%TZ)
           case $code in
             0)   status=pass ;;
@@ -67,26 +105,27 @@ jobs:
             4)   status=documented-replay ;;
             10)  status=checksum-fail ;;
             20)  status=replay-fail ;;
+            5)   status=needs-large-machine ;;
             124) status=timeout ;;
             *)   status=error ;;
           esac
           # a replay that stops because it needs a local Lean/Mathlib project is an environment gap, not a failed result
           if [ "$status" = replay-fail ] && grep -q -E "set MATHLIB_PROJECT|set LEAN_BIN|need a Mathlib project" replay.log; then status=needs-local-lean; fi
           # records that hold only the paper (no bundle) verify as checksums-only
-          if [ "$code" = 3 ] && [ "$(jq '[.files[] | select(.key | test("\\.pdf$") | not)] | length' "papers/${{ matrix.paper }}/zenodo.json")" = 0 ]; then status=paper-only; fi
-          jq -n --arg paper "${{ matrix.paper }}" --arg status "$status" --argjson code "$code" \
+          if [ "$code" = 3 ] && [ "$(jq '[.files[] | select(.key | test("\\.pdf$") | not)] | length' "papers/$P/zenodo.json")" = 0 ]; then status=paper-only; fi
+          jq -n --arg paper "$P" --arg status "$status" --argjson code "$code" \
             --arg start "$start" --arg end "$end" \
-            --arg runner "$ImageOS $ImageVersion" --arg cpu "$(lscpu | sed -n 's/^Model name: *//p' | head -1)" \
-            --arg kernel "$(uname -r)" --arg log "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
-            --arg doi "$(jq -r .concept_doi papers/${{ matrix.paper }}/zenodo.json)" \
-            '{paper:$paper, doi:$doi, status:$status, exit_code:$code, started:$start, finished:$end, runner:$runner, cpu:$cpu, kernel:$kernel, run:$log}' > status.json
+            --arg runner "$ImageOS $ImageVersion" --arg cpu "$( (lscpu 2>/dev/null | sed -n 's/^Model name: *//p'; sysctl -n machdep.cpu.brand_string 2>/dev/null) | head -1)" \
+            --arg kernel "$(uname -sr)" --arg note "${{ matrix.paper.reason }}" --arg log "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --arg doi "$(jq -r .concept_doi papers/$P/zenodo.json)" \
+            '{paper:$paper, doi:$doi, status:$status, exit_code:$code, started:$start, finished:$end, runner:$runner, cpu:$cpu, kernel:$kernel, run:$log} + (if $note == "" then {} else {note:$note} end)' > status.json
           cat status.json; tail -40 replay.log
-          mkdir -p out && cp status.json "out/${{ matrix.paper }}.json" && grep -v -E "LIBARCHIVE|Dload|--:--" replay.log | tail -300 > "out/${{ matrix.paper }}.log"
+          mkdir -p out && cp status.json "out/$P.json" && grep -v -E "LIBARCHIVE|Dload|--:--" replay.log | tail -300 > "out/$P.log"
           # keep the bundle's own replay report and failure list, if it wrote one
-          for r in $(find /tmp -maxdepth 6 \( -name REPLAY_REPORT.md -o -name failures.txt \) 2>/dev/null | head -4); do cp "$r" "out/${{ matrix.paper }}.$(basename "$r")" || true; done
+          for r in $(find "${TMPDIR:-/tmp}" /tmp -maxdepth 6 \( -name REPLAY_REPORT.md -o -name failures.txt -o -name 'certify_U*.log' -o -name cargo.log \) 2>/dev/null | sort -u | head -8); do cp "$r" "out/$P.$(basename "$r")" || true; done
       - uses: actions/upload-artifact@v4
         with:
-          name: status-${{ matrix.paper }}
+          name: status-${{ matrix.paper.paper }}
           path: out/
           retention-days: 90
 
@@ -108,7 +147,7 @@ jobs:
           jq -n --argjson old "$old" --argjson new "$new" '($old + $new) | group_by(.paper) | map(.[-1]) | sort_by(.paper)' > status/replay_status.json
           pass=$(jq '[.[] | select(.status=="pass")] | length' status/replay_status.json)
           total=$(jq 'length' status/replay_status.json)
-          ok=$(jq '[.[] | select(.status=="pass" or .status=="checksums-only" or .status=="documented-replay" or .status=="paper-only")] | length' status/replay_status.json)
+          ok=$(jq '[.[] | select(.status=="pass" or .status=="checksums-only" or .status=="documented-replay" or .status=="paper-only" or .status=="needs-large-machine")] | length' status/replay_status.json)
           color=$([ "$ok" = "$total" ] && echo brightgreen || echo yellow)
           jq -n --arg m "$pass replayed · $ok/$total verified" --arg c "$color" '{schemaVersion:1, label:"independent replay", message:$m, color:$c}' > status/badge.json
           {
@@ -120,7 +159,7 @@ jobs:
             echo
             echo "| Paper | Status | Finished (UTC) | Runner | Log |"
             echo "|---|---|---|---|---|"
-            jq -r '.[] | "| [\(.paper)](../papers/\(.paper)/) | \({"pass":"✅ replayed","checksums-only":"☑️ checksums verified","documented-replay":"📘 checksums verified · documented replay","paper-only":"📄 paper only","timeout":"⏱ over 100 min: replay locally","needs-local-lean":"🔧 needs local Lean project","replay-fail":"❌ replay failed","checksum-fail":"❌ checksum mismatch","error":"⚠️ error"}[.status]) | \(.finished) | \(.runner) | [run](\(.run)) |"' status/replay_status.json
+            jq -r '.[] | "| [\(.paper)](../papers/\(.paper)/) | \({"pass":"✅ replayed","checksums-only":"☑️ checksums verified","documented-replay":"📘 checksums verified · documented replay","paper-only":"📄 paper only","timeout":"⏱ over 100 min: replay locally","needs-large-machine":"🖥 \(.note // "needs a larger machine"): replay locally","needs-local-lean":"🔧 needs local Lean project","replay-fail":"❌ replay failed","checksum-fail":"❌ checksum mismatch","error":"⚠️ error"}[.status]) | \(.finished) | \(.runner) | [run](\(.run)) |"' status/replay_status.json
             echo
             echo "Statuses:"
             echo
@@ -129,6 +168,7 @@ jobs:
             echo "- **documented replay:** every file matches; the bundle documents its replay as steps in REPLAY.md (often per-certificate checkers) rather than one script."
             echo "- **paper only:** the record holds only the paper."
             echo "- **over 100 min:** the replay is longer than this public job allows. It is replayed on local hardware; see the paper's README."
+            echo "- **needs a larger machine:** the bundle needs more memory than a hosted runner has (16 GB); checksums are verified here and the replay runs on local hardware."
             echo "- **needs local Lean project:** the replay builds Lean files against a local Mathlib project, as its README describes; checksums are verified."
             echo "- **replay failed** or **checksum mismatch:** something needs attention."
           } > STATUS.md

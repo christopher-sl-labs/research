@@ -171,11 +171,11 @@ const KINDS = [
 ];
 const STATUS = {
   "pass":["replayed","s-pass"], "documented-replay":["documented replay","s-ok"], "checksums-only":["checksums verified","s-ok"],
-  "paper-only":["paper only","s-ok"], "needs-local-lean":["needs local Lean project","s-warn"], "timeout":["over 100 min: local replay","s-warn"],
+  "paper-only":["paper only","s-ok"], "needs-local-lean":["needs local Lean project","s-warn"], "timeout":["over 100 min: local replay","s-warn"], "needs-large-machine":["needs 32 GB RAM: local replay","s-warn"],
   "replay-fail":["replay failed","s-bad"], "checksum-fail":["checksum mismatch","s-bad"], "error":["job error","s-bad"]
 };
 const STATUS_GROUP = {pass:"Replayed", "documented-replay":"Checksums verified", "checksums-only":"Checksums verified", "paper-only":"Checksums verified",
-  "needs-local-lean":"Local replay", timeout:"Local replay", "replay-fail":"Needs attention", "checksum-fail":"Needs attention", error:"Needs attention"};
+  "needs-local-lean":"Local replay", timeout:"Local replay", "needs-large-machine":"Local replay", "replay-fail":"Needs attention", "checksum-fail":"Needs attention", error:"Needs attention"};
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const md = s => esc(String(s ?? "").replace(/\\\|/g, "|")).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");

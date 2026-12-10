@@ -1,0 +1,4 @@
+{
+ "runner": "macos-latest",
+ "note": "The shipped self-test output records floating-point rounding magnitudes from the reference machine (Apple silicon); the replay compares them, so it runs on Apple silicon."
+}

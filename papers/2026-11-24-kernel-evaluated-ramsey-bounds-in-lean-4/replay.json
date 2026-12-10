@@ -1,0 +1,4 @@
+{
+ "python": "3.13.7",
+ "note": "The paper records the reference replay environment (Lean 4.33.1, Python 3.13.7) and the replay checks the regenerated paper byte for byte, so it runs under that Python."
+}
