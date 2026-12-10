@@ -136,12 +136,12 @@
     "doi": "10.5281/zenodo.23381093",
     "status": "replay-fail",
     "exit_code": 20,
-    "started": "2026-12-10T14:45:34Z",
-    "finished": "2026-12-10T15:05:37Z",
-    "runner": "ubuntu26 20261207.23.1",
-    "cpu": "Intel(R) Xeon(R) 6975P-C",
-    "kernel": "7.0.0-1021-aws",
-    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48571195125"
+    "started": "2026-12-10T20:14:58Z",
+    "finished": "2026-12-10T20:32:59Z",
+    "runner": "ubuntu26 20261129.15.1",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "kernel": "Linux 7.0.0-1020-azure",
+    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48637411938"
   },
   {
     "paper": "2026-10-15-certified-harmonic-measure-barriers-and-explicit-littlewood-bounds-from",
@@ -278,14 +278,14 @@
   {
     "paper": "2026-10-23-certified-optimality-intervals-for-the-pglib-opf-benchmark-library",
     "doi": "10.5281/zenodo.23592204",
-    "status": "replay-fail",
-    "exit_code": 20,
-    "started": "2026-12-10T14:50:25Z",
-    "finished": "2026-12-10T15:02:07Z",
-    "runner": "ubuntu26 20261129.15.1",
-    "cpu": "Intel(R) Xeon(R) 6975P-C",
-    "kernel": "7.0.0-1018-aws",
-    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48571195125"
+    "status": "pass",
+    "exit_code": 0,
+    "started": "2026-12-10T20:16:01Z",
+    "finished": "2026-12-10T20:29:29Z",
+    "runner": "ubuntu26 20261207.23.1",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "kernel": "Linux 7.0.0-1024-azure",
+    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48637411938"
   },
   {
     "paper": "2026-10-23-exact-certificates-for-ac-optimal-transmission-switching",
@@ -325,12 +325,16 @@
   },
   {
     "paper": "2026-10-26-global-regularity-for-the-taylor-green-family-up-to",
-    "doi": "",
-    "status": "error",
-    "exit_code": null,
-    "finished": "2026-12-09",
-    "runner": "ubuntu (job stopped before writing status)",
-    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48387090137"
+    "doi": "10.5281/zenodo.23677397",
+    "status": "needs-large-machine",
+    "exit_code": 5,
+    "started": "2026-12-10T20:15:02Z",
+    "finished": "2026-12-10T20:15:07Z",
+    "runner": "ubuntu26 20261129.15.1",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "kernel": "Linux 7.0.0-1020-azure",
+    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48637411938",
+    "note": "needs 32 GB RAM"
   },
   {
     "paper": "2026-11-23-machine-checked-statements-at-p-23-monster-order-bounds",
@@ -347,14 +351,14 @@
   {
     "paper": "2026-11-24-kernel-evaluated-ramsey-bounds-in-lean-4",
     "doi": "10.5281/zenodo.24505784",
-    "status": "replay-fail",
-    "exit_code": 20,
-    "started": "2026-12-10T14:51:39Z",
-    "finished": "2026-12-10T15:35:00Z",
+    "status": "pass",
+    "exit_code": 0,
+    "started": "2026-12-10T20:15:46Z",
+    "finished": "2026-12-10T21:25:43Z",
     "runner": "ubuntu26 20261129.15.1",
-    "cpu": "AMD EPYC 9V45 96-Core Processor",
-    "kernel": "7.0.0-1020-azure",
-    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48571195125"
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "kernel": "Linux 7.0.0-1020-azure",
+    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48637411938"
   },
   {
     "paper": "2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4",
@@ -455,13 +459,13 @@
   {
     "paper": "2026-12-06-replayable-lean-checked-distance-certificates-for-the-72-12",
     "doi": "10.5281/zenodo.24947389",
-    "status": "replay-fail",
-    "exit_code": 20,
-    "started": "2026-12-10T14:58:44Z",
-    "finished": "2026-12-10T15:04:00Z",
+    "status": "pass",
+    "exit_code": 0,
+    "started": "2026-12-10T20:15:40Z",
+    "finished": "2026-12-10T20:32:49Z",
     "runner": "ubuntu26 20261129.15.1",
-    "cpu": "AMD EPYC 9V45 96-Core Processor",
-    "kernel": "7.0.0-1020-azure",
-    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48571195125"
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "kernel": "Linux 7.0.0-1020-azure",
+    "run": "https://github.com/christopher-sl-labs/research/actions/runs/48637411938"
   }
 ]
