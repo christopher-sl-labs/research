@@ -11,7 +11,7 @@ Certified minima for 2, 3 and 4 rounds: 30, 54, 150.
 | | |
 |---|---|
 | **Verification** | LRAT-certified UNSAT (two checkers) plus a Lean proof that the encoding is complete; the two-round chain is a closed kernel theorem |
-| **Scope as stated** | As above |
+| **Scope as stated** | Independent-round-key model; single characteristics, not differential probabilities or AES security |
 | **Area** | Cryptography |
 
 ## Check it yourself

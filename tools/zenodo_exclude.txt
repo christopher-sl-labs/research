@@ -1,0 +1,3 @@
+# Zenodo concept DOIs deliberately not listed in this repository (one per line; text after # is ignored).
+10.5281/zenodo.19239191  # spectral-operator RH paper (superseded; see the erratum record)
+10.5281/zenodo.23444750  # erratum and withdrawal of that paper

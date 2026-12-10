@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this collection, please cite it as below. To cite an individual paper, use the CITATION.bib in its folder (each paper has its own Zenodo DOI)."
+type: dataset
+title: "Research papers of the Christopher programme"
+abstract: "Preprints of the Christopher programme (Origin Neural AI), from September 2026 on, each with a one-command check against its Zenodo verification bundle: exact rational certificates, Lean 4 kernel-checked statements, DRAT/LRAT refutations, interval enclosures and SDP dual certificates."
+authors:
+  - family-names: Daugherty
+    given-names: Bryan W.
+    affiliation: "Origin Neural AI, a subsidiary of SmartLedger Solutions"
+  - family-names: Ward
+    given-names: Gregory
+    affiliation: "Origin Neural AI, a subsidiary of SmartLedger Solutions"
+  - family-names: Ryan
+    given-names: Shawn
+    affiliation: "Origin Neural AI, a subsidiary of SmartLedger Solutions"
+repository-code: "https://github.com/christopher-sl-labs/research"
+url: "https://christopher-sl-labs.github.io/research/"
+license: CC-BY-NC-4.0
+keywords:
+  - formal verification
+  - Lean 4
+  - certified computation
+  - reproducibility
+  - mathematics

@@ -10,7 +10,7 @@ Certified harmonic-measure barriers: a key log-control threshold lowered from 10
 
 | | |
 |---|---|
-| **Verification** | Fail-closed box-certificate checkers; replay 11/11 |
+| **Verification** | Fail-closed box-certificate checkers; Lean 4 for the 29/30 maximum and the sharp-control lemmas (standard axioms only); replay 11/11 |
 | **Scope as stated** | Littlewood bounds conditional on zero-freeness; optimum within the stated model |
 | **Area** | Analytic number theory |
 

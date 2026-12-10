@@ -1,0 +1,42 @@
+[
+  {
+    "title": "New quantum error-correcting codes",
+    "text": "Two [[336,20,12]] codes and a [[360,24,12]] code with 25% and 50% more logical qubits than the best previously reported code of the same weight and distance. Exhaustive search shows they are the only such codes in their family up to 360 qubits.",
+    "folder": "2026-10-14-new-distance-12-bivariate-bicycle-codes-with-20-and"
+  },
+  {
+    "title": "AES, settled exactly",
+    "text": "The minimum differential-characteristic weight is **169** for five rounds and **217** for seven, well above the 156 and 204 implied by active S-boxes. This is in the independent-key model; it is not a statement about AES security.",
+    "folder": "2026-12-05-the-exact-seven-round-differential-characteristic-minimum-of-aes"
+  },
+  {
+    "title": "Power grids, certified to 10⁻¹⁰",
+    "text": "The last 0.39% optimality gap on the IEEE 118-bus transmission-switching benchmark is closed to below **5.33×10⁻¹⁰**, with exact replay scaling to 78,478 buses.",
+    "folder": "2026-10-22-independently-checkable-certificates-for-connected-dc-optimal-transmission-switching"
+  },
+  {
+    "title": "Fluid flow, proved by machine",
+    "text": "A Lean 4 proof that 3D Navier–Stokes stays smooth for the Taylor–Green family up to **\\|A\\|/ν = 28.5**, against about 17.59 from earlier published work. It covers that family only.",
+    "folder": "2026-10-26-global-regularity-for-the-taylor-green-family-up-to"
+  },
+  {
+    "title": "A quantum material to 23 decimals",
+    "text": "The ground-state energy of the half-filled 4×4 Hubbard model is enclosed to better than 10⁻²⁴. At U = 4 the certified value **excludes a previously published figure**.",
+    "folder": "2026-10-14-twenty-three-certified-decimals-rigorous-ground-state-energies-correlations"
+  },
+  {
+    "title": "Littlewood bounds in the Lean kernel",
+    "text": "For primitive real characters mod q ≥ 10¹⁰⁰, **L(1,χ) ≥ 0.0621 / log log q**, proved unconditionally in Lean 4.",
+    "folder": "2026-10-16-unconditional-explicit-littlewood-bounds-in-lean-4"
+  },
+  {
+    "title": "A step on R(3,10)",
+    "text": "A DRAT-certified refutation shows that a hypothetical (3,10)-graph of order 40 has **no vertex of degree 4**, removing a diameter-2 hypothesis from earlier work.",
+    "folder": "2026-09-24-minimum-degree-five-in-a-hypothetical-3-10-graph"
+  },
+  {
+    "title": "Lower bounds in Lean 4",
+    "text": "Exponential DNNF size lower bounds for directed and undirected Hamiltonicity, with matching upper-bound circuits, **117 audited theorems** and 130 DRAT-certified small cases.",
+    "folder": "2026-11-27-machine-checked-exponential-dnnf-lower-bounds-for-directed-and"
+  }
+]

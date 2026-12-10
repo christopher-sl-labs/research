@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christopher · Research papers</title>
+<meta name="description" content="Preprints of the Christopher programme, each one checkable with a single command against its Zenodo verification bundle: Lean 4 kernel checks, exact rational certificates, DRAT/LRAT refutations, interval enclosures and SDP duals.">
+<meta property="og:title" content="Christopher · Research papers">
+<meta property="og:description" content="Preprints of the Christopher programme, each one checkable with a single command.">
+<meta property="og:image" content="https://christopher-sl-labs.github.io/research/assets/banner.jpg">
+<meta property="og:url" content="https://christopher-sl-labs.github.io/research/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#050b16; --panel:#0b1626; --panel2:#0f1e33; --line:#1b3150; --text:#e6eef8; --muted:#93a7c0;
+  --cyan:#5fe1ee; --teal:#3cc7b4; --violet:#a38cff; --amber:#ffc56b; --red:#ff7a85;
+  --radius:14px; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--cyan);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:linear-gradient(90deg,var(--bg) 0%,rgba(5,11,22,.85) 45%,rgba(5,11,22,0) 75%),url(assets/banner.jpg) right center/cover no-repeat}
+.hero .wrap{padding:72px 24px 56px}
+.eyebrow{font:600 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:14px 0 14px;letter-spacing:-.02em;max-width:720px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:var(--muted);font-size:18px;max-width:640px;margin:0 0 28px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:760px}
+.stat{background:rgba(11,22,38,.82);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;backdrop-filter:blur(6px)}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--text)}
+.stat span{font-size:13px;color:var(--muted)}
+nav.top{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:14px}
+nav.top a{color:var(--text);opacity:.85} nav.top a:hover{opacity:1}
+section{padding:52px 0 8px}
+h2{font-size:26px;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 24px;max-width:760px}
+.grid{display:grid;gap:16px}
+.heads{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.head{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s,transform .15s}
+.head:hover{border-color:#2b4c78;transform:translateY(-2px)}
+.head img{width:46px;height:46px;border-radius:10px}
+.head h3{margin:0;font-size:17px}
+.head p{margin:0;color:var(--muted);font-size:14px;flex:1}
+.head p strong{color:var(--text)}
+.head a.more{font-size:13px;font-weight:600}
+.diff{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.diff div{border-left:2px solid var(--violet);padding:4px 0 4px 14px}
+.diff b{display:block;margin-bottom:4px}
+.diff span{color:var(--muted);font-size:14px}
+pre.cmd{background:#030810;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow:auto;font:13.5px/1.6 var(--mono);color:#cfe7ff;margin:0}
+pre.cmd .c{color:#5f7898}
+.filters{position:sticky;top:0;z-index:5;background:rgba(5,11,22,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:18px}
+.filters .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filters .row+.row{margin-top:10px}
+input[type=search]{flex:1;min-width:220px;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px 12px;font-size:15px}
+input[type=search]:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.chip{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--text)}
+.chip[aria-pressed=true]{background:#123150;border-color:var(--cyan);color:var(--text)}
+.label{font:600 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#5f7898;margin-right:4px}
+.count{color:var(--muted);font-size:14px;margin:0 0 12px}
+.papers{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.paper{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:10px}
+.paper .top{display:flex;gap:12px;align-items:flex-start}
+.paper .top img{width:38px;height:38px;border-radius:8px;flex:none}
+.paper h3{margin:0;font-size:16px;line-height:1.35}
+.paper .meta{font-size:12.5px;color:var(--muted);margin-top:3px}
+.paper .result{margin:0;font-size:14.5px}
+.paper dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px}
+.paper dt{color:#5f7898;font:600 11px/1.9 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.paper dd{margin:0;color:var(--muted)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font:600 11px/1 var(--mono);padding:5px 8px;border-radius:6px;background:#0f2a3c;color:var(--cyan);border:1px solid #17405a}
+.tag.v{background:#1d1840;color:#c8bbff;border-color:#2f2766}
+.status{font-size:12.5px;padding:4px 9px;border-radius:999px;border:1px solid var(--line);align-self:flex-start}
+.s-pass{color:#7af0c1;border-color:#1f5a47;background:#0a2a22}
+.s-ok{color:#9fd7ff;border-color:#1f4566;background:#0b2238}
+.s-warn{color:var(--amber);border-color:#5a4520;background:#2a2010}
+.s-bad{color:var(--red);border-color:#5a2028;background:#2a1014}
+.links{display:flex;gap:14px;font-size:13.5px;font-weight:600;margin-top:auto;padding-top:4px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 48px;color:var(--muted);font-size:14px}
+footer p{margin:6px 0}
+.empty{color:var(--muted);padding:30px 0}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr)} header.hero{background:linear-gradient(180deg,rgba(5,11,22,.6),var(--bg)),url(assets/banner.jpg) 80% center/cover} .papers{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Christopher · Origin Neural AI</div>
+    <h1>Research you can <em>check yourself</em>, with one command.</h1>
+    <p class="lede">Preprints of the Christopher programme. Each result ships with an independent verification route: Lean 4 kernel checks, exact rational certificates, SAT refutations, interval enclosures or semidefinite duals, re-run every week on clean servers.</p>
+    <div class="stats" id="stats"></div>
+    <nav class="top">
+      <a href="#headlines">Headline discoveries</a>
+      <a href="#different">How they differ</a>
+      <a href="#verify">Verify a result</a>
+      <a href="#papers">All papers</a>
+      <a href="https://github.com/christopher-sl-labs/research/blob/main/STATUS.md">Replay status</a>
+      <a href="https://github.com/christopher-sl-labs/research">GitHub</a>
+      <a href="https://github.com/christopher-sl-labs">About Christopher</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="headlines">
+    <h2>Headline discoveries</h2>
+    <p class="sub">Selected results, each stated exactly as strongly as its paper proves it.</p>
+    <div class="grid heads" id="heads"></div>
+  </section>
+
+  <section id="different">
+    <h2>How these papers differ from a typical Lean paper</h2>
+    <p class="sub">Much formal-methods work gives a machine-checked proof of a theorem that is already known. That work matters, and a few papers here are of that kind, each saying so. Most of these papers do something different.</p>
+    <div class="grid diff">
+      <div><b>New results, not re-proofs</b><span>Codes that had not been reported, exact AES minima, a closed optimality gap, sharper explicit constants, and a certified value that excludes a published figure.</span></div>
+      <div><b>Five kinds of certificate</b><span>Lean 4 is one route among exact rationals, DRAT/LRAT refutations, interval arithmetic and SDP duals, chosen per result.</span></div>
+      <div><b>Large computations in the kernel</b><span>A 57,445-module certificate closure, a 3,416-segment sieve certificate, 130 DRAT refutations alongside 117 audited theorems. Axiom sets are compared to an allowlist.</span></div>
+      <div><b>One script reruns the paper</b><span>Replay bundles regenerate the paper's numbers from the certificates, and rejection suites check that tampered inputs fail.</span></div>
+      <div><b>Independent weekly replay</b><span>A public job downloads each bundle from Zenodo, checks every file and re-runs the replay, with public logs.</span></div>
+      <div><b>Beyond pure mathematics</b><span>Power grids, cryptanalysis, quantum error correction and lattice physics, where formal certificates are rarely used.</span></div>
+      <div><b>Preprints</b><span>These papers have not yet been peer reviewed. The certificates are there so anyone can check them.</span></div>
+    </div>
+  </section>
+
+  <section id="verify">
+    <h2>Verify a result</h2>
+    <p class="sub">The verification bundles stay on Zenodo, the canonical DOI-backed copy. The script downloads one, checks every file against its published checksum and, if asked, runs its replay.</p>
+<pre class="cmd"><span class="c"># clone, then pick any paper folder</span>
+git clone https://github.com/christopher-sl-labs/research && cd research
+tools/verify.sh papers/2026-12-05-the-exact-seven-round-differential-characteristic-minimum-of-aes
+tools/verify.sh papers/2026-12-05-the-exact-seven-round-differential-characteristic-minimum-of-aes --replay --prepare</pre>
+  </section>
+
+  <section id="papers">
+    <h2>All papers</h2>
+    <p class="sub">Search, or filter by area, by kind of verification and by the latest independent replay.</p>
+    <div class="filters">
+      <div class="row"><input type="search" id="q" placeholder="Search titles, results, methods…" aria-label="Search papers"></div>
+      <div class="row" id="areas"><span class="label">Area</span></div>
+      <div class="row" id="kinds"><span class="label">Verification</span></div>
+      <div class="row" id="stat"><span class="label">Replay</span></div>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="grid papers" id="list"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Papers by Bryan W. Daugherty, Gregory Ward and Shawn Ryan for the programme of <a href="https://github.com/christopher-sl-labs">Christopher</a>, the autonomous mathematical research system of Origin Neural AI, a subsidiary of <a href="https://smartledger.technology">SmartLedger Solutions</a>.</p>
+    <p>Each paper keeps the licence of its Zenodo record (CC BY-NC 4.0 or CC BY 4.0); repository material is CC BY-NC 4.0. See <a href="https://github.com/christopher-sl-labs/research/blob/main/LICENSE.md">LICENSE.md</a>. Preprints, not yet peer reviewed.</p>
+  </div>
+</footer>
+
+<script>
+const REPO = "https://github.com/christopher-sl-labs/research";
+const ICON = {
+  "Quantum error correction and quantum information":"codes", "Cryptography":"aes", "Analytic number theory":"numbers",
+  "Combinatorics and Ramsey theory":"ramsey", "Computational complexity in Lean 4":"circuit",
+  "Mathematical physics and lattice models":"hubbard", "Certified optimisation and power systems":"grid", "Numerical computing":"numerics"
+};
+const KINDS = [
+  ["Lean 4", /Lean|kernel/], ["SAT / DRAT / LRAT", /DRAT|LRAT|\bSAT\b/], ["Exact rational", /rational|exact (integer|arithmetic)|Farkas/i],
+  ["Interval", /interval|enclos|\bArb\b|ball arithmetic/i], ["SDP dual", /SDP|semidefinite/i]
+];
+const STATUS = {
+  "pass":["replayed","s-pass"], "documented-replay":["documented replay","s-ok"], "checksums-only":["checksums verified","s-ok"],
+  "paper-only":["paper only","s-ok"], "needs-local-lean":["needs local Lean project","s-warn"], "timeout":["over 100 min: local replay","s-warn"],
+  "replay-fail":["replay failed","s-bad"], "checksum-fail":["checksum mismatch","s-bad"], "error":["job error","s-bad"]
+};
+const STATUS_GROUP = {pass:"Replayed", "documented-replay":"Checksums verified", "checksums-only":"Checksums verified", "paper-only":"Checksums verified",
+  "needs-local-lean":"Local replay", timeout:"Local replay", "replay-fail":"Needs attention", "checksum-fail":"Needs attention", error:"Needs attention"};
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const md = s => esc(String(s ?? "").replace(/\\\|/g, "|")).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+const icon = a => `assets/area_${ICON[a] || "numbers"}.jpg`;
+const kindsOf = p => KINDS.filter(([k, re]) => re.test(k === "Lean 4" ? p.verification + " " + p.title : p.verification)).map(([k]) => k);
+const lic = l => l === "cc-by-4.0" ? "CC BY 4.0" : "CC BY-NC 4.0";
+
+let papers = [], status = {}, sel = {area:null, kind:null, stat:null};
+
+function chips(rowId, values, key) {
+  const row = document.getElementById(rowId);
+  values.forEach(([v, n]) => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.type = "button"; b.setAttribute("aria-pressed", "false");
+    b.textContent = `${v} · ${n}`;
+    b.onclick = () => {
+      sel[key] = sel[key] === v ? null : v;
+      row.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b && sel[key] === v)));
+      render();
+    };
+    row.appendChild(b);
+  });
+}
+const tally = arr => Object.entries(arr.reduce((m, x) => (m[x] = (m[x] || 0) + 1, m), {})).sort((a, b) => b[1] - a[1]);
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const shown = papers.filter(p =>
+    (!sel.area || p.area === sel.area) &&
+    (!sel.kind || p.kinds.includes(sel.kind)) &&
+    (!sel.stat || p.group === sel.stat) &&
+    (!q || [p.title, p.result, p.verification, p.scope, p.area].join(" ").toLowerCase().includes(q)));
+  document.getElementById("count").textContent = `${shown.length} of ${papers.length} papers`;
+  document.getElementById("list").innerHTML = shown.length ? shown.map(p => {
+    const st = STATUS[p.status];
+    return `<article class="paper">
+      <div class="top"><img src="${icon(p.area)}" alt=""><div>
+        <h3>${esc(p.title)}</h3>
+        <div class="meta">${esc(p.date)} · ${/^\d/.test(p.version) ? "v" : ""}${esc(p.version)} · ${esc(p.area)} · ${lic(p.license)}</div></div></div>
+      <p class="result">${md(p.result)}</p>
+      <dl><dt>Checked by</dt><dd>${esc(p.verification)}</dd><dt>Scope</dt><dd>${esc(p.scope)}</dd></dl>
+      <div class="tags">${p.kinds.map(k => `<span class="tag${k === "Lean 4" ? " v" : ""}">${esc(k)}</span>`).join("")}</div>
+      ${st ? `<span class="status ${st[1]}" title="Latest independent replay${p.finished ? ", " + esc(p.finished) : ""}">${st[0]}</span>` : ""}
+      <div class="links"><a href="papers/${encodeURIComponent(p.folder)}/paper.pdf">Paper (PDF)</a>
+        <a href="https://doi.org/${esc(p.doi)}">DOI</a>
+        <a href="${REPO}/tree/main/papers/${encodeURIComponent(p.folder)}">Verify</a>
+        ${p.run ? `<a href="${esc(p.run)}">Replay log</a>` : ""}</div>
+    </article>`;
+  }).join("") : `<p class="empty">No papers match these filters.</p>`;
+}
+
+Promise.all([
+  fetch("site/papers.json").then(r => r.json()),
+  fetch("site/headlines.json").then(r => r.json()),
+  fetch("status/replay_status.json").then(r => r.ok ? r.json() : []).catch(() => [])
+]).then(([ps, heads, st]) => {
+  st.forEach(s => status[s.paper] = s);
+  papers = ps.map(p => ({...p, kinds: kindsOf(p), status: status[p.folder]?.status, group: STATUS_GROUP[status[p.folder]?.status],
+                         finished: status[p.folder]?.finished, run: status[p.folder]?.run}));
+  const lean = papers.filter(p => p.kinds.includes("Lean 4")).length;
+  const replayed = papers.filter(p => p.status === "pass").length;
+  const areas = new Set(papers.map(p => p.area)).size;
+  document.getElementById("stats").innerHTML = [
+    [papers.length, "preprints since Sept 2026"], [lean, "with Lean 4 kernel checks"],
+    [areas, "research areas"], [replayed, "fully replayed this week"]
+  ].map(([n, t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join("");
+  const byFolder = Object.fromEntries(papers.map(p => [p.folder, p]));
+  document.getElementById("heads").innerHTML = heads.map(h => {
+    const p = byFolder[h.folder] || {};
+    return `<div class="head"><img src="${icon(p.area)}" alt=""><h3>${esc(h.title)}</h3><p>${md(h.text)}</p>
+      <a class="more" href="${REPO}/tree/main/papers/${encodeURIComponent(h.folder)}">Paper and verification →</a></div>`;
+  }).join("");
+  chips("areas", tally(papers.map(p => p.area)), "area");
+  chips("kinds", KINDS.map(([k]) => [k, papers.filter(p => p.kinds.includes(k)).length]).filter(([, n]) => n), "kind");
+  chips("stat", tally(papers.map(p => p.group).filter(Boolean)), "stat");
+  document.getElementById("q").addEventListener("input", render);
+  render();
+}).catch(e => { document.getElementById("list").innerHTML = `<p class="empty">Could not load the paper index (${esc(e.message)}).</p>`; });
+</script>
+</body>
+</html>

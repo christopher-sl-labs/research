@@ -10,8 +10,8 @@ The exact five-round minimum is 169, and six rounds are bounded below by 189.
 
 | | |
 |---|---|
-| **Verification** | As above, with an independent re-implementation cross-check |
-| **Scope as stated** | As above |
+| **Verification** | Exhaustive structured enumeration; dependency-free Rust checker; replay ends `REPLAY OK`, with an independent re-implementation cross-check |
+| **Scope as stated** | Independent-round-key model; single characteristics, not differential probabilities or AES security |
 | **Area** | Cryptography |
 
 ## Check it yourself

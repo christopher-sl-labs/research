@@ -20,7 +20,7 @@
 </tr>
 </table>
 
-**[Headline discoveries](#headline-discoveries)** · **[How they differ](#how-these-papers-differ-from-a-typical-lean-paper)** · **[Verify a result](#verify-a-result)** · **[Replay status](STATUS.md)** · **[All papers](#papers)** · **[Christopher](https://github.com/christopher-sl-labs)**
+**[🔎 Browse and filter all papers](https://christopher-sl-labs.github.io/research/)** · **[Headline discoveries](#headline-discoveries)** · **[How they differ](#how-these-papers-differ-from-a-typical-lean-paper)** · **[Verify a result](#verify-a-result)** · **[Replay status](STATUS.md)** · **[All papers](#papers)** · **[Christopher](https://github.com/christopher-sl-labs)**
 
 </div>
 

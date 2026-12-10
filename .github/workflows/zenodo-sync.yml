@@ -1,0 +1,36 @@
+name: Zenodo sync
+
+# Weekly: look for new preprints or new versions on Zenodo and open a pull request that adds them.
+# New folders carry a skeleton README; the result, verification, scope and area lines are written at review.
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for new and updated records
+        run: tools/zenodo_sync.sh
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A papers site
+          if git diff --cached --quiet; then echo "Everything is current."; exit 0; fi
+          branch="zenodo-sync/$(date -u +%F)"
+          git config user.name "Christopher"; git config user.email "labs@smartledger.solutions"
+          git checkout -q -b "$branch"
+          git commit -q -m "Zenodo sync $(date -u +%F)"
+          git push -q -f origin "$branch"
+          body=$(printf '%s\n\n%s\n%s\n%s\n' "$(cat sync_summary.md)" \
+            "Before merging: write the **Result**, **Verification**, **Scope as stated** and **Area** lines of each new README," \
+            "add the paper to the area index and counts in README.md, and add a headline card if it earns one." \
+            "The site and STATUS pick up the new folders automatically.")
+          gh pr view "$branch" >/dev/null 2>&1 || gh pr create --base main --head "$branch" --title "Zenodo sync $(date -u +%F)" --body "$body"
