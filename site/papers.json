@@ -1,5 +1,89 @@
 [
   {
+    "folder": "2026-12-20-energy-conditions-of-a-positive-energy-warp-shell-certified",
+    "title": "Energy Conditions of a Positive-Energy Warp Shell, Certified at Every Point and for Every Observer",
+    "result": "_To be written at review._",
+    "verification": "_To be written at review._",
+    "scope": "_To be written at review._",
+    "area": "_To be written at review._",
+    "date": "2026-12-20",
+    "version": "0.9.0",
+    "doi": "10.5281/zenodo.25456814",
+    "record": 25456815,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 362,
+    "bundle_bytes": 197155609,
+    "files": 6
+  },
+  {
+    "folder": "2026-12-20-certified-adiabatic-preparation-of-the-su-n-lattice-gauge",
+    "title": "Certified Adiabatic Preparation of the SU(N) Lattice Gauge Vacuum at Strong Coupling",
+    "result": "_To be written at review._",
+    "verification": "_To be written at review._",
+    "scope": "_To be written at review._",
+    "area": "_To be written at review._",
+    "date": "2026-12-20",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25453948",
+    "record": 25453949,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 117,
+    "bundle_bytes": 269342,
+    "files": 5
+  },
+  {
+    "folder": "2026-12-20-a-partition-function-finite-size-criterion-for-wilson-lattice",
+    "title": "A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory",
+    "result": "_To be written at review._",
+    "verification": "_To be written at review._",
+    "scope": "_To be written at review._",
+    "area": "_To be written at review._",
+    "date": "2026-12-20",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25452047",
+    "record": 25452048,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 163,
+    "bundle_bytes": 460630,
+    "files": 5
+  },
+  {
+    "folder": "2026-12-19-strong-coupling-spectral-gaps-and-confinement-for-su-n",
+    "title": "Strong-Coupling Spectral Gaps and Confinement for SU(N) Lattice Gauge Hamiltonians",
+    "result": "_To be written at review._",
+    "verification": "_To be written at review._",
+    "scope": "_To be written at review._",
+    "area": "_To be written at review._",
+    "date": "2026-12-19",
+    "version": "1.4.1",
+    "doi": "10.5281/zenodo.25387058",
+    "record": 25430404,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 618,
+    "bundle_bytes": 20298176,
+    "files": 5
+  },
+  {
     "folder": "2026-12-06-replayable-lean-checked-distance-certificates-for-the-72-12",
     "title": "Replayable Lean-Checked Distance Certificates for the [[72,12,6]] and [[144,12,12]] Bivariate-Bicycle Codes",
     "result": "Lean-checked distances of [[72,12,6]] and the gross code [[144,12,12]], by a uniform certificate route.",
