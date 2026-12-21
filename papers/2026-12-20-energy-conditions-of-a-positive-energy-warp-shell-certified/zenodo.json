@@ -1,0 +1,50 @@
+{
+ "concept_doi": "10.5281/zenodo.25456814",
+ "record": 25456815,
+ "version": "0.9.0",
+ "publication_date": "2026-12-20",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "warpshell_energy_conditions.pdf",
+   "size": 371437,
+   "checksum": "md5:4bb1fab9f44e92b3d7afeae4a31a8021",
+   "url": "https://zenodo.org/api/records/25456815/files/warpshell_energy_conditions.pdf/content"
+  },
+  {
+   "key": "slipstream-warpshell-v0.9.0.zip.sha256",
+   "size": 98,
+   "checksum": "md5:98a28bf0169f08d7e355c7957648b211",
+   "url": "https://zenodo.org/api/records/25456815/files/slipstream-warpshell-v0.9.0.zip.sha256/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 1471,
+   "checksum": "md5:ac325292f93d3df28f462d89dfb44255",
+   "url": "https://zenodo.org/api/records/25456815/files/LICENSE.md/content"
+  },
+  {
+   "key": "companion_tension_design.pdf",
+   "size": 279860,
+   "checksum": "md5:a3a329d085029ff590f6e0a2259df8d8",
+   "url": "https://zenodo.org/api/records/25456815/files/companion_tension_design.pdf/content"
+  },
+  {
+   "key": "README.md",
+   "size": 5177,
+   "checksum": "md5:e77558307703b0115b8c04c60232ce2c",
+   "url": "https://zenodo.org/api/records/25456815/files/README.md/content"
+  },
+  {
+   "key": "slipstream-warpshell-v0.9.0.zip",
+   "size": 196497566,
+   "checksum": "md5:33f9e1e595b2eda3954bca8bf8ca1d58",
+   "url": "https://zenodo.org/api/records/25456815/files/slipstream-warpshell-v0.9.0.zip/content"
+  }
+ ]
+}
