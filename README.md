@@ -119,9 +119,31 @@ Exponential DNNF size lower bounds for directed and undirected Hamiltonicity, wi
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/area_codes.jpg" width="80" align="right" alt="">
+
+#### The exact joint quantum speed limit
+When both the mean energy and the energy spread of a quantum state are prescribed, the exact minimum time to reach any target fidelity is a **closed-form curve** between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp; the key inequality is also verified on 500,331 parameter rectangles in ball arithmetic.
+
+**[Paper folder](papers/2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum/)** · [DOI](https://doi.org/10.5281/zenodo.25546363)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/area_hubbard.jpg" width="80" align="right" alt="">
+
+#### Confinement-scale gaps for SU(N), every N
+Volume-uniform spectral gaps for the SU(N) lattice gauge Hamiltonian at strong coupling for **every N ≥ 3**, in a window uniform at fixed 't Hooft coupling, with constants checked in Lean 4; a partition-function finite-size test certified for Z₂ gauge theory in three and four dimensions.
+
+**[Paper folder](papers/2026-12-19-strong-coupling-spectral-gaps-and-confinement-for-su-n/)** · [DOI](https://doi.org/10.5281/zenodo.25387058)
+
+</td>
+</tr>
 </table>
 
-<div align="center"><b><a href="https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md">The full research record: all 39 results with their verification, scope and a milestone timeline →</a></b></div>
+<div align="center"><b><a href="https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md">The full research record: all 44 results with their verification, scope and a milestone timeline →</a></b></div>
 
 ## How these papers differ from a typical Lean paper
 

@@ -38,5 +38,15 @@
     "title": "Lower bounds in Lean 4",
     "text": "Exponential DNNF size lower bounds for directed and undirected Hamiltonicity, with matching upper-bound circuits, **117 audited theorems** and 130 DRAT-certified small cases.",
     "folder": "2026-11-27-machine-checked-exponential-dnnf-lower-bounds-for-directed-and"
+  },
+  {
+    "title": "The exact joint quantum speed limit",
+    "text": "When both the mean energy and the energy spread of a quantum state are prescribed, the exact minimum time to reach any target fidelity is a **closed-form curve** between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp; the key inequality is also verified on 500,331 parameter rectangles in ball arithmetic.",
+    "folder": "2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum"
+  },
+  {
+    "title": "Confinement-scale gaps for SU(N), every N",
+    "text": "Volume-uniform spectral gaps for the SU(N) lattice gauge Hamiltonian at strong coupling for **every N ≥ 3**, in a window uniform at fixed 't Hooft coupling, with constants checked in Lean 4; a partition-function finite-size test certified for Z₂ gauge theory in three and four dimensions.",
+    "folder": "2026-12-19-strong-coupling-spectral-gaps-and-confinement-for-su-n"
   }
 ]
