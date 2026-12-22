@@ -7,15 +7,15 @@
 ### The papers of the Christopher programme, each one checkable with a single command.
 
 [![Independent replay](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fchristopher-sl-labs%2Fresearch%2Fmain%2Fstatus%2Fbadge.json)](STATUS.md)
-![39 preprints](https://img.shields.io/badge/preprints-39-111)
+![44 preprints](https://img.shields.io/badge/preprints-44-111)
 ![Lean 4](https://img.shields.io/badge/kernel--checked-Lean%204-111)
 ![Zenodo](https://img.shields.io/badge/archive-Zenodo%20DOIs-111)
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>39</h2>preprints<br/><sub>September–December 2026</sub></td>
-<td align="center" width="25%"><h2>27</h2>with Lean 4<br/>kernel-checked components</td>
-<td align="center" width="25%"><h2>37</h2>with a replay<br/>or verification bundle</td>
+<td align="center" width="25%"><h2>44</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>30</h2>with Lean 4<br/>kernel-checked components</td>
+<td align="center" width="25%"><h2>42</h2>with a replay<br/>or verification bundle</td>
 <td align="center" width="25%"><h2>weekly</h2>independent replay<br/>on clean servers</td>
 </tr>
 </table>
@@ -167,10 +167,11 @@ Every paper is also re-verified **weekly on GitHub's own clean servers**, outsid
 
 ## Papers
 
-### <img src="assets/area_codes.jpg" width="36" align="center" alt=""> Quantum error correction and quantum information (3)
+### <img src="assets/area_codes.jpg" width="36" align="center" alt=""> Quantum error correction and quantum information (4)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
+| 2026-12-22 | [The Exact Joint Mean-Energy and Energy-Variance Quantum Speed Limit at Arbitrary Fidelity](papers/2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum/) | [PDF](papers/2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546363) | CC BY-NC 4.0 |
 | 2026-12-06 | [Replayable Lean-Checked Distance Certificates for the [[72,12,6]] and [[144,12,12]] Bivariate-Bicycle Codes](papers/2026-12-06-replayable-lean-checked-distance-certificates-for-the-72-12/) | [PDF](papers/2026-12-06-replayable-lean-checked-distance-certificates-for-the-72-12/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24947389) | CC BY-NC 4.0 |
 | 2026-10-14 | [New distance-12 bivariate-bicycle codes with 20 and 24 logical qubits: an exhaustive classification and checkable distances to 360 qubits (certificate release v1.0.0)](papers/2026-10-14-new-distance-12-bivariate-bicycle-codes-with-20-and/) | [PDF](papers/2026-10-14-new-distance-12-bivariate-bicycle-codes-with-20-and/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23382174) | CC BY-NC 4.0 |
 | 2026-10-05 | [Real quantum theory in the entanglement-swapping network: an exact strategy at 4√3 and machine-checked upper bounds](papers/2026-10-05-real-quantum-theory-in-the-entanglement-swapping-network-an/) | [PDF](papers/2026-10-05-real-quantum-theory-in-the-entanglement-swapping-network-an/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23164507) | CC BY 4.0 |
@@ -217,10 +218,14 @@ Every paper is also re-verified **weekly on GitHub's own clean servers**, outsid
 | 2026-11-25 | [Khrapchenko's Formula-Size Bound in Lean 4](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/) | [PDF](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24543149) | CC BY-NC 4.0 |
 | 2026-11-25 | [Two Constant-Language Witnesses and the Inclusion of P in EXPTIME for Platform Definitions in Lean 4](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/) | [PDF](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24545081) | CC BY-NC 4.0 |
 
-### <img src="assets/area_hubbard.jpg" width="36" align="center" alt=""> Mathematical physics and lattice models (7)
+### <img src="assets/area_hubbard.jpg" width="36" align="center" alt=""> Mathematical physics and lattice models (11)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
+| 2026-12-20 | [Energy Conditions of a Positive-Energy Warp Shell, Certified at Every Point and for Every Observer](papers/2026-12-20-energy-conditions-of-a-positive-energy-warp-shell-certified/) | [PDF](papers/2026-12-20-energy-conditions-of-a-positive-energy-warp-shell-certified/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25456814) | CC BY-NC 4.0 |
+| 2026-12-20 | [Certified Adiabatic Preparation of the SU(N) Lattice Gauge Vacuum at Strong Coupling](papers/2026-12-20-certified-adiabatic-preparation-of-the-su-n-lattice-gauge/) | [PDF](papers/2026-12-20-certified-adiabatic-preparation-of-the-su-n-lattice-gauge/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25453948) | CC BY-NC 4.0 |
+| 2026-12-20 | [A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory](papers/2026-12-20-a-partition-function-finite-size-criterion-for-wilson-lattice/) | [PDF](papers/2026-12-20-a-partition-function-finite-size-criterion-for-wilson-lattice/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25452047) | CC BY-NC 4.0 |
+| 2026-12-19 | [Strong-Coupling Spectral Gaps and Confinement for SU(N) Lattice Gauge Hamiltonians](papers/2026-12-19-strong-coupling-spectral-gaps-and-confinement-for-su-n/) | [PDF](papers/2026-12-19-strong-coupling-spectral-gaps-and-confinement-for-su-n/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25387058) | CC BY-NC 4.0 |
 | 2026-10-26 | [Global regularity for the Taylor-Green family up to |A|/nu = 28.5: a Lean proof](papers/2026-10-26-global-regularity-for-the-taylor-green-family-up-to/) | [PDF](papers/2026-10-26-global-regularity-for-the-taylor-green-family-up-to/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23677397) | CC BY-NC 4.0 |
 | 2026-10-23 | [Explicit Strong-Coupling Spectral Gaps for SU(2) and SU(3) Lattice Hamiltonians](papers/2026-10-23-explicit-strong-coupling-spectral-gaps-for-su-2-and/) | [PDF](papers/2026-10-23-explicit-strong-coupling-spectral-gaps-for-su-2-and/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23597996) | CC BY-NC 4.0 |
 | 2026-10-14 | [Twenty-Three Certified Decimals: Rigorous Ground-State Energies, Correlations and a Coupling Curve for the Half-Filled 4×4 Hubbard Model: certificate bundle v1.0.0](papers/2026-10-14-twenty-three-certified-decimals-rigorous-ground-state-energies-correlations/) | [PDF](papers/2026-10-14-twenty-three-certified-decimals-rigorous-ground-state-energies-correlations/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23381093) | CC BY-NC 4.0 |

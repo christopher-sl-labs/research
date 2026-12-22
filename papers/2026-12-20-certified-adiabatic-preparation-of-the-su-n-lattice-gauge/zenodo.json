@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.25453948",
+ "record": 25453949,
+ "version": "1.0.0",
+ "publication_date": "2026-12-20",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "README.md",
+   "size": 2002,
+   "checksum": "md5:3ec3c9af2f11102e65e78c1f7e845b60",
+   "url": "https://zenodo.org/api/records/25453949/files/README.md/content"
+  },
+  {
+   "key": "zenodo_ymprep_v1.0.0_2026-12-20.zip",
+   "size": 145581,
+   "checksum": "md5:e32157795da5795322931bf07a5052c6",
+   "url": "https://zenodo.org/api/records/25453949/files/zenodo_ymprep_v1.0.0_2026-12-20.zip/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 914,
+   "checksum": "md5:1b73fd46e9330c377b63991d7d8d4d63",
+   "url": "https://zenodo.org/api/records/25453949/files/LICENSE.md/content"
+  },
+  {
+   "key": "vacuum_preparation.pdf",
+   "size": 120743,
+   "checksum": "md5:175136d486fc212e8543cfbec1e2d01a",
+   "url": "https://zenodo.org/api/records/25453949/files/vacuum_preparation.pdf/content"
+  },
+  {
+   "key": "zenodo_ymprep_v1.0.0_2026-12-20.zip.sha256",
+   "size": 102,
+   "checksum": "md5:bf85f9ea94d85b649aa11cfaf7902e18",
+   "url": "https://zenodo.org/api/records/25453949/files/zenodo_ymprep_v1.0.0_2026-12-20.zip.sha256/content"
+  }
+ ]
+}

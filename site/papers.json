@@ -1,5 +1,110 @@
 [
   {
+    "folder": "2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum",
+    "title": "The Exact Joint Mean-Energy and Energy-Variance Quantum Speed Limit at Arbitrary Fidelity",
+    "result": "The exact lower bound on evolution time at any fidelity when both the mean energy and the energy spread are prescribed: a closed-form middle branch between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp (attained by effective two-level states, an unattained infimum beyond r*).",
+    "verification": "Elementary proof (quadratic dual certificate); the key inequality also verified in Arb ball arithmetic on 500,331 parameter rectangles covering δ ∈ [0.01, 0.90] with an exact tiling check; replay regenerates every number",
+    "scope": "Time-independent Hamiltonians, pure or mixed states with finite second energy moment; the ball-arithmetic check covers a stated sub-domain, the theorem rests on the proof",
+    "area": "Quantum error correction and quantum information",
+    "date": "2026-12-22",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25546363",
+    "record": 25546364,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 161,
+    "bundle_bytes": 61636639,
+    "files": 5
+  },
+  {
+    "folder": "2026-12-20-energy-conditions-of-a-positive-energy-warp-shell-certified",
+    "title": "Energy Conditions of a Positive-Energy Warp Shell, Certified at Every Point and for Every Observer",
+    "result": "The null, weak, strong and dominant energy conditions of the Fuchs et al. (2024) constant-velocity warp shell certified at every point of space and for every observer at v = 0.02 and 0.030, for every v ≤ 0.03024, with certified violations at v = 0.030375; shells certified at v = 0.045 and 0.050 by moving the shift transition.",
+    "verification": "Validated interval enclosures and an exact-rational all-observer audit in Rust; selected certificates fully replayed in the Lean 4 kernel",
+    "scope": "Version 0.9.0; a continuum model of the published shell with two pressure models; the shells are not claimed to be physical beyond the energy conditions checked",
+    "area": "Mathematical physics and lattice models",
+    "date": "2026-12-20",
+    "version": "0.9.0",
+    "doi": "10.5281/zenodo.25456814",
+    "record": 25456815,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 362,
+    "bundle_bytes": 197155609,
+    "files": 6
+  },
+  {
+    "folder": "2026-12-20-certified-adiabatic-preparation-of-the-su-n-lattice-gauge",
+    "title": "Certified Adiabatic Preparation of the SU(N) Lattice Gauge Vacuum at Strong Coupling",
+    "result": "Assuming the strong-coupling volume-uniform gap, explicit guarantees for preparing the SU(N) Kogut–Susskind vacuum: exponential localisation in representation space, a finite truncation with a simple gapped ground state, and an adiabatic time quadratic in the number of plaquettes.",
+    "verification": "All constants explicit; the paper's table is computed in exact integer and rational arithmetic (rounding unfavourably) by a Rust tool and regenerated on replay",
+    "scope": "Conditional on the proved strong-coupling gap; constants are explicit but not optimised",
+    "area": "Mathematical physics and lattice models",
+    "date": "2026-12-20",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25453948",
+    "record": 25453949,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 117,
+    "bundle_bytes": 269342,
+    "files": 5
+  },
+  {
+    "folder": "2026-12-20-a-partition-function-finite-size-criterion-for-wilson-lattice",
+    "title": "A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory",
+    "result": "A finite test on partition functions of periodic boxes that implies a volume-uniform transfer-matrix gap in any dimension, verified at strong coupling for SU(N) and certified for Z₂ gauge theory in three dimensions up to β ≈ 0.65 and in four up to β ≈ 0.14.",
+    "verification": "Self-contained proof; certificates in rigorously rounded arithmetic (Rust, standard library only); the scalar inequalities, recursion and iteration formalised in Lean 4 with an axiom audit; replay regenerates the paper",
+    "scope": "No priority claimed for the doubling mechanism (the 2D case and higher-dimensional versions appeared in recent work); the finite-size inequality is verified only in an explicit strong-coupling range",
+    "area": "Mathematical physics and lattice models",
+    "date": "2026-12-20",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25452047",
+    "record": 25452048,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 163,
+    "bundle_bytes": 460630,
+    "files": 5
+  },
+  {
+    "folder": "2026-12-19-strong-coupling-spectral-gaps-and-confinement-for-su-n",
+    "title": "Strong-Coupling Spectral Gaps and Confinement for SU(N) Lattice Gauge Hamiltonians",
+    "result": "Volume-uniform spectral gaps for the SU(N) Kogut–Susskind Hamiltonian at strong coupling for every N ≥ 3, including a window uniform at fixed 't Hooft coupling, with Poincaré and log-Sobolev inequalities for the vacuum, adjoint screening and spatial Wilson-loop bounds.",
+    "verification": "Bakry–Émery curvature bounds with lattice sums in exact rational arithmetic; the algebraic steps, constants and certificates checked in Lean 4; tamper suite rejects altered inputs",
+    "scope": "Strong coupling only, in explicit windows; finite lattices of sufficient side; the dependence on N is as displayed",
+    "area": "Mathematical physics and lattice models",
+    "date": "2026-12-19",
+    "version": "1.4.1",
+    "doi": "10.5281/zenodo.25387058",
+    "record": 25430404,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 618,
+    "bundle_bytes": 20298176,
+    "files": 5
+  },
+  {
     "folder": "2026-12-06-replayable-lean-checked-distance-certificates-for-the-72-12",
     "title": "Replayable Lean-Checked Distance Certificates for the [[72,12,6]] and [[144,12,12]] Bivariate-Bicycle Codes",
     "result": "Lean-checked distances of [[72,12,6]] and the gross code [[144,12,12]], by a uniform certificate route.",

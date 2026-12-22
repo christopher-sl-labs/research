@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.25546363",
+ "record": 25546364,
+ "version": "1.0.0",
+ "publication_date": "2026-12-22",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "joint_speed_limit_v1.0.0_2026-12-22.zip.sha256",
+   "size": 106,
+   "checksum": "md5:736eaf06aa5cc142bab3457038c303ba",
+   "url": "https://zenodo.org/api/records/25546364/files/joint_speed_limit_v1.0.0_2026-12-22.zip.sha256/content"
+  },
+  {
+   "key": "README.md",
+   "size": 2661,
+   "checksum": "md5:72f0c9052849ae64781e5c65668fc3c1",
+   "url": "https://zenodo.org/api/records/25546364/files/README.md/content"
+  },
+  {
+   "key": "joint_speed_limit_v1.0.0.pdf",
+   "size": 165080,
+   "checksum": "md5:70da468dbcb8e34d62ac52e2b4061b72",
+   "url": "https://zenodo.org/api/records/25546364/files/joint_speed_limit_v1.0.0.pdf/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 946,
+   "checksum": "md5:448548db77305cefa4d3b2b81dd1e0eb",
+   "url": "https://zenodo.org/api/records/25546364/files/LICENSE.md/content"
+  },
+  {
+   "key": "joint_speed_limit_v1.0.0_2026-12-22.zip",
+   "size": 61467846,
+   "checksum": "md5:abc2030d7d118ef411ddc8770598e6b2",
+   "url": "https://zenodo.org/api/records/25546364/files/joint_speed_limit_v1.0.0_2026-12-22.zip/content"
+  }
+ ]
+}
