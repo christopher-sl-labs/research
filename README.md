@@ -14,7 +14,7 @@
 <table>
 <tr>
 <td align="center" width="25%"><h2>44</h2>preprints<br/><sub>September–December 2026</sub></td>
-<td align="center" width="25%"><h2>30</h2>with Lean 4<br/>kernel-checked components</td>
+<td align="center" width="25%"><h2>31</h2>with Lean 4<br/>kernel-checked components</td>
 <td align="center" width="25%"><h2>42</h2>with a replay<br/>or verification bundle</td>
 <td align="center" width="25%"><h2>weekly</h2>independent replay<br/>on clean servers</td>
 </tr>
@@ -125,7 +125,7 @@ Exponential DNNF size lower bounds for directed and undirected Hamiltonicity, wi
 <img src="assets/area_codes.jpg" width="80" align="right" alt="">
 
 #### The exact joint quantum speed limit
-When both the mean energy and the energy spread of a quantum state are prescribed, the exact minimum time to reach any target fidelity is a **closed-form curve** between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp; the key inequality is also verified on 500,331 parameter rectangles in ball arithmetic.
+When both the mean energy and the energy spread of a quantum state are prescribed, the exact minimum time to reach any target fidelity is a **closed-form curve** between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp; the key inequality and the attaining branches are checked in Lean 4, and the inequality is also verified on 500,331 parameter rectangles in ball arithmetic. Version 2.1.0 adds the finite-spectral-width divergence and third-moment asymptotics.
 
 **[Paper folder](papers/2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum/)** · [DOI](https://doi.org/10.5281/zenodo.25546363)
 

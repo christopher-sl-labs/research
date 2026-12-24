@@ -1,8 +1,8 @@
 {
  "concept_doi": "10.5281/zenodo.25546363",
- "record": 25546364,
- "version": "1.0.0",
- "publication_date": "2026-12-22",
+ "record": 25599481,
+ "version": "2.1.0",
+ "publication_date": "2026-12-24",
  "license": "cc-by-nc-4.0",
  "creators": [
   "Daugherty, Bryan W.",
@@ -11,34 +11,34 @@
  ],
  "files": [
   {
-   "key": "joint_speed_limit_v1.0.0_2026-12-22.zip.sha256",
-   "size": 106,
-   "checksum": "md5:736eaf06aa5cc142bab3457038c303ba",
-   "url": "https://zenodo.org/api/records/25546364/files/joint_speed_limit_v1.0.0_2026-12-22.zip.sha256/content"
+   "key": "joint_speed_limit_v2.1.0.pdf",
+   "size": 255862,
+   "checksum": "md5:9cf0ff705be2a1f4350814e1cc25e828",
+   "url": "https://zenodo.org/api/records/25599481/files/joint_speed_limit_v2.1.0.pdf/content"
   },
   {
-   "key": "README.md",
-   "size": 2661,
-   "checksum": "md5:72f0c9052849ae64781e5c65668fc3c1",
-   "url": "https://zenodo.org/api/records/25546364/files/README.md/content"
-  },
-  {
-   "key": "joint_speed_limit_v1.0.0.pdf",
-   "size": 165080,
-   "checksum": "md5:70da468dbcb8e34d62ac52e2b4061b72",
-   "url": "https://zenodo.org/api/records/25546364/files/joint_speed_limit_v1.0.0.pdf/content"
+   "key": "joint_speed_limit_v2.1.0_2026-12-24.zip",
+   "size": 59705364,
+   "checksum": "md5:cf0396cca18c6723d6f7920b243520c3",
+   "url": "https://zenodo.org/api/records/25599481/files/joint_speed_limit_v2.1.0_2026-12-24.zip/content"
   },
   {
    "key": "LICENSE.md",
-   "size": 946,
-   "checksum": "md5:448548db77305cefa4d3b2b81dd1e0eb",
-   "url": "https://zenodo.org/api/records/25546364/files/LICENSE.md/content"
+   "size": 990,
+   "checksum": "md5:ff34d8b901c3cb7153e7298c2849cdb1",
+   "url": "https://zenodo.org/api/records/25599481/files/LICENSE.md/content"
   },
   {
-   "key": "joint_speed_limit_v1.0.0_2026-12-22.zip",
-   "size": 61467846,
-   "checksum": "md5:abc2030d7d118ef411ddc8770598e6b2",
-   "url": "https://zenodo.org/api/records/25546364/files/joint_speed_limit_v1.0.0_2026-12-22.zip/content"
+   "key": "joint_speed_limit_v2.1.0_2026-12-24.zip.sha256",
+   "size": 106,
+   "checksum": "md5:8983a6c6369837c8bdc0f6ba636c3a53",
+   "url": "https://zenodo.org/api/records/25599481/files/joint_speed_limit_v2.1.0_2026-12-24.zip.sha256/content"
+  },
+  {
+   "key": "README.md",
+   "size": 4837,
+   "checksum": "md5:6a1b8371b250bc0e6e2ed3d1d06bf716",
+   "url": "https://zenodo.org/api/records/25599481/files/README.md/content"
   }
  ]
 }

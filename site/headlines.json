@@ -41,7 +41,7 @@
   },
   {
     "title": "The exact joint quantum speed limit",
-    "text": "When both the mean energy and the energy spread of a quantum state are prescribed, the exact minimum time to reach any target fidelity is a **closed-form curve** between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp; the key inequality is also verified on 500,331 parameter rectangles in ball arithmetic.",
+    "text": "When both the mean energy and the energy spread of a quantum state are prescribed, the exact minimum time to reach any target fidelity is a **closed-form curve** between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp; the key inequality and the attaining branches are checked in Lean 4, and the inequality is also verified on 500,331 parameter rectangles in ball arithmetic. Version 2.1.0 adds the finite-spectral-width divergence and third-moment asymptotics.",
     "folder": "2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum"
   },
   {

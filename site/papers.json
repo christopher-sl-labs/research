@@ -2,22 +2,22 @@
   {
     "folder": "2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum",
     "title": "The Exact Joint Mean-Energy and Energy-Variance Quantum Speed Limit at Arbitrary Fidelity",
-    "result": "The exact lower bound on evolution time at any fidelity when both the mean energy and the energy spread are prescribed: a closed-form middle branch between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp (attained by effective two-level states, an unattained infimum beyond r*).",
-    "verification": "Elementary proof (quadratic dual certificate); the key inequality also verified in Arb ball arithmetic on 500,331 parameter rectangles covering δ ∈ [0.01, 0.90] with an exact tiling check; replay regenerates every number",
-    "scope": "Time-independent Hamiltonians, pure or mixed states with finite second energy moment; the ball-arithmetic check covers a stated sub-domain, the theorem rests on the proof",
+    "result": "The exact lower bound on evolution time at any fidelity when both the mean energy and the energy spread are prescribed: a closed-form middle branch between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp (attained by effective two-level states, an unattained infimum beyond r*). Version 2.1.0 adds the finite-spectral-width regime (the least time diverges as the window approaches the Bhatia–Davis minimum, with the exact rate), third-moment budget asymptotics (plateau branches, the 1/κ approach, boundary layers with exponents 1 and 1/2) and attainment at finite budget.",
+    "verification": "Elementary proof (quadratic dual certificate); the key inequality, the MT and middle branches with their attaining measures, the passage from finite-dimensional Hamiltonians and the finite-width lower bounds checked in Lean 4 with Mathlib; the key inequality also verified in Arb ball arithmetic on 500,331 parameter rectangles covering δ ∈ [0.01, 0.90] with an exact tiling check, and the large-budget upper bounds certified in Arb; replay regenerates every number",
+    "scope": "Time-independent Hamiltonians, pure or mixed states with finite second energy moment; the finite-width and third-moment results as stated in Sections 4–5; the ball-arithmetic check covers a stated sub-domain, the theorems rest on the proofs and the Lean-checked components",
     "area": "Quantum error correction and quantum information",
-    "date": "2026-12-22",
-    "version": "1.0.0",
+    "date": "2026-12-24",
+    "version": "2.1.0",
     "doi": "10.5281/zenodo.25546363",
-    "record": 25546364,
+    "record": 25599481,
     "license": "cc-by-nc-4.0",
     "creators": [
       "Daugherty, Bryan W.",
       "Ward, Gregory",
       "Ryan, Shawn"
     ],
-    "pdf_kb": 161,
-    "bundle_bytes": 61636639,
+    "pdf_kb": 249,
+    "bundle_bytes": 59967159,
     "files": 5
   },
   {
