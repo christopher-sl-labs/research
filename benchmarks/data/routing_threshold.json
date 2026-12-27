@@ -1,0 +1,4 @@
+{
+ "large_n_annealer_threshold_vertices": 65536,
+ "meaning": "graphs with at least this many vertices that no earlier clause intercepts go to the plain annealer"
+}

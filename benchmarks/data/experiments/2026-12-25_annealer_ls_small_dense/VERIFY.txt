@@ -1,0 +1,5 @@
+prereg_verify 2026-12-25_annealer_ls_small_dense (results/2026-12-25_annealer_ls_small_dense)
+  records 720 of 720 planned, valid 720
+  graphs verified 60 of 60 sealed
+  partitions recounted 720, agreeing with the recorded cut 720
+  result: verified (0 failure(s))

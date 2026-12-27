@@ -1,0 +1,7 @@
+prereg_verify 2026-12-23_night (research/paired_exp/results/2026-12-23_night)
+  records 810 of 810 planned, valid 805
+  graphs verified 46 of 46 sealed
+  partitions recounted 810, agreeing with the recorded cut 810
+  engine_sha256: unchanged = false
+  engine_binary_sha256: unchanged = false
+  result: verified (0 failure(s))

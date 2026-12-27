@@ -1,0 +1,6 @@
+{"g":"G22","m":"auto","cut":"13358","method":"ensemble","wall_s":59.38,"clause":"fallback"}
+{"g":"G22","m":"ensemble","cut":"13358","method":"ensemble","wall_s":59.38,"clause":"explicit_request"}
+{"g":"G55","m":"auto","cut":"10293","method":"reduce_annealer","wall_s":60,"clause":"reducible_large_sparse"}
+{"g":"G55","m":"ensemble","cut":"10284","method":"ensemble","wall_s":59.38,"clause":"explicit_request"}
+{"g":"G81","m":"auto","cut":"14038","method":"annealer_strips","wall_s":59.7,"clause":"validated_torus"}
+{"g":"G81","m":"ensemble","cut":"13982","method":"ensemble","wall_s":59.35,"clause":"explicit_request"}

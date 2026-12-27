@@ -20,7 +20,7 @@
 </tr>
 </table>
 
-**[🔎 Browse and filter all papers](https://christopher-sl-labs.github.io/research/)** · **[Headline discoveries](#headline-discoveries)** · **[How they differ](#how-these-papers-differ-from-a-typical-lean-paper)** · **[Verify a result](#verify-a-result)** · **[Replay status](STATUS.md)** · **[All papers](#papers)** · **[Christopher](https://github.com/christopher-sl-labs)**
+**[🔎 Browse and filter all papers](https://christopher-sl-labs.github.io/research/)** · **[Benchmarks](BENCHMARKS.md)** · **[Headline discoveries](#headline-discoveries)** · **[How they differ](#how-these-papers-differ-from-a-typical-lean-paper)** · **[Verify a result](#verify-a-result)** · **[Replay status](STATUS.md)** · **[All papers](#papers)** · **[Christopher](https://github.com/christopher-sl-labs)**
 
 </div>
 
@@ -180,6 +180,10 @@ Concrete examples:
 - **Closing open intervals.** AES five rounds moved from [157, 169] to [exactly 169](https://doi.org/10.5281/zenodo.24838040), and the IEEE 118-bus switching gap from 0.39% to [below 5.33×10⁻¹⁰](https://doi.org/10.5281/zenodo.23552322).
 - **Formal proofs past the published range.** [Taylor–Green regularity](https://doi.org/10.5281/zenodo.23677397) is proved in Lean up to \|A\|/ν = 28.5, against about 17.59 from earlier published work.
 
+
+## Benchmarks
+
+**[BENCHMARKS.md](BENCHMARKS.md)** is generated from the public benchmark data in [`benchmarks/data/`](benchmarks/data/): the sealed miniF2F and PutnamBench evaluation, Max-Cut at 2^26 vertices within laptop memory, G-set reference points, the preregistered solver experiments with their recounted witnesses (including the hypotheses that were not met), the test suites and the platform record. Every number on that page is read from a data file by `tools/build_benchmarks.sh`.
 
 ## Verify a result
 

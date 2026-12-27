@@ -1,0 +1,57 @@
+{
+ "schema": "lean-bench-meta/1",
+ "manifest_sha256": "d2aa6fdda2434fbd0bab15406867a68d2e3c2cf4b698cbef94d1a4c8f5d4ec50",
+ "budget": {
+  "k": 8,
+  "task_seconds": 600,
+  "gen_seconds": 60,
+  "check_seconds": 90
+ },
+ "max_tokens": 1024,
+ "model_file": "an open-weight 8-billion-parameter Lean 4 prover, 4-bit quantised (model name withheld; the file's sha256 is kept)",
+ "model_sha256": "919203ed088d6260fbbe124688ca04cb3e213cf63a9ed35346c69e4bec914c02",
+ "model_quantisation": "Q4_K_M",
+ "toolchain": "leanprover/lean4:v4.33.1",
+ "lake_manifest_sha256": "c034ef883abb23d81cb268020cd24f5368d63a1d8ea72cc9cd7832911ec62312",
+ "minif2f_commit": "5746b7d6c47855ce1294bed87329618ff7f1bc31",
+ "putnam_commit": "5fb50bbcdc24954889e571005dee91c199384360",
+ "selection_rule": "sorted ids; index floor(i*N/k); non-elaborating statement replaced by the next elaborating id",
+ "pools": {
+  "pilot_valid": {
+   "pool": 244,
+   "chosen": 8,
+   "excluded": 0
+  },
+  "minif2f_test": {
+   "pool": 244,
+   "chosen": 64,
+   "excluded": 0
+  },
+  "putnam": {
+   "pool": 326,
+   "chosen": 16,
+   "excluded": 0
+  }
+ },
+ "run_start_utc": "2026-12-25T17:35:52Z",
+ "transparency_log": "Rekor (Sigstore public instance)",
+ "log_index": 4584884794,
+ "sealed_utc": "2026-12-25T18:21:32Z",
+ "sealed_after_start": true,
+ "result_rows": 80,
+ "resumed": {
+  "rows": 5,
+  "rows_before_stop": 75,
+  "task_ids": [
+   "putnam_2002_b6",
+   "putnam_2005_b5",
+   "putnam_2010_a5",
+   "putnam_2013_b5",
+   "putnam_2018_b2"
+  ],
+  "splits": [
+   "putnam"
+  ],
+  "reason": "first supervisor stopped with PermissionError from os.killpg in its timeout handling after 75 of 80 tasks"
+ }
+}

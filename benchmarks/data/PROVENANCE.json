@@ -1,0 +1,393 @@
+{
+ "collected_from": "the authors' repository (paths redacted)",
+ "redactions": [
+  "home-directory paths -> <repo>/ or <home>/",
+  "internal solver and crate labels -> role names (agent, annealer, annealer_ls, ensemble, ensemble_restarts, reduce_annealer, solver core, tool front end); the mapping is held by the authors",
+  "runs.jsonl: fields kept = id, attempt, order, cell, perm, size, instance, instance_sha256, graph_sha256, gseed, sseed, budget, arm, arm_resolved, method, cut, abs_mass, valid, exit, timed_out, started_utc, engine_wall_s, max_rss_mib, partition_sha256, class; manifest.json/config.json reduced to alpha, analysis_sha256, analysis_tool, created_utc, engine_path_sha256, engine_sha256, generated_utc, git_rev, host_profile, name, programme, question, registered_utc, title"
+ ],
+ "originals": {
+  "papers.json": {
+   "source": "public research index (GitHub)",
+   "sha256_original": "25da08f947a2976788ebe5252cebd0e58775ed6a7ebcf2144b0029847ab48876",
+   "sha256_copy": "25da08f947a2976788ebe5252cebd0e58775ed6a7ebcf2144b0029847ab48876"
+  },
+  "competition_block.md": {
+   "source": "public profile README (GitHub)",
+   "sha256_original": "fcfa540af914353a40aef18f80e4d1a23ae3c172c994a779f71ff17bdec62454",
+   "sha256_copy": "a8cc85360cd39a5ac4396b56236c044cb511c63b0110ce3e089c39f4132b95db",
+   "note": "competition block only"
+  },
+  "experiments/2026-12-23_night/ANALYSIS.md": {
+   "source": "experiment 2026-12-23_night: ANALYSIS.md",
+   "sha256_original": "01ddbe34c23a924ef322b7bf81f68743a7cf6022ca79a39a437aaf9a67d3d1b9",
+   "sha256_copy": "095a44b8fd30a3544109f58f0142226d500a60e38d738f36bfe2f9ddbaa5f25c"
+  },
+  "experiments/2026-12-23_night/plan.tsv": {
+   "source": "experiment 2026-12-23_night: plan.tsv",
+   "sha256_original": "2fe246062315feb6aa3c488c86514fd3b47f203db7a975272f71d1eab6401a30",
+   "sha256_copy": "359d219b3e3faeae2636295bdf3374e52c6c904043b940e44df0093231caffc1"
+  },
+  "experiments/2026-12-23_night/VERIFY.txt": {
+   "source": "experiment 2026-12-23_night: VERIFY.txt",
+   "sha256_original": "84bc827c8c283f2e01213c4ee8f0812bc4a67dbe60346e0db69773000af31bac",
+   "sha256_copy": "fe9bf2948d53da143965d78309277b1f77540983418db3295e8907ac3feec47d"
+  },
+  "experiments/2026-12-23_night/manifest_public.json": {
+   "source": "experiment 2026-12-23_night: sealed manifest",
+   "sha256_original": "e6f203a2016017e505c8eb676d05c0a5437990a14cbd028edb484372c7ac3899",
+   "sha256_copy": "c810e2c408c6df81e9a75008c86a679e38779e1c5a3e146eedb57b35f9c46fdb",
+   "note": "reduced to public fields"
+  },
+  "experiments/2026-12-23_night/runs.jsonl": {
+   "source": "experiment 2026-12-23_night: run records",
+   "sha256_original": "e1d579abcf9a512e3c4366f5268ff7dc76399c361e2afe469f38174e2a85cc25",
+   "sha256_copy": "71ce140852c27324ddd868800f74751f081268789c64a2b90bc35eede8fb2cbc",
+   "note": "fields reduced"
+  },
+  "experiments/2026-12-23_followup/ANALYSIS.md": {
+   "source": "experiment 2026-12-23_followup: ANALYSIS.md",
+   "sha256_original": "9a3c55d6769d8635bbb2ceb3a07462757c780f74c8ab4b38fc0d11bae42238b2",
+   "sha256_copy": "b9eb31c198591d7ec312c7cd682671c011d611590250e0a3782e4476166aa7e9"
+  },
+  "experiments/2026-12-23_followup/plan.tsv": {
+   "source": "experiment 2026-12-23_followup: plan.tsv",
+   "sha256_original": "e239e8859353e9d06bf4362fb1f0285b2cd28c180b40c4ceb4a90f047c062ced",
+   "sha256_copy": "58b9a488841c4ae7bab704be2d6f6118e5488a24ff5f1f2a646811a68cefe533"
+  },
+  "experiments/2026-12-23_followup/VERIFY.txt": {
+   "source": "experiment 2026-12-23_followup: VERIFY.txt",
+   "sha256_original": "62e4bc1d31016e2e125e92ede59269d8cfa7716b07c845381ed9d9b95a1140a2",
+   "sha256_copy": "fe823f19bad576227a3d2eb52a44588e5d368b5d7d8eb9438f8008296e095f5e"
+  },
+  "experiments/2026-12-23_followup/manifest_public.json": {
+   "source": "experiment 2026-12-23_followup: sealed manifest",
+   "sha256_original": "147568d8a9f5b89a6b9f926bee5e7be88b59dd3e093ccd7987db8ce2a07c0e1e",
+   "sha256_copy": "6fe9839c128d7b98ca0df67b577dbebca4a92155846c484a327e09b60d2d9f02",
+   "note": "reduced to public fields"
+  },
+  "experiments/2026-12-23_followup/runs.jsonl": {
+   "source": "experiment 2026-12-23_followup: run records",
+   "sha256_original": "73c7e51f40e9f54f5a144f57d03e3be4f6d8a588ec20060a48e44d34e98cf255",
+   "sha256_copy": "b14a3cad308034a70911d2b4db91b3f5b2b0219661c3a0914214771b314fb1e2",
+   "note": "fields reduced"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/ANALYSIS.md": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: ANALYSIS.md",
+   "sha256_original": "5914476e1d67cba6d4635490e683d91acd8bd5bede97abebec6c4034f98c8cab",
+   "sha256_copy": "eaa39f347fdd0f9982a72e30af7defb644948e0bca53d09a9af91509f4e0e98f"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/plan.tsv": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: plan.tsv",
+   "sha256_original": "134957a6562b433eeb4c8d4f02dd13fb2e70c892959c4993fa16a5c6e2b9b9fd",
+   "sha256_copy": "ff47b6410040103e7cadbedf59fd2cc1eeb920cccc0991a99d20795b4f06b271"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/VERIFY.txt": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: VERIFY.txt",
+   "sha256_original": "20dadb4303d685a891aaea89855e64c9791fff68cac1c8debf32ccba085cbeaf",
+   "sha256_copy": "9e0827fcb305908aa2feca35a00942a68cce7ff33ca944fe81f291a47bb8f6f6"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/instance_sha256.json": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: instance hashes",
+   "sha256_original": "aac249415115e6cee4e069c8442de6d880ad276606f2eec69a3bfc52e39249be",
+   "sha256_copy": "fd46c2cee19360bf2d24ba227919ff70792d1bc86c777a0b15707fc424635a28",
+   "note": "12 instance hashes merged"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/manifest_public.json": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: sealed manifest",
+   "sha256_original": "c51dbb2097c3dc26243cd9d23349bab83cb5ee44d677a6c2b583a401f37761fb",
+   "sha256_copy": "be9abe67ea15e7f17e896f41e568416234a5415566407e1bbb2389616fbc297f",
+   "note": "reduced to public fields"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/runs.jsonl": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: run records",
+   "sha256_original": "dc4b4683b96e460b111c0a3cb7774fb31ab35d85ab14667f26fa61489c5b20e5",
+   "sha256_copy": "2b6833bd39897b8f8602bc82a92a3b87ddf238452faf14aabbdd69099b2cfbf4",
+   "note": "fields reduced"
+  },
+  "experiments/2026-12-24_restart_small_dense/ANALYSIS.md": {
+   "source": "experiment 2026-12-24_restart_small_dense: ANALYSIS.md",
+   "sha256_original": "60bbbc6f045a0370a7b80fcb7c26782c829db33811cf4120abcfda9d57f84d36",
+   "sha256_copy": "0ecab3a53776b688f2189e97ec2681500a928b1fc5f2b14cfc3dfa8e47bf4dc9"
+  },
+  "experiments/2026-12-24_restart_small_dense/plan.tsv": {
+   "source": "experiment 2026-12-24_restart_small_dense: plan.tsv",
+   "sha256_original": "f7f63aa820b720abfc32321d5d750eb4f0800c4a729f0ecb54e4ac8c086cef6a",
+   "sha256_copy": "7224c0c2d50ff28c3ebcb7ac9777f090d0a8173a7f0e6064a526302ca090b565"
+  },
+  "experiments/2026-12-24_restart_small_dense/VERIFY.json": {
+   "source": "experiment 2026-12-24_restart_small_dense: VERIFY.json",
+   "sha256_original": "951e7635293ce029980c017c1d4f300aad5c0517569c395e9203a50357ac2a80",
+   "sha256_copy": "0b566e5a17044abba513e8aadd7f49e817ccd4f14c82928e4d6bd39322b2b22c"
+  },
+  "experiments/2026-12-24_restart_small_dense/VERIFY.txt": {
+   "source": "experiment 2026-12-24_restart_small_dense: VERIFY.txt",
+   "sha256_original": "d0af2268cd1ed9b1c594554594c870880e106629932a4a162a9a734267b72ae3",
+   "sha256_copy": "5e84033798445d8ea1b9212555950f6a87dc6756e061562cae1dbd975e6e2cbb"
+  },
+  "experiments/2026-12-24_restart_small_dense/instance_sha256.json": {
+   "source": "experiment 2026-12-24_restart_small_dense: instance hashes",
+   "sha256_original": "aac249415115e6cee4e069c8442de6d880ad276606f2eec69a3bfc52e39249be",
+   "sha256_copy": "fd46c2cee19360bf2d24ba227919ff70792d1bc86c777a0b15707fc424635a28",
+   "note": "12 instance hashes merged"
+  },
+  "experiments/2026-12-24_restart_small_dense/manifest_public.json": {
+   "source": "experiment 2026-12-24_restart_small_dense: sealed manifest",
+   "sha256_original": "0bd10395bd3bf250a2b53ed204386cd45c5b26d3dc314be310e1c87356b64d57",
+   "sha256_copy": "9d5633cd45568f474724c4162c04d69cc6710ebfffc53f1af92002cdb3c1d816",
+   "note": "reduced to public fields"
+  },
+  "experiments/2026-12-24_restart_small_dense/runs.jsonl": {
+   "source": "experiment 2026-12-24_restart_small_dense: run records",
+   "sha256_original": "e33b44f8532cd6e2fe8bcda0318e750ba0ba6814757569cb112c034381b7a852",
+   "sha256_copy": "2496ea05297336e70c2ae4a2971ad0c6294c4c5e876d12964119bacff216bf24",
+   "note": "fields reduced"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/ANALYSIS.md": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: ANALYSIS.md",
+   "sha256_original": "a435435472385f749c4f74126deaff954153c9df77e7ce3556dbde7de10aa375",
+   "sha256_copy": "d51d5cf3b6bc253526a5e7c5313ded6808fbac872c1166f05d5f11f3a75a2cd9"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/plan.tsv": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: plan.tsv",
+   "sha256_original": "a9eb0ce2f386c3573c44f709683cc1ba8c532b0eaa5e08648ccfffb000f5cbe3",
+   "sha256_copy": "59a3212ad80d57e91bef9fa3c8a0a8fa8c4423ef8574a64172de467b4ea0f1b4"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/VERIFY.json": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: VERIFY.json",
+   "sha256_original": "367f85950fa2cf94be838c657fa12e48d3c9a41875fbfa6e23cb72102f103e02",
+   "sha256_copy": "1c8fede6360c9be31fb70397913f86dc64d4c2d4f96bcd3a047158b3b36e00c1"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/RECOMPUTE.md": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: RECOMPUTE.md",
+   "sha256_original": "9fe90c8906c7d86cf61195f1d259a60ab57c0b1bc59ebc3664ca6554fc6726b4",
+   "sha256_copy": "9fe90c8906c7d86cf61195f1d259a60ab57c0b1bc59ebc3664ca6554fc6726b4"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/graphs.json": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: graphs.json",
+   "sha256_original": "38edd58d41d475734d7790b4c55bdebfcd64264815119eedb3015b8a6cf57eeb",
+   "sha256_copy": "38edd58d41d475734d7790b4c55bdebfcd64264815119eedb3015b8a6cf57eeb"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/manifest_public.json": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: sealed manifest",
+   "sha256_original": "475f57ba7438827a1eb34cf20c1816f0ba631aabc56bf00248a41e96291b8bf5",
+   "sha256_copy": "1a8847bc56f225cf3ff8426df22cb3ba54644eb2e61006337ecde646eaf17cc0",
+   "note": "reduced to public fields"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/runs.jsonl": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: run records",
+   "sha256_original": "993e9c122d6e415d1a8ef4bcfeeba0000f382e0bfe23a83ab776f0164e32a1e0",
+   "sha256_copy": "b8a4013dd600d28f84ff98c80cabed1c6e44a6b0333e268ce9a3c0d4b6ec8c56",
+   "note": "fields reduced"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/ANALYSIS.md": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: ANALYSIS.md",
+   "sha256_original": "da13b844bd207ff7b2b822478a62ddbb6d3a84476855dc579a22b40d7cbb51c4",
+   "sha256_copy": "585b7a65561400c099efabc574c3ddb2fe13b437f51df2fe3b0b4b9df58f5c00"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/plan.tsv": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: plan.tsv",
+   "sha256_original": "631d925992bf626fa09cbdcf92bd9b1d7cc8b3a8437c459643a3200449172ec9",
+   "sha256_copy": "b9f5c4b9a8f85eac18822bf2026310e4bc60b567bc88a987a62fbd49194bece4"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/VERIFY.txt": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: VERIFY.txt",
+   "sha256_original": "5fb170fde4dcdbf205dda1a1ba3899c4f7705be567cf0311a394738d0666836d",
+   "sha256_copy": "fc407c7f15fc8809f7ee46cfeebba259f7f65e07a80e0e92b6be8273ac05c9e5"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/BLS_TAIL_SUPPLEMENT.md": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: BLS_TAIL_SUPPLEMENT.md",
+   "sha256_original": "bb84f1d690df7bfe816243d53bad53d96374801b91436706c4620a640b3a3c4f",
+   "sha256_copy": "64463af725e860ffa525249d1c8901e75e9a6343017a36e88588e2431852e2bc"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/graphs.json": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: graphs.json",
+   "sha256_original": "66698473fe0f070120a4e7c809a7835dacf1a47ebe5001c54628d26aad019652",
+   "sha256_copy": "66698473fe0f070120a4e7c809a7835dacf1a47ebe5001c54628d26aad019652"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/manifest_public.json": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: sealed manifest",
+   "sha256_original": "4572f3adfd73b9d35adff46be84e88e2c2c37d2608a9772606ca6b80d5bb536a",
+   "sha256_copy": "021dd0ed69c3ba2310e09cfd8ac197ed94c04bd36887d240505399524cdcaecb",
+   "note": "reduced to public fields"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/runs.jsonl": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: run records",
+   "sha256_original": "eab8227ad7d7fbf04274f52c5cad9ee53392759f697379eeaa03c5b5902aa498",
+   "sha256_copy": "1304cfdbceb987fd38bd9bd6d3b1cea4222020cc0882fd1943383ff2fa50c5ed",
+   "note": "fields reduced"
+  },
+  "routing_threshold.json": {
+   "source": "dispatcher source (one constant)",
+   "sha256_original": "e6aa84836a2b7b5ede9d9b61a3a48c4e06b59d34b941e5aa95aeda49f1d21252",
+   "sha256_copy": "6eb60a8fcd1740be3a44adc8767a75a46163a90218ff03ce32504753145a536f",
+   "note": "one constant extracted"
+  },
+  "memory.json": {
+   "source": "compact-representation design note",
+   "sha256_original": "8b55c18391b10c255a5eaac24a04c1945e03779f5d70787b70f3d2f82886fc44",
+   "sha256_copy": "215e703135371fabd19a35ed9668267ff77f3d1e0ea284403f719edbc39e2732",
+   "note": "measured figures extracted"
+  },
+  "gset.jsonl": {
+   "source": "benchmark-night G-set runs",
+   "sha256_original": "b3dc3840038af5c13acf1fc82edd0887f2c907b3c4507561af27591482d0c4d4",
+   "sha256_copy": "bfa8119f7617239e07bfa9119c8bf227d8c1a66152ab1c8e314ef78da3d6cd99"
+  },
+  "tests.json": {
+   "source": "benchmark-night test summary",
+   "sha256_original": "ddc3363c8babebf48e9a74326d45885209d2af4a55aa99c6b61bebc4d40d00a2",
+   "sha256_copy": "e66358947da8902dbdb405bb13d8544536d7366953c5a10b5b161ab26692f485",
+   "note": "component labels -> roles"
+  },
+  "inventory/alpha-ledger.jsonl": {
+   "source": "derived by scripts/inventory.py from the run records and witness indexes",
+   "sha256_original": "2c8b68a2efdc769c1c75f739b144b9e04e2f46113b2d9c85eb287a289c85a276",
+   "sha256_copy": "2c8b68a2efdc769c1c75f739b144b9e04e2f46113b2d9c85eb287a289c85a276",
+   "note": "labels redacted"
+  },
+  "inventory/families.json": {
+   "source": "derived by scripts/inventory.py from the run records and witness indexes",
+   "sha256_original": "94da16984c77acc8fe64cd50fdf6bf05196155be358f0b5dc4d7a5bf1721fd3c",
+   "sha256_copy": "94da16984c77acc8fe64cd50fdf6bf05196155be358f0b5dc4d7a5bf1721fd3c",
+   "note": "labels redacted"
+  },
+  "inventory/inventory_summary.json": {
+   "source": "derived by scripts/inventory.py from the run records and witness indexes",
+   "sha256_original": "b4f03270c43d84709c14fbb9be5518d7f694bb6e34b7cab22115920d8ff9b536",
+   "sha256_copy": "b4f03270c43d84709c14fbb9be5518d7f694bb6e34b7cab22115920d8ff9b536",
+   "note": "labels redacted"
+  },
+  "inventory/oracle.json": {
+   "source": "derived by scripts/inventory.py from the run records and witness indexes",
+   "sha256_original": "3546992d6a02c0b307b107fff9c948f32c8c73bf9b919980621f16ac25dec4b9",
+   "sha256_copy": "3546992d6a02c0b307b107fff9c948f32c8c73bf9b919980621f16ac25dec4b9",
+   "note": "labels redacted"
+  },
+  "inventory/primary-membership.json": {
+   "source": "derived by scripts/inventory.py from the run records and witness indexes",
+   "sha256_original": "6e5f28075c58e68aef7fa93746a9d2a4cf6c6f60691770f6d84b5bc9c5fd2299",
+   "sha256_copy": "6e5f28075c58e68aef7fa93746a9d2a4cf6c6f60691770f6d84b5bc9c5fd2299",
+   "note": "labels redacted"
+  },
+  "inventory/runs.csv": {
+   "source": "derived by scripts/inventory.py from the run records and witness indexes",
+   "sha256_original": "f895198978c45ad0ec9a231936dac2facc68f7ad46d4396215e19a6974012497",
+   "sha256_copy": "f895198978c45ad0ec9a231936dac2facc68f7ad46d4396215e19a6974012497",
+   "note": "labels redacted"
+  },
+  "inventory/sensitivity.json": {
+   "source": "derived by scripts/inventory.py from the run records and witness indexes",
+   "sha256_original": "11d6c0c0672ad254e1e7bfdf3744c86f324cf50c60787e053a154f16df190566",
+   "sha256_copy": "11d6c0c0672ad254e1e7bfdf3744c86f324cf50c60787e053a154f16df190566",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-23_night/witness_witnesses.jsonl": {
+   "source": "experiment 2026-12-23_night: witness index",
+   "sha256_original": "4b24ce1d36385a2633023e3c95fc954ad0271001828a7385716f0892d26f9ad2",
+   "sha256_copy": "f01365bd3f24fb2aadffc294306988f2f5a5cbd16511df7e7516d2c26333c5de",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-23_night/witness_graphs.json": {
+   "source": "experiment 2026-12-23_night: witness index",
+   "sha256_original": "98477d108fcd5d351717d60428b50d117663b8403865b065faebb624860bbf4d",
+   "sha256_copy": "98477d108fcd5d351717d60428b50d117663b8403865b065faebb624860bbf4d",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-23_followup/witness_witnesses.jsonl": {
+   "source": "experiment 2026-12-23_followup: witness index",
+   "sha256_original": "27e5a667fe2d93d06d949ffe35d5f64abf5a2741db5f87acd6bd2031e9a4543a",
+   "sha256_copy": "d2f5bdb152e91961220773621e9397ade0af20805193b6b779db969c7c30b95d",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-23_followup/witness_graphs.json": {
+   "source": "experiment 2026-12-23_followup: witness index",
+   "sha256_original": "d08f84934142f9f8d5e0661b580591ca04ae63c16503fc2876fd003138a86a39",
+   "sha256_copy": "d08f84934142f9f8d5e0661b580591ca04ae63c16503fc2876fd003138a86a39",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/witness_witnesses.jsonl": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: witness index",
+   "sha256_original": "0c731912167fa7247f2e27eda0d63ba365bb65d3811001cc825d27d20f4615aa",
+   "sha256_copy": "57ecbef95ecf9646f35ae8d4241f6a3832f273926cb062e7e98d86044e617bdc",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-24_annealer_vs_ensemble_small_dense/witness_graphs.json": {
+   "source": "experiment 2026-12-24_annealer_vs_ensemble_small_dense: witness index",
+   "sha256_original": "79666157cf95e281e79aad11a6ed5a2c7dddceb4f531abf286e55932fc8813df",
+   "sha256_copy": "79666157cf95e281e79aad11a6ed5a2c7dddceb4f531abf286e55932fc8813df",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-24_restart_small_dense/witness_witnesses.jsonl": {
+   "source": "experiment 2026-12-24_restart_small_dense: witness index",
+   "sha256_original": "d54d203f9c2fcaa54e3a23fe489cc523db03c43b2681b340f8ab9ca1476d655a",
+   "sha256_copy": "0c0cdf222faec7274a1e240051b922b09f6ec77a428e8cf97cc93532ebc94466",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-24_restart_small_dense/witness_graphs.json": {
+   "source": "experiment 2026-12-24_restart_small_dense: witness index",
+   "sha256_original": "79666157cf95e281e79aad11a6ed5a2c7dddceb4f531abf286e55932fc8813df",
+   "sha256_copy": "79666157cf95e281e79aad11a6ed5a2c7dddceb4f531abf286e55932fc8813df",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/witness_witnesses.jsonl": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: witness index",
+   "sha256_original": "1d7883add9e25d6ea3f40746960deb52d8f6325909bbc11efff57324bf2dcfe2",
+   "sha256_copy": "e2db7d820e8fd613f7c04d2f21c78dbf24b5c214b3d81e162624c826d9b9e4f6",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-24_annealer_boundary_classes/witness_graphs.json": {
+   "source": "experiment 2026-12-24_annealer_boundary_classes: witness index",
+   "sha256_original": "8d98b94fb09919095ed1b6279ac4e3fbe6a81f00de164e1fc7b9ac724a455479",
+   "sha256_copy": "8d98b94fb09919095ed1b6279ac4e3fbe6a81f00de164e1fc7b9ac724a455479",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/witness_witnesses.jsonl": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: witness index",
+   "sha256_original": "0c5129f3f1606a746b66490c6ae500773c86bd9590e9435ce9a722fe74021b4f",
+   "sha256_copy": "03645c2693c00fc0b9e1c8331ae03182af6b0ea012cbe581e4e7f14860cabb0e",
+   "note": "labels redacted"
+  },
+  "experiments/2026-12-25_annealer_ls_small_dense/witness_graphs.json": {
+   "source": "experiment 2026-12-25_annealer_ls_small_dense: witness index",
+   "sha256_original": "b27f9d3e1bc99f114642a71bbe4d0aa45d24727803f274ab88b76072e30cf892",
+   "sha256_copy": "b27f9d3e1bc99f114642a71bbe4d0aa45d24727803f274ab88b76072e30cf892",
+   "note": "labels redacted"
+  },
+  "telemetry.json": {
+   "source": "derived by scripts/telemetry_derive.py from the live instance's cycle log, shadow-scheduler decisions, Lean proof-helper ledger and self-evolution overrides, and from the self-patch broker's prospective control-plane ledger",
+   "sha256_original": "3b58e4ec8ae18d2445396ebf9909c2c5c7071810eb362850a5c90f92e773b5fd",
+   "sha256_copy": "3b58e4ec8ae18d2445396ebf9909c2c5c7071810eb362850a5c90f92e773b5fd",
+   "note": "counts only; no record text"
+  },
+  "lean_bench/meta.json": {
+   "source": "derived by scripts/lean_bench_meta.py from the harness manifest, frozen set, transparency-log bundle and the results file's creation time",
+   "sha256_original": "48bcaeeceb7e1d7ce5946b46da3cd8d4a085fed60019ef5385149d2ee8989894",
+   "sha256_copy": "48bcaeeceb7e1d7ce5946b46da3cd8d4a085fed60019ef5385149d2ee8989894",
+   "note": "no paths; the model is named by file name and digest"
+  },
+  "lean_bench/eval_analysis.json": {
+   "source": "sealed formal-proving evaluation (research harness)",
+   "sha256_original": "0219ec6e98250b7fb71998017bb6f25d1142e4a79294d9107699988dd867bdb7",
+   "sha256_copy": "0219ec6e98250b7fb71998017bb6f25d1142e4a79294d9107699988dd867bdb7",
+   "note": "produced by the harness's analyze_eval.py; paths redacted"
+  },
+  "lean_bench/results.jsonl": {
+   "source": "sealed formal-proving evaluation (research harness)",
+   "sha256_original": "ec2eae7f844d01e64e9cd16f4f2d8ea71cd59f99ba9c876cf44ae74b86cccbe8",
+   "sha256_copy": "ec2eae7f844d01e64e9cd16f4f2d8ea71cd59f99ba9c876cf44ae74b86cccbe8",
+   "note": "one row per task: digests of task, proof and receipt, outcome and timing of every attempt; no proof text"
+  },
+  "lean_bench/frozen_set.json": {
+   "source": "sealed formal-proving evaluation (research harness)",
+   "sha256_original": "88bbe4f7504573eaec821965408b52a0671b5a9290733fe7ed63c4d3dfb3915c",
+   "sha256_copy": "88bbe4f7504573eaec821965408b52a0671b5a9290733fe7ed63c4d3dfb3915c",
+   "note": "task identifiers of the frozen subsets with the selection rule"
+  },
+  "lean_bench/prereg_manifest.sigstore.json": {
+   "source": "sealed formal-proving evaluation (research harness)",
+   "sha256_original": "616d07f9f3a0d094ec76af9fbe5d7c0c9c88d95a8f42a48294f1ebbda2522e3b",
+   "sha256_copy": "616d07f9f3a0d094ec76af9fbe5d7c0c9c88d95a8f42a48294f1ebbda2522e3b",
+   "note": "transparency-log bundle of the harness manifest (verify with the pinned public key)"
+  }
+ }
+}

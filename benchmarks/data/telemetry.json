@@ -1,0 +1,74 @@
+{
+ "schema": "operational-telemetry/1",
+ "instance": "scholar",
+ "derived": "from records the loop already writes; the loop was not modified; counts are over the stated date ranges",
+ "loop_cycles": {
+  "count": 23804,
+  "abnormal": 1,
+  "first": "2026-12-13",
+  "last": "2026-12-26",
+  "source": "logs/cycles.jsonl"
+ },
+ "shadow_scheduler": {
+  "decisions": 2195,
+  "modes": {
+   "shadow": 2195
+  },
+  "divergences": 1813,
+  "would_deviate": 1813,
+  "first": "2026-12-25",
+  "last": "2026-12-26",
+  "meaning": "a divergence is an unequal proposal, not evidence the proposal was better; the executed plan was the fixed table in every cycle",
+  "source": "scheduler/decisions.jsonl"
+ },
+ "lean_proof_helper": {
+  "tactic_attempts": 56,
+  "attempt_outcomes": {
+   "timeout": 26,
+   "accomplished": 30
+  },
+  "claims_closed": 30,
+  "claims_abandoned": 2,
+  "rejected_attempts": 26,
+  "first": "2026-09-15",
+  "last": "2026-09-19",
+  "meaning": "attempts rejected before or by the checker (forbidden token, error, timeout, failed axiom audit) versus accepted; a closed claim had an accepted, axiom-audited proof",
+  "source": "lean_proofs.jsonl"
+ },
+ "self_improvement": {
+  "accepted_overrides_total": 85,
+  "last_updated": "2026-12-10",
+  "active_overrides": 0,
+  "meaning": "parameter overrides accepted by the paired A/B sandbox of the self-evolution module; no source-code patch is ever accepted by it",
+  "source": "self_improvement/config_overrides.json"
+ },
+ "not_recorded": [
+  "audited defects in older results (no ledger field yet)"
+ ],
+ "control_plane_ledger": {
+  "records": 2283,
+  "sessions": {
+   "unattended": 33
+  },
+  "unattributed_records": 0,
+  "events": {
+   "session_started": 33,
+   "shadow_decision": 2191,
+   "claim_rejected": 26,
+   "session_ended": 33
+  },
+  "events_by_supervision": {
+   "unattended": {
+    "session_started": 33,
+    "shadow_decision": 2191,
+    "claim_rejected": 26,
+    "session_ended": 33
+   }
+  },
+  "shadow_divergences": 1810,
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "meaning": "prospective ledger written by the self-patch broker: sessions stamped unattended or owner-supervised at the start; the agent's shadow decisions and rejected proof attempts are transcribed once each inside the unattended session; accepted patches and owner actions are recorded as they happen; the ledger is append-only with contiguous sequence numbers and identity deduplication",
+  "source": "control-plane ledger (self-patch broker)"
+ }
+}

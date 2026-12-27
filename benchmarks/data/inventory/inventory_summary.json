@@ -1,0 +1,127 @@
+{
+ "experiments": {
+  "E1": {
+   "public_id": "2026-12-23_night",
+   "records": 810,
+   "planned": 810,
+   "status_counts": {
+    "valid": 805,
+    "timeout": 5
+   },
+   "primary_records": 540,
+   "diagnostic_records": 270,
+   "diagnostic_counts": {
+    "independent members/timeout": 3,
+    "independent members/valid": 267
+   },
+   "analysis_sha256": "01ddbe34c23a924ef322b7bf81f68743a7cf6022ca79a39a437aaf9a67d3d1b9",
+   "verify_sha256": "84bc827c8c283f2e01213c4ee8f0812bc4a67dbe60346e0db69773000af31bac",
+   "witnesses": 805,
+   "witness_bytes": 185198780,
+   "witness_cuts_agree": 805
+  },
+  "E2": {
+   "public_id": "2026-12-23_followup",
+   "records": 360,
+   "planned": 360,
+   "status_counts": {
+    "valid": 360
+   },
+   "primary_records": 360,
+   "diagnostic_records": 0,
+   "diagnostic_counts": {},
+   "analysis_sha256": "9a3c55d6769d8635bbb2ceb3a07462757c780f74c8ab4b38fc0d11bae42238b2",
+   "verify_sha256": "62e4bc1d31016e2e125e92ede59269d8cfa7716b07c845381ed9d9b95a1140a2",
+   "witnesses": 360,
+   "witness_bytes": 4448520,
+   "witness_cuts_agree": 360
+  },
+  "E3": {
+   "public_id": "2026-12-24_annealer_vs_ensemble_small_dense",
+   "records": 480,
+   "planned": 480,
+   "status_counts": {
+    "valid": 480
+   },
+   "primary_records": 480,
+   "diagnostic_records": 0,
+   "diagnostic_counts": {},
+   "analysis_sha256": "5914476e1d67cba6d4635490e683d91acd8bd5bede97abebec6c4034f98c8cab",
+   "verify_sha256": "20dadb4303d685a891aaea89855e64c9791fff68cac1c8debf32ccba085cbeaf",
+   "witnesses": 480,
+   "witness_bytes": 101800,
+   "witness_cuts_agree": 480
+  },
+  "E4": {
+   "public_id": "2026-12-24_restart_small_dense",
+   "records": 240,
+   "planned": 240,
+   "status_counts": {
+    "valid": 240
+   },
+   "primary_records": 240,
+   "diagnostic_records": 0,
+   "diagnostic_counts": {},
+   "analysis_sha256": "60bbbc6f045a0370a7b80fcb7c26782c829db33811cf4120abcfda9d57f84d36",
+   "verify_sha256": "d0af2268cd1ed9b1c594554594c870880e106629932a4a162a9a734267b72ae3",
+   "witnesses": 240,
+   "witness_bytes": 50900,
+   "witness_cuts_agree": 240
+  },
+  "E5": {
+   "public_id": "2026-12-24_annealer_boundary_classes",
+   "records": 400,
+   "planned": 400,
+   "status_counts": {
+    "valid": 400
+   },
+   "primary_records": 400,
+   "diagnostic_records": 0,
+   "diagnostic_counts": {},
+   "analysis_sha256": "a435435472385f749c4f74126deaff954153c9df77e7ce3556dbde7de10aa375",
+   "verify_sha256": null,
+   "witnesses": 400,
+   "witness_bytes": 8219600,
+   "witness_cuts_agree": 400
+  },
+  "E6": {
+   "public_id": "2026-12-25_annealer_ls_small_dense",
+   "records": 720,
+   "planned": 720,
+   "status_counts": {
+    "valid": 720
+   },
+   "primary_records": 720,
+   "diagnostic_records": 0,
+   "diagnostic_counts": {},
+   "analysis_sha256": "da13b844bd207ff7b2b822478a62ddbb6d3a84476855dc579a22b40d7cbb51c4",
+   "verify_sha256": "5fb170fde4dcdbf205dda1a1ba3899c4f7705be567cf0311a394738d0666836d",
+   "witnesses": 720,
+   "witness_bytes": 157199,
+   "witness_cuts_agree": 720
+  }
+ },
+ "unshipped_graph_bytes": 6378283145,
+ "schema": "nr-supplementary-inventory/1",
+ "physical_runs": 3010,
+ "primary_runs": 2740,
+ "diagnostic_runs": 270,
+ "status_counts": {
+  "valid": 3005,
+  "timeout": 5
+ },
+ "alpha_allocations_by_scope": {
+  "E1": "2 x 0.05 (one family each, within-family Holm)",
+  "E2": "1 x 0.05 (one family each, within-family Holm)",
+  "E3": "1 x 0.05 (one family each, within-family Holm)",
+  "E4": "1 x 0.05 (one family each, within-family Holm)",
+  "E5": "1 x 0.05 (one family each, within-family Holm)",
+  "E6": "1 x 0.05 (one family each, within-family Holm)"
+ },
+ "alpha_status": "author-held-only: preregistered in the repository before the runs; digests held by the authors, no external timestamp",
+ "witnesses_total": 3005,
+ "witness_bytes_total": 198176799,
+ "primary_analysis": "unchanged; ANALYSIS.md files are inputs, never recomputed",
+ "sensitivity_estimand": "graph-level mean of paired (U_B \u2212 U_A) with U = cut / absolute edge mass; one-sided for B > A; not the preregistered estimand",
+ "deadline_v2": "an arm that did not complete validly within the deadline scores U = 0 for that pair; the stratum is not aborted"
+}

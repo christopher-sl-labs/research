@@ -1,0 +1,7 @@
+{
+ "meaning": "published best-known cut values for the G-set instances quoted beside the programme's 60-second runs; a reference point, not a claim of a record",
+ "instances": {
+  "G22": {"best_known": 13359, "source": "G-set best-known values as tabulated in the breakout local search literature (Benlic and Hao, 2013)"},
+  "G55": {"best_known": 10299, "source": "G-set best-known values as tabulated in the breakout local search literature (Benlic and Hao, 2013)"}
+ }
+}

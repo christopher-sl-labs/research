@@ -1,0 +1,405 @@
+{
+ "E1": [
+  {
+   "stratum": "1048576/30",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble",
+    "independent members"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "1048576/5",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble",
+    "independent members"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "262144/30",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble",
+    "independent members"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "262144/5",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble",
+    "independent members"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "4194304/30",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble",
+    "independent members"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "4194304/5",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble",
+    "independent members"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  }
+ ],
+ "E2": [
+  {
+   "stratum": "131072/30",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "131072/5",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "65536/30",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "65536/5",
+   "graphs": 15,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  }
+ ],
+ "E3": [
+  {
+   "stratum": "10",
+   "graphs": 12,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0132,
+   "graphs_with_gain": 11,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "60",
+   "graphs": 12,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0062,
+   "graphs_with_gain": 8,
+   "clears_margin_0_05pct": false
+  }
+ ],
+ "E4": [],
+ "E5": [
+  {
+   "stratum": "er4/262144/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "er4/65536/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg10/262144/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg10/65536/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg3/262144/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg3/65536/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg4pm1/262144/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg4pm1/65536/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg6/262144/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "reg6/65536/30",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0,
+   "graphs_with_gain": 0,
+   "clears_margin_0_05pct": false
+  }
+ ],
+ "E6": [
+  {
+   "stratum": "sd1000/10.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.007,
+   "graphs_with_gain": 5,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd1000/60.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0065,
+   "graphs_with_gain": 6,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd1000pm1/10.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.008,
+   "graphs_with_gain": 4,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd1000pm1/60.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.006,
+   "graphs_with_gain": 6,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd2000/10.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0088,
+   "graphs_with_gain": 7,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd2000/60.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.003,
+   "graphs_with_gain": 3,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd2000pm1/10.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0053,
+   "graphs_with_gain": 4,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd2000pm1/60.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0058,
+   "graphs_with_gain": 6,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd800/10.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0154,
+   "graphs_with_gain": 7,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd800/60.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0068,
+   "graphs_with_gain": 6,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd800pm1/10.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.0274,
+   "graphs_with_gain": 6,
+   "clears_margin_0_05pct": false
+  },
+  {
+   "stratum": "sd800pm1/60.0",
+   "graphs": 10,
+   "arms": [
+    "annealer",
+    "annealer_ls",
+    "ensemble"
+   ],
+   "oracle_gain_pct_of_mass": 0.007,
+   "graphs_with_gain": 5,
+   "clears_margin_0_05pct": false
+  }
+ ]
+}

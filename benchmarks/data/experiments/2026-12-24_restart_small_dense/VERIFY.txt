@@ -1,0 +1,7 @@
+prereg_verify 2026-12-24_restart_small_dense (research/paired_exp/results/2026-12-24_restart_small_dense)
+  records 240 of 240 planned, valid 240
+  graphs verified 12 of 12 sealed
+  partitions recounted 240, agreeing with the recorded cut 240
+  engine_sha256: unchanged = false
+  engine_binary_sha256: unchanged = false
+  result: verified (0 failure(s))

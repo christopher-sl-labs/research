@@ -1,0 +1,7 @@
+prereg_verify 2026-12-24_annealer_vs_ensemble_small_dense (research/paired_exp/results/2026-12-24_annealer_vs_ensemble_small_dense)
+  records 480 of 480 planned, valid 480
+  graphs verified 12 of 12 sealed
+  partitions recounted 480, agreeing with the recorded cut 480
+  engine_sha256: unchanged = false
+  engine_binary_sha256: unchanged = true
+  result: verified (0 failure(s))

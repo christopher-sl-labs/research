@@ -1,0 +1,7 @@
+prereg_verify 2026-12-23_followup (research/paired_exp/results/2026-12-23_followup)
+  records 360 of 360 planned, valid 360
+  graphs verified 76 of 76 sealed
+  partitions recounted 360, agreeing with the recorded cut 360
+  engine_sha256: unchanged = false
+  engine_binary_sha256: unchanged = false
+  result: verified (0 failure(s))

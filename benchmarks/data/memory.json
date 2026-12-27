@@ -1,0 +1,23 @@
+{
+ "ladder": [
+  {
+   "vertices": 1048576,
+   "before_mib": 588,
+   "after_mib": 92
+  },
+  {
+   "vertices": 4194304,
+   "before_mib": 2248,
+   "after_mib": 182
+  }
+ ],
+ "n26": {
+  "vertices": 67108864,
+  "degree": 4,
+  "peak_rss_mib": 2583,
+  "bytes_per_vertex": 40,
+  "wall_s": 28.5,
+  "budget_s": 30
+ },
+ "meaning": "single-process peak RSS of the annealer on 4-regular graphs; 'before' = the experiment binary before the compact representation, 'after' = with it and the solve-path fixes"
+}
