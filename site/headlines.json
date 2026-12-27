@@ -48,5 +48,10 @@
     "title": "Confinement-scale gaps for SU(N), every N",
     "text": "Volume-uniform spectral gaps for the SU(N) lattice gauge Hamiltonian at strong coupling for **every N ≥ 3**, in a window uniform at fixed 't Hooft coupling, with constants checked in Lean 4; a partition-function finite-size test certified for Z₂ gauge theory in three and four dimensions.",
     "folder": "2026-12-19-strong-coupling-spectral-gaps-and-confinement-for-su-n"
+  },
+  {
+    "title": "Negative energy, bounded sharply",
+    "text": "The optimal constant in the Lorentzian-sampled quantum energy inequality for the massless scalar field in four dimensions, certified in ball arithmetic to **3.78447371559×10⁻⁴** (about 0.283 of the Fewster–Eveson constant and one twenty-fifth of the Ford–Roman constant), extended to every Hadamard state; companion records bound the Gaussian and compactly supported samplings and the massive field at 52 masses.",
+    "folder": "2026-12-26-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the"
   }
 ]

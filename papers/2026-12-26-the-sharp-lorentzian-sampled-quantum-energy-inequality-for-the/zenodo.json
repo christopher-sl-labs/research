@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.25671295",
+ "record": 25671296,
+ "version": "1.0.0",
+ "publication_date": "2026-12-26",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "sharp_qei.pdf",
+   "size": 452592,
+   "checksum": "md5:0163324a1bddac051e46c14d104433a2",
+   "url": "https://zenodo.org/api/records/25671296/files/sharp_qei.pdf/content"
+  },
+  {
+   "key": "zenodo_sharpqei_v1.0.0_2026-12-26.zip",
+   "size": 18713978,
+   "checksum": "md5:ab661411404be302d32ded6960f88bab",
+   "url": "https://zenodo.org/api/records/25671296/files/zenodo_sharpqei_v1.0.0_2026-12-26.zip/content"
+  },
+  {
+   "key": "README.md",
+   "size": 2922,
+   "checksum": "md5:7c0b45ddbd124429212a0cc347d22479",
+   "url": "https://zenodo.org/api/records/25671296/files/README.md/content"
+  },
+  {
+   "key": "zenodo_sharpqei_v1.0.0_2026-12-26.zip.sha256",
+   "size": 104,
+   "checksum": "md5:ef3a1842aaeea9cec21161822511de61",
+   "url": "https://zenodo.org/api/records/25671296/files/zenodo_sharpqei_v1.0.0_2026-12-26.zip.sha256/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 958,
+   "checksum": "md5:7fe632960c47181f02c22947df729c0b",
+   "url": "https://zenodo.org/api/records/25671296/files/LICENSE.md/content"
+  }
+ ]
+}

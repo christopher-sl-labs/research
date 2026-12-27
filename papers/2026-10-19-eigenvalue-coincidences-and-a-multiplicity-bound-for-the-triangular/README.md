@@ -1,6 +1,6 @@
 # Eigenvalue coincidences and a multiplicity bound for the triangular-lattice discrete torus (computer-assisted classification)
 
-**Gregory J. Ward, Bryan W. Daugherty, Shawn M. Ryan** · first published 2026-10-19 · version 1.0 · [10.5281/zenodo.23437270](https://doi.org/10.5281/zenodo.23437270) · CC BY-NC 4.0
+**Gregory J. Ward, Bryan W. Daugherty, Shawn M. Ryan** · first published 2026-10-19 · version 1.1 · [10.5281/zenodo.23437270](https://doi.org/10.5281/zenodo.23437270) · CC BY-NC 4.0
 
 [Paper (PDF)](paper.pdf) · [Zenodo record](https://doi.org/10.5281/zenodo.23437270)
 
@@ -27,9 +27,9 @@ tools/verify.sh papers/2026-10-19-eigenvalue-coincidences-and-a-multiplicity-bou
 
 | File | Size | Checksum |
 |---|---|---|
-| `triangular-torus.sha256` | 0.0 MB | `md5:0080c22bf3c262132f57560353912551` |
-| `triangular-torus.pdf` | 0.3 MB | `md5:b9be9386b1a62edce01878f42ef9e2c9` |
-| `triangular-torus.zip` | 1.9 MB | `md5:6d7030e205aa88aeffbe027bd81f5775` |
+| `triangular-torus.sha256` | 0.0 MB | `md5:c746a5deede05e7116cc4715990f6ea1` |
+| `triangular-torus.zip` | 1.9 MB | `md5:5bc7be18b76e1bd8d28be8b95d1924ec` |
+| `triangular-torus.pdf` | 0.3 MB | `md5:20897da80691c9f4e7fa2779280fe0f3` |
 
 ## Cite
 

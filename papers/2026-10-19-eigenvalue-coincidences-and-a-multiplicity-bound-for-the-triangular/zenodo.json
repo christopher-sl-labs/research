@@ -1,8 +1,8 @@
 {
  "concept_doi": "10.5281/zenodo.23437270",
- "record": 23437271,
- "version": "1.0",
- "publication_date": "2026-10-19",
+ "record": 25511751,
+ "version": "1.1",
+ "publication_date": "2026-12-25",
  "license": "cc-by-nc-4.0",
  "creators": [
   "Ward, Gregory J.",
@@ -13,20 +13,20 @@
   {
    "key": "triangular-torus.sha256",
    "size": 174,
-   "checksum": "md5:0080c22bf3c262132f57560353912551",
-   "url": "https://zenodo.org/api/records/23437271/files/triangular-torus.sha256/content"
-  },
-  {
-   "key": "triangular-torus.pdf",
-   "size": 278697,
-   "checksum": "md5:b9be9386b1a62edce01878f42ef9e2c9",
-   "url": "https://zenodo.org/api/records/23437271/files/triangular-torus.pdf/content"
+   "checksum": "md5:c746a5deede05e7116cc4715990f6ea1",
+   "url": "https://zenodo.org/api/records/25511751/files/triangular-torus.sha256/content"
   },
   {
    "key": "triangular-torus.zip",
-   "size": 2025463,
-   "checksum": "md5:6d7030e205aa88aeffbe027bd81f5775",
-   "url": "https://zenodo.org/api/records/23437271/files/triangular-torus.zip/content"
+   "size": 2025914,
+   "checksum": "md5:5bc7be18b76e1bd8d28be8b95d1924ec",
+   "url": "https://zenodo.org/api/records/25511751/files/triangular-torus.zip/content"
+  },
+  {
+   "key": "triangular-torus.pdf",
+   "size": 277936,
+   "checksum": "md5:20897da80691c9f4e7fa2779280fe0f3",
+   "url": "https://zenodo.org/api/records/25511751/files/triangular-torus.pdf/content"
   }
  ]
 }
