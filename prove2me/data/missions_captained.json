@@ -1,0 +1,318 @@
+[
+ {
+  "id": "b6067dd6-c557-4716-99a5-a6d5e9829860",
+  "url": "https://prove2.me/missions/b6067dd6-c557-4716-99a5-a6d5e9829860",
+  "name": "Sharp diagonal Hlawka constant: cutoff 32",
+  "created_at": "2026-10-16",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "OpenProblem",
+  "goals": [
+   {
+    "theorem_id": "6e8430ce-7c32-4b82-9a1b-d7fcd67fdeb3",
+    "theorem_name": "HlawkaSchatten.DiagonalConstruction.campaign_cutoff32",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 0,
+  "milestones_linked": 0
+ },
+ {
+  "id": "f11b5e95-fe51-44ca-9a05-c068cc790c12",
+  "url": "https://prove2.me/missions/f11b5e95-fe51-44ca-9a05-c068cc790c12",
+  "name": "Explicit Littlewood bounds under the 7/8 zero-free half-plane",
+  "created_at": "2026-10-16",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "2d1a57d1-6f7a-49e9-ac5b-c96941121ac8",
+    "theorem_name": "QRHLittlewood.littlewood_lower",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 4,
+  "milestones_linked": 4
+ },
+ {
+  "id": "af474778-1de4-4c6b-9bea-74dc2f6d3c2f",
+  "url": "https://prove2.me/missions/af474778-1de4-4c6b-9bea-74dc2f6d3c2f",
+  "name": "R(5,5) \u2265 43 via GF(p) Polynomial Seeding",
+  "created_at": "2026-10-18",
+  "status": "Open",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "1051ed5e-ef29-48bd-a258-0c1bc3e96c24",
+    "theorem_name": "Ramsey55.ramsey_lower_bound",
+    "status": "Open"
+   }
+  ],
+  "milestones_total": 0,
+  "milestones_linked": 0
+ },
+ {
+  "id": "1333be07-90ee-4f1a-a639-7e0f76c1504d",
+  "url": "https://prove2.me/missions/1333be07-90ee-4f1a-a639-7e0f76c1504d",
+  "name": "Zero-Core Theorem for Ramsey R(5,5)",
+  "created_at": "2026-10-19",
+  "status": "Open",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "b8385b18-db51-4a6c-9c58-4a1523099d62",
+    "theorem_name": "zero_core_theorem",
+    "status": "Open"
+   }
+  ],
+  "milestones_total": 0,
+  "milestones_linked": 0
+ },
+ {
+  "id": "78a5c15a-054f-4c80-8ebc-39b4790a23ce",
+  "url": "https://prove2.me/missions/78a5c15a-054f-4c80-8ebc-39b4790a23ce",
+  "name": "Kernel-evaluated lower bounds for small Ramsey numbers, including $R(5,5) > 42$",
+  "created_at": "2026-11-24",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "3106d624-7cd5-47e9-82d5-4f2d325aa83d",
+    "theorem_name": "KernelRamsey.bound_r55",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 6,
+  "milestones_linked": 6
+ },
+ {
+  "id": "bbb43b5b-7a27-4109-bee7-f925ef6e894e",
+  "url": "https://prove2.me/missions/bbb43b5b-7a27-4109-bee7-f925ef6e894e",
+  "name": "Strong-Coupling Spectral Gaps and Confinement for $SU(N)$ Lattice Gauge Hamiltonians",
+  "created_at": "2026-12-19",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "c11f3def-4830-5335-ac3a-1f55604699a7",
+    "theorem_name": "YM.VacuumBarriersAllN.second_order_all_n",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "974c9ed5-1f01-5630-b9ce-b8de0aa040b5",
+    "theorem_name": "YM.VacuumBarriersAllN.second_order_all_n_all_d",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "df6d726a-a9f3-5186-b8aa-dc7525ac0ad6",
+    "theorem_name": "YM.VacuumBarriersAllN.spectral_all_d",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "e7c45a31-d06a-5907-b2dc-79ed6d378319",
+    "theorem_name": "YM.VacuumBarriersAllN.cluster_d3_b",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 4,
+  "milestones_linked": 4
+ },
+ {
+  "id": "76aff707-9064-42e0-8dd0-df93ceb3cd3b",
+  "url": "https://prove2.me/missions/76aff707-9064-42e0-8dd0-df93ceb3cd3b",
+  "name": "A Partition-Function Finite-Size Criterion for Transfer-Matrix Gaps in Lattice Gauge Theory",
+  "created_at": "2026-12-20",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "ab9c0410-cf97-547e-8155-b3a1fd0bf578",
+    "theorem_name": "FiniteSizeCriterion.scalar_L1",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "b7723706-02c1-55a4-9d58-438a5a160a52",
+    "theorem_name": "FiniteSizeCriterion.recursion_constants",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "5083f45b-9a29-57e3-9728-2a4ac71853e3",
+    "theorem_name": "FiniteSizeCriterion.sharp_step",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "12435527-df62-508c-912e-1642edc72b44",
+    "theorem_name": "FiniteSizeCriterion.theoremE_scalar",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 8,
+  "milestones_linked": 8
+ },
+ {
+  "id": "759b9f20-a7b4-40f4-a457-1b8633dbcccf",
+  "url": "https://prove2.me/missions/759b9f20-a7b4-40f4-a457-1b8633dbcccf",
+  "name": "Energy conditions of a positive-energy warp shell: symmetry reduction, static layer and cell certificates",
+  "created_at": "2026-12-22",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "0f8e7958-0d3c-51c4-bdbb-b4c3223e8776",
+    "theorem_name": "SlipstreamSim.Cov.shell_reduction",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "1d5fae87-b9ae-5849-b640-5f30ab2e66e6",
+    "theorem_name": "SlipstreamSim.Cov.static_layer",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "b4089d61-4b13-5e01-887b-73744ac70e2a",
+    "theorem_name": "SlipstreamSim.BoxAudit.cell_sound",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "00f5d0ae-e6d8-54aa-ae12-abb29cbda5e4",
+    "theorem_name": "SlipstreamSim.BoxAudit.tcell_sound",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "2f1a0afc-9d0c-5b74-a4a2-93717dda388e",
+    "theorem_name": "SlipstreamSim.Coverage.cover_of_ok",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 9,
+  "milestones_linked": 9
+ },
+ {
+  "id": "b94a5ced-c6ef-4eac-8f80-bc03e1cc2176",
+  "url": "https://prove2.me/missions/b94a5ced-c6ef-4eac-8f80-bc03e1cc2176",
+  "name": "The exact joint mean-energy and energy-variance quantum speed limit at arbitrary fidelity",
+  "created_at": "2026-12-23",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "648a8eb1-5fe8-5a88-8d6c-cfca9c94993f",
+    "theorem_name": "QSL.joint_speed_limit",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "bced8829-2fb0-55db-a64c-7575200c5ef2",
+    "theorem_name": "QSL.boundary_layer",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "4083a7a6-1619-558f-a1c0-d797137e0fa8",
+    "theorem_name": "QSL.third_moment_asymptotics",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "de760a8a-a5da-5df2-8bbd-1a85f46be56d",
+    "theorem_name": "QSL.third_moment_attainment",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "6e96c666-1148-5155-ad7c-a4c8b0d21917",
+    "theorem_name": "QSL.gapped_unreachable",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 22,
+  "milestones_linked": 22
+ },
+ {
+  "id": "99b6089d-ec6b-496b-a6ab-6afde1f85dd5",
+  "url": "https://prove2.me/missions/99b6089d-ec6b-496b-a6ab-6afde1f85dd5",
+  "name": "The sharp Lorentzian-sampled quantum energy inequality for the massless scalar field in four dimensions",
+  "created_at": "2026-12-27",
+  "status": "Proved",
+  "visibility": "public",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "82f17138-54ec-5e28-a2f3-2ca24cd75335",
+    "theorem_name": "SharpQEI.kernel_factorization",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "f48cfc94-8ee9-5ab4-b364-b5e634db77cd",
+    "theorem_name": "SharpQEI.trace_ge_half_trace_norm",
+    "status": "Proved"
+   },
+   {
+    "theorem_id": "52c95293-2f0b-5744-a296-01ff4a5a9c58",
+    "theorem_name": "SharpQEI.frame_identity",
+    "status": "Proved"
+   }
+  ],
+  "milestones_total": 0,
+  "milestones_linked": 0
+ },
+ {
+  "id": "0c136528-7be8-40e1-ac79-73bcf83c4b8a",
+  "url": "https://prove2.me/missions/0c136528-7be8-40e1-ac79-73bcf83c4b8a",
+  "name": "Certified brackets for the sharp four-dimensional quantum energy inequality with Gaussian and compactly supported sampling",
+  "created_at": "2026-12-27",
+  "status": "Open",
+  "visibility": "private",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "4b215526-e0d2-58e6-8a0c-84b80b23c018",
+    "theorem_name": "SamplingsQEI.trace_le_nuclear",
+    "status": "Open"
+   },
+   {
+    "theorem_id": "c9a2e3ae-54c1-5786-beee-6b2be4e0028c",
+    "theorem_name": "SamplingsQEI.gaussian_moment_recursion",
+    "status": "Open"
+   },
+   {
+    "theorem_id": "152b0b5a-fc8b-5e05-b4f5-77a50f3ea997",
+    "theorem_name": "SamplingsQEI.laguerre_envelope_decay",
+    "status": "Open"
+   }
+  ],
+  "milestones_total": 0,
+  "milestones_linked": 0
+ },
+ {
+  "id": "124ee342-0ae6-4518-99b2-dc82fb6db6ed",
+  "url": "https://prove2.me/missions/124ee342-0ae6-4518-99b2-dc82fb6db6ed",
+  "name": "The sharp Lorentzian-sampled quantum energy inequality for the massive scalar field in four dimensions",
+  "created_at": "2026-12-27",
+  "status": "Open",
+  "visibility": "private",
+  "mission_type": "ResearchPaper",
+  "goals": [
+   {
+    "theorem_id": "2d2392e7-cbac-5500-ad45-b806f5dff9e6",
+    "theorem_name": "MassiveQEI.envelope_grid",
+    "status": "Open"
+   },
+   {
+    "theorem_id": "880f8941-beef-5258-9269-ebad6663cd63",
+    "theorem_name": "MassiveQEI.det_block",
+    "status": "Open"
+   },
+   {
+    "theorem_id": "ddc401a3-983a-57f6-8a59-137594c851da",
+    "theorem_name": "MassiveQEI.integral_log_one_add_sq_div",
+    "status": "Open"
+   }
+  ],
+  "milestones_total": 0,
+  "milestones_linked": 0
+ }
+]

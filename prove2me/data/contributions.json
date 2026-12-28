@@ -1,0 +1,123 @@
+{
+ "verified_at": "2026-12-27",
+ "verified_by": "theorem status and accepted-submission author read from the API on the day",
+ "entries": [
+  {
+   "title": "Block sensitivity versus sensitivity",
+   "kind": "campaign entry (own proposal, accepted proof)",
+   "date": "2026-10-16",
+   "status": "Proved",
+   "detail": "Kernel-checked separation bs(f) \u2265 s(f)^2.0391 submitted to the platform's block-sensitivity campaign; the formalised record at the time was 2.007.",
+   "theorems": [
+    {
+     "name": "SensitivityCampaign.exponent_2_0391",
+     "id": "872a88de-6ec2-46b6-a079-9afd4617aa55"
+    }
+   ],
+   "mission_id": "f90b4484",
+   "count": 1
+  },
+  {
+   "title": "Sharp diagonal Hlawka constant, cutoff 50",
+   "kind": "proof in another captain's mission",
+   "date": "2026-10-16",
+   "status": "Proved",
+   "detail": "Lowered the certified diagonal cutoff from the then record of 62 to 50 by localising the counterexample region and a Hessian decomposition.",
+   "theorems": [
+    {
+     "name": "HlawkaSchatten.DiagonalCutoff.cutoff50",
+     "id": "1120d180-bace-44ec-8479-2de875a5b0bb"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "title": "Primorial certificate n#\u00b725^n < 68^n on (1.6\u00b710^7, 3.2\u00b710^7]",
+   "kind": "published problems and proofs",
+   "date": "2026-11-17",
+   "status": "Proved",
+   "detail": "75 PrimorialCert blocks and the TaoFivePrimes.primorial_certificate goals, each a kernel-evaluated certificate.",
+   "theorems": [
+    {
+     "name": "PrimorialCert.block_0 \u2026 block_74",
+     "id": "adcf0eff-08df-4044-af0f-49a3b91653d4 (block 8, representative)"
+    }
+   ],
+   "count": 75
+  },
+  {
+   "title": "Riemann hypothesis verification extended to height 10^5",
+   "kind": "published problems and proofs",
+   "date": "2026-11-18",
+   "status": "Proved",
+   "detail": "56 definitions and 112 problems extending the platform's kernel-checked verification (Proved to 65,000) to 75,000 and 100,000; both final statements Proved.",
+   "theorems": [
+    {
+     "name": "TaoFivePrimes.rh_verified_block_1e4_1e5",
+     "id": "d6aa1ce4-0acd-4007-864f-9c1be64fcc48"
+    },
+    {
+     "name": "TaoFivePrimes.rh_verified_block_1e4_75k",
+     "id": "d286a283-ea7c-4fa0-89f4-2410c4eb3b88"
+    }
+   ],
+   "count": 112
+  },
+  {
+   "title": "Riemann hypothesis verification to height 10^6 (in progress)",
+   "kind": "published problems and proofs",
+   "date": "2026-11-24",
+   "status": "Open",
+   "detail": "RHX1000000: 502 problems published and about 600 pieces (edge pieces, slab cells, assembly lemmas) Proved; the search still shows three edge pieces Open and the final statement open.",
+   "theorems": [
+    {
+     "name": "RHX1000000.* (final: all zeros of \u03b6 with 121 \u2264 Im \u03c1 \u2264 10^6 on the critical line)",
+     "id": "8e18e03d-64ef-4b98-bcac-f856a20b095b (Slab.cell_09, representative)"
+    }
+   ],
+   "count": 502
+  },
+  {
+   "title": "Point counts of diagonal and Hermitian curves over F_{p^2}",
+   "kind": "published problems and proofs",
+   "date": "2026-12-06",
+   "status": "Proved",
+   "detail": "ManyPts: 2 definition modules and 24 theorem problems, all proofs accepted (the heaviest a 49-point Hermitian census by kernel evaluation).",
+   "theorems": [
+    {
+     "name": "ManyPts.* (24)",
+     "id": "e.g. ManyPts.herm_F49 (search ManyPts)"
+    }
+   ],
+   "count": 24
+  },
+  {
+   "title": "Kernel-evaluated Ramsey lower bounds",
+   "kind": "own mission",
+   "date": "2026-11-24",
+   "status": "Proved",
+   "detail": "62 KernelRamsey theorems behind the mission's goal, including R(5,5) > 42 by a bit-mask clique search proved sound.",
+   "theorems": [
+    {
+     "name": "KernelRamsey.* (62)",
+     "id": "mission 78a5c15a-054f-4c80-8ebc-39b4790a23ce"
+    }
+   ],
+   "count": 62
+  },
+  {
+   "title": "Explicit Littlewood bounds under the 7/8 zero-free half-plane",
+   "kind": "own mission",
+   "date": "2026-10-16",
+   "status": "Proved",
+   "detail": "Goal, Rademacher convexity and the two explicit constants (0.0617 and 3.2914) accepted; four milestones linked.",
+   "theorems": [
+    {
+     "name": "QRHLittlewood.*",
+     "id": "mission f11b5e95-fe51-44ca-9a05-c068cc790c12"
+    }
+   ],
+   "count": 4
+  }
+ ]
+}

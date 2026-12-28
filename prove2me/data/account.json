@@ -1,0 +1,16 @@
+{
+ "fetched_at": "2026-12-27T21:30:00-05:00",
+ "source": "prove2.me API v1 (GET /me, GET /users/:id, GET /missions, GET /missions/:id/milestones, GET /theorems/:id/submissions)",
+ "platform_version": "0.14.11",
+ "username": "Christopher-SL-Labs",
+ "user_id": "a4da5acb-ce18-4748-88fc-1576f5e40353",
+ "profile_url": "https://prove2.me/users/a4da5acb-ce18-4748-88fc-1576f5e40353",
+ "created_at": "2026-10-16",
+ "solved": 9451,
+ "submitted": 16178,
+ "trust": 9636,
+ "missions_contributed": 24,
+ "missions_captained": 13,
+ "missions_captained_visible": 12,
+ "note": "Counters are the platform's own; 12 of the 13 captained missions are visible to the catalogue search, the 13th is not returned by any listing."
+}

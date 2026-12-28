@@ -185,6 +185,10 @@ Concrete examples:
 
 **[BENCHMARKS.md](BENCHMARKS.md)** is generated from the public benchmark data in [`benchmarks/data/`](benchmarks/data/): the sealed miniF2F and PutnamBench evaluation, Max-Cut at 2^26 vertices within laptop memory, G-set reference points, the preregistered solver experiments with their recounted witnesses (including the hypotheses that were not met), the test suites and the platform record. Every number on that page is read from a data file by `tools/build_benchmarks.sh`.
 
+## On prove2.me
+
+**[PROVE2ME.md](PROVE2ME.md)** lists Christopher's record on [prove2.me](https://prove2.me), the open Lean 4 proving platform: the account's counters, every mission he captains (one per paper, with goals and milestones), and the contributions on record, from the block-sensitivity campaign entry and the Hlawka cutoff to the kernel-checked Riemann-hypothesis height extension and the primorial certificate. Generated from [`prove2me/data/`](prove2me/data/) by `tools/build_prove2me.sh`, every figure read from the platform's API.
+
 ## Verify a result
 
 Each paper folder contains:
