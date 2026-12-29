@@ -7,15 +7,15 @@
 ### The papers of the Christopher programme, each one checkable with a single command.
 
 [![Independent replay](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fchristopher-sl-labs%2Fresearch%2Fmain%2Fstatus%2Fbadge.json)](STATUS.md)
-![47 preprints](https://img.shields.io/badge/preprints-47-111)
+![49 preprints](https://img.shields.io/badge/preprints-49-111)
 ![Lean 4](https://img.shields.io/badge/kernel--checked-Lean%204-111)
 ![Zenodo](https://img.shields.io/badge/archive-Zenodo%20DOIs-111)
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>47</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>49</h2>preprints<br/><sub>September–December 2026</sub></td>
 <td align="center" width="25%"><h2>31</h2>with Lean 4<br/>kernel-checked components</td>
-<td align="center" width="25%"><h2>45</h2>with a replay<br/>or verification bundle</td>
+<td align="center" width="25%"><h2>47</h2>with a replay<br/>or verification bundle</td>
 <td align="center" width="25%"><h2>weekly</h2>independent replay<br/>on clean servers</td>
 </tr>
 </table>
@@ -157,7 +157,7 @@ The optimal constant in the Lorentzian-sampled quantum energy inequality for the
 </tr>
 </table>
 
-<div align="center"><b><a href="https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md">The full research record: all 47 results with their verification, scope and a milestone timeline →</a></b></div>
+<div align="center"><b><a href="https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md">The full research record: all 49 results with their verification, scope and a milestone timeline →</a></b></div>
 
 ## How these papers differ from a typical Lean paper
 
@@ -246,10 +246,11 @@ Every paper is also re-verified **weekly on GitHub's own clean servers**, outsid
 | 2026-10-15 | [Certified harmonic-measure barriers and explicit Littlewood bounds from zero-free regions (certificate release v1.0.0)](papers/2026-10-15-certified-harmonic-measure-barriers-and-explicit-littlewood-bounds-from/) | [PDF](papers/2026-10-15-certified-harmonic-measure-barriers-and-explicit-littlewood-bounds-from/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23400115) | CC BY-NC 4.0 |
 | 2026-10-07 | [CERT-002: Certified Bounds on the Logarithm of the Monster Group Order](papers/2026-10-07-cert-002-certified-bounds-on-the-logarithm-of-the/) | [PDF](papers/2026-10-07-cert-002-certified-bounds-on-the-logarithm-of-the/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23217444) | CC BY 4.0 |
 
-### <img src="assets/area_ramsey.jpg" width="36" align="center" alt=""> Combinatorics and Ramsey theory (3)
+### <img src="assets/area_ramsey.jpg" width="36" align="center" alt=""> Combinatorics and Ramsey theory (4)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
+| 2026-12-29 | [Carries and the Limits of Recursive Bimagic Balance](papers/2026-12-29-carries-and-the-limits-of-recursive-bimagic-balance/) | [PDF](papers/2026-12-29-carries-and-the-limits-of-recursive-bimagic-balance/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25749422) | CC BY-NC 4.0 |
 | 2026-11-24 | [Kernel-Evaluated Ramsey Bounds in Lean 4](papers/2026-11-24-kernel-evaluated-ramsey-bounds-in-lean-4/) | [PDF](papers/2026-11-24-kernel-evaluated-ramsey-bounds-in-lean-4/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24505784) | CC BY-NC 4.0 |
 | 2026-10-19 | [Eigenvalue coincidences and a multiplicity bound for the triangular-lattice discrete torus (computer-assisted classification)](papers/2026-10-19-eigenvalue-coincidences-and-a-multiplicity-bound-for-the-triangular/) | [PDF](papers/2026-10-19-eigenvalue-coincidences-and-a-multiplicity-bound-for-the-triangular/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.23437270) | CC BY-NC 4.0 |
 | 2026-09-24 | [Minimum degree five in a hypothetical (3,10)-graph of order 40](papers/2026-09-24-minimum-degree-five-in-a-hypothetical-3-10-graph/) | [PDF](papers/2026-09-24-minimum-degree-five-in-a-hypothetical-3-10-graph/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.22945441) | CC BY 4.0 |
@@ -262,10 +263,11 @@ Every paper is also re-verified **weekly on GitHub's own clean servers**, outsid
 | 2026-11-25 | [Khrapchenko's Formula-Size Bound in Lean 4](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/) | [PDF](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24543149) | CC BY-NC 4.0 |
 | 2026-11-25 | [Two Constant-Language Witnesses and the Inclusion of P in EXPTIME for Platform Definitions in Lean 4](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/) | [PDF](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24545081) | CC BY-NC 4.0 |
 
-### <img src="assets/area_hubbard.jpg" width="36" align="center" alt=""> Mathematical physics and lattice models (14)
+### <img src="assets/area_hubbard.jpg" width="36" align="center" alt=""> Mathematical physics and lattice models (15)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
+| 2026-12-29 | [Exact Extremal Hessians and Quantitative Stability for a Finite SU(2) Gauge-Decimation Model](papers/2026-12-29-exact-extremal-hessians-and-quantitative-stability-for-a-finite/) | [PDF](papers/2026-12-29-exact-extremal-hessians-and-quantitative-stability-for-a-finite/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25629707) | CC BY-NC 4.0 |
 | 2026-12-27 | [The Sharp Lorentzian-Sampled Quantum Energy Inequality for the Massive Scalar Field in Four Dimensions](papers/2026-12-27-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/) | [PDF](papers/2026-12-27-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25693230) | CC BY-NC 4.0 |
 | 2026-12-26 | [Certified Brackets for the Sharp Four-Dimensional Quantum Energy Inequality with Gaussian and Compactly Supported Sampling](papers/2026-12-26-certified-brackets-for-the-sharp-four-dimensional-quantum-energy/) | [PDF](papers/2026-12-26-certified-brackets-for-the-sharp-four-dimensional-quantum-energy/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25686430) | CC BY-NC 4.0 |
 | 2026-12-26 | [The Sharp Lorentzian-Sampled Quantum Energy Inequality for the Massless Scalar Field in Four Dimensions](papers/2026-12-26-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/) | [PDF](papers/2026-12-26-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25671295) | CC BY-NC 4.0 |

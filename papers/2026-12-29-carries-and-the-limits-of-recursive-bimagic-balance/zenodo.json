@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.25749422",
+ "record": 25749423,
+ "version": "1.0",
+ "publication_date": "2026-12-29",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Ward, Gregory J.",
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn M."
+ ],
+ "files": [
+  {
+   "key": "carries.sha256",
+   "size": 169,
+   "checksum": "md5:3ad3eb68fcfbdd975ee3919253996fe8",
+   "url": "https://zenodo.org/api/records/25749423/files/carries.sha256/content"
+  },
+  {
+   "key": "carries-package-v1.0.zip",
+   "size": 523979,
+   "checksum": "md5:fb91bb2814fb35cd6b2c642d65ee63e8",
+   "url": "https://zenodo.org/api/records/25749423/files/carries-package-v1.0.zip/content"
+  },
+  {
+   "key": "carries.pdf",
+   "size": 437813,
+   "checksum": "md5:dafe61d232ddf71708546f936a0b6b59",
+   "url": "https://zenodo.org/api/records/25749423/files/carries.pdf/content"
+  }
+ ]
+}

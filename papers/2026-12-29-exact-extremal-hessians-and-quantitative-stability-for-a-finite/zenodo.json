@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.25629707",
+ "record": 25629708,
+ "version": "1.0",
+ "publication_date": "2026-12-29",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Ward, Gregory J.",
+  "Daugherty, Bryan W.",
+  "Ryan, Shawn M."
+ ],
+ "files": [
+  {
+   "key": "su2-cube-paper.pdf",
+   "size": 329997,
+   "checksum": "md5:602da84d72f20fb66b6590a87825f864",
+   "url": "https://zenodo.org/api/records/25629708/files/su2-cube-paper.pdf/content"
+  },
+  {
+   "key": "su2-cube.sha256",
+   "size": 180,
+   "checksum": "md5:204e9fa22d8f8f81430ef37f777de1ef",
+   "url": "https://zenodo.org/api/records/25629708/files/su2-cube.sha256/content"
+  },
+  {
+   "key": "su2-cube-v1.0-2026-12-29.zip",
+   "size": 364491,
+   "checksum": "md5:02fce9f4199f6823339acc5657c75aac",
+   "url": "https://zenodo.org/api/records/25629708/files/su2-cube-v1.0-2026-12-29.zip/content"
+  }
+ ]
+}

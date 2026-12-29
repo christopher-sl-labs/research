@@ -1,5 +1,47 @@
 [
   {
+    "folder": "2026-12-29-exact-extremal-hessians-and-quantitative-stability-for-a-finite",
+    "title": "Exact Extremal Hessians and Quantitative Stability for a Finite SU(2) Gauge-Decimation Model",
+    "result": "For one isolated cube of a linear-weight SU(2) lattice gauge model at coupling 0 < a ≤ 1/40, the operator norm of the ordered Hessian R(B) of the decimated effective potential satisfies ‖R(B)‖ ≤ 6(c(a) − h(a)) − 0.14·a⁴·S(B) with c = a²/(4(1 − a²)), so the supremum 6(c − h) is attained exactly on the alternating orbit. At alternating configurations the cube's Hessian is exactly a positive multiple h(a) of the cube Laplacian.",
+    "verification": "Exact integration of the closed cube surface and a maximising-vector perturbation lemma, proved in the text; every numerical constant and the polynomial identities checked in exact rational arithmetic; pre-registration, programs and run logs accompany the paper",
+    "scope": "One isolated cube, linear weights, 0 < a ≤ 1/40; not interacting cubes, larger closed surfaces, Wilson (exponential) weights, infinite volume or the continuum; says nothing about the Yang–Mills mass gap problem",
+    "area": "Mathematical physics and lattice models",
+    "date": "2026-12-29",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.25629707",
+    "record": 25629708,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Ward, Gregory J.",
+      "Daugherty, Bryan W.",
+      "Ryan, Shawn M."
+    ],
+    "pdf_kb": 322,
+    "bundle_bytes": 694668,
+    "files": 3
+  },
+  {
+    "folder": "2026-12-29-carries-and-the-limits-of-recursive-bimagic-balance",
+    "title": "Carries and the Limits of Recursive Bimagic Balance",
+    "result": "For the family of squares of order 8ᵏ read from the binary digits of an affine map over Z/2ᵏ, the largest possible share of bimagic aligned 8×8 blocks is determined exactly for every k ≥ 1; it decreases to 3/5, and no square of the family with k ≥ 2 has all of its aligned blocks bimagic. For 2 ≤ k ≤ 12 a square of the family is bimagic exactly when a cancellation between two pairs of rows holds separately at each binary level. The family is counted exactly at orders 8, 64 and 512.",
+    "verification": "Upper bound by a finite Fourier expansion and Hölder's inequality, attained by one fixed integer rule; two steps of the main proof are finite computer checks; programs, recorded outputs and a claims ledger with checksums accompany the paper",
+    "scope": "The affine digit family only; the classification of bimagic squares of order 8 into 136,244 classes is Gaspalou's, not the authors'; the prior-art discussion lists the works the authors could not read in the original",
+    "area": "Combinatorics and Ramsey theory",
+    "date": "2026-12-29",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.25749422",
+    "record": 25749423,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Ward, Gregory J.",
+      "Daugherty, Bryan W.",
+      "Ryan, Shawn M."
+    ],
+    "pdf_kb": 427,
+    "bundle_bytes": 961961,
+    "files": 3
+  },
+  {
     "folder": "2026-12-27-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the",
     "title": "The Sharp Lorentzian-Sampled Quantum Energy Inequality for the Massive Scalar Field in Four Dimensions",
     "result": "The sharp constant C*(μ), μ = mτ, of the Lorentzian-sampled quantum energy inequality for the massive scalar field in four dimensions: the bottom of the spectrum of a quadratic Hamiltonian with two correlated pairing vectors, given by an explicit logarithmic-determinant integral; proved for every Hadamard state, shown sharp, and continuous and strictly decreasing in μ. Ball arithmetic encloses C*(μ) at 52 masses in (0, 5] with relative width at most 1.3×10⁻⁵ (for example 1.66833154×10⁻⁴ ≤ C*(1/2) ≤ 1.66834512×10⁻⁴); with monotonicity these bound C*(μ) at every μ in [0, 5]. The data are consistent with decay like e^(−4μ), against the e^(−2μ) of the Fewster–Eveson bound.",
@@ -44,22 +86,22 @@
   {
     "folder": "2026-12-26-certified-brackets-for-the-sharp-four-dimensional-quantum-energy",
     "title": "Certified Brackets for the Sharp Four-Dimensional Quantum Energy Inequality with Gaussian and Compactly Supported Sampling",
-    "result": "Certified two-sided bounds on the sharp constant C_f of the four-dimensional quantum energy inequality for two sampling functions whose pairing kernels have infinite rank: the Gaussian, 2.1728204353×10⁻³ ≤ C_G ≤ 2.1728204383×10⁻³ (C_G/C_FE ∈ [0.4574907334, 0.4574907341]), and the compactly supported cos³² window, 3.61081055 ≤ C_cos³² ≤ 3.61085128 (ratio to C_FE in [0.467188, 0.467194]).",
+    "result": "Certified two-sided bounds on the sharp constant C_f of the four-dimensional quantum energy inequality for two sampling functions whose pairing kernels have infinite rank: the Gaussian, 2.1728204353×10⁻³ ≤ C_G ≤ 2.1728204383×10⁻³ (C_G/C_FE ∈ [0.4574907334, 0.4574907341]), and the compactly supported cos³² window, 3.61081087 ≤ C_cos³² ≤ 3.61081236 (ratio to C_FE in [0.467188, 0.467189]). Version 1.1.0 adds a proof that the frame and Laguerre trial hierarchies converge to the sharp constant (no rate is proved) and narrows the cos³² bracket from a relative width of 1.1×10⁻⁵ to 4.1×10⁻⁷.",
     "verification": "Lower bounds from explicit finite-mode squeezed states (Hadamard states); upper bounds from the Fewster–Eveson sum-of-squares identity projected onto finitely many Laguerre functions and evaluated exactly with the canonical uncertainty relation; every quadrature and truncation error enclosed in ball arithmetic (Arb)",
     "scope": "Free massless minimally coupled scalar field in four-dimensional Minkowski spacetime, static worldline, the two named sampling functions; for Gaussian sampling the upper bound holds as a cutoff limit inferior when the sampled energy is not absolutely integrable",
     "area": "Mathematical physics and lattice models",
-    "date": "2026-12-26",
-    "version": "1.0.0",
+    "date": "2026-12-28",
+    "version": "1.1.0",
     "doi": "10.5281/zenodo.25686430",
-    "record": 25686431,
+    "record": 25717346,
     "license": "cc-by-nc-4.0",
     "creators": [
       "Daugherty, Bryan W.",
       "Ward, Gregory",
       "Ryan, Shawn"
     ],
-    "pdf_kb": 465,
-    "bundle_bytes": 31830289,
+    "pdf_kb": 523,
+    "bundle_bytes": 45136681,
     "files": 5
   },
   {
