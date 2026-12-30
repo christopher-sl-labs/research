@@ -1,8 +1,8 @@
 {
  "concept_doi": "10.5281/zenodo.25686430",
- "record": 25717346,
- "version": "1.1.0",
- "publication_date": "2026-12-28",
+ "record": 25772920,
+ "version": "1.2.0",
+ "publication_date": "2026-12-29",
  "license": "cc-by-nc-4.0",
  "creators": [
   "Daugherty, Bryan W.",
@@ -11,34 +11,34 @@
  ],
  "files": [
   {
-   "key": "zenodo_qeisamplings_v1.1.0_2026-12-27.zip.sha256",
-   "size": 109,
-   "checksum": "md5:68fbcd6655dcaac1a3140d7af34dd561",
-   "url": "https://zenodo.org/api/records/25717346/files/zenodo_qeisamplings_v1.1.0_2026-12-27.zip.sha256/content"
-  },
-  {
    "key": "LICENSE.md",
    "size": 958,
    "checksum": "md5:7fe632960c47181f02c22947df729c0b",
-   "url": "https://zenodo.org/api/records/25717346/files/LICENSE.md/content"
+   "url": "https://zenodo.org/api/records/25772920/files/LICENSE.md/content"
+  },
+  {
+   "key": "zenodo_qeisamplings_v1.2.0_2026-12-28.zip",
+   "size": 48896956,
+   "checksum": "md5:51f8afcc6231f7962581eb13969db8ea",
+   "url": "https://zenodo.org/api/records/25772920/files/zenodo_qeisamplings_v1.2.0_2026-12-28.zip/content"
   },
   {
    "key": "qei_samplings.pdf",
-   "size": 536039,
-   "checksum": "md5:ad10a6ad9dc0769375f527c8a0906692",
-   "url": "https://zenodo.org/api/records/25717346/files/qei_samplings.pdf/content"
+   "size": 536034,
+   "checksum": "md5:975bb7441a92edb92fa9eda6f84f1d3c",
+   "url": "https://zenodo.org/api/records/25772920/files/qei_samplings.pdf/content"
+  },
+  {
+   "key": "zenodo_qeisamplings_v1.2.0_2026-12-28.zip.sha256",
+   "size": 108,
+   "checksum": "md5:a8b6956a33df37a6e240eea09271683f",
+   "url": "https://zenodo.org/api/records/25772920/files/zenodo_qeisamplings_v1.2.0_2026-12-28.zip.sha256/content"
   },
   {
    "key": "README.md",
    "size": 3138,
-   "checksum": "md5:aa738a6fb6dead8920e3d3b335de81b4",
-   "url": "https://zenodo.org/api/records/25717346/files/README.md/content"
-  },
-  {
-   "key": "zenodo_qeisamplings_v1.1.0_2026-12-27.zip",
-   "size": 44596437,
-   "checksum": "md5:97e286c71d3aaef42e1e704bfd44cb0e",
-   "url": "https://zenodo.org/api/records/25717346/files/zenodo_qeisamplings_v1.1.0_2026-12-27.zip/content"
+   "checksum": "md5:df9121874f90cba9bde9f6cbfea031bc",
+   "url": "https://zenodo.org/api/records/25772920/files/README.md/content"
   }
  ]
 }

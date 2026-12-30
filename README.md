@@ -7,15 +7,15 @@
 ### The papers of the Christopher programme, each one checkable with a single command.
 
 [![Independent replay](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fchristopher-sl-labs%2Fresearch%2Fmain%2Fstatus%2Fbadge.json)](STATUS.md)
-![49 preprints](https://img.shields.io/badge/preprints-49-111)
+![51 preprints](https://img.shields.io/badge/preprints-51-111)
 ![Lean 4](https://img.shields.io/badge/kernel--checked-Lean%204-111)
 ![Zenodo](https://img.shields.io/badge/archive-Zenodo%20DOIs-111)
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>49</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>51</h2>preprints<br/><sub>September–December 2026</sub></td>
 <td align="center" width="25%"><h2>31</h2>with Lean 4<br/>kernel-checked components</td>
-<td align="center" width="25%"><h2>47</h2>with a replay<br/>or verification bundle</td>
+<td align="center" width="25%"><h2>49</h2>with a replay<br/>or verification bundle</td>
 <td align="center" width="25%"><h2>weekly</h2>independent replay<br/>on clean servers</td>
 </tr>
 </table>
@@ -157,7 +157,7 @@ The optimal constant in the Lorentzian-sampled quantum energy inequality for the
 </tr>
 </table>
 
-<div align="center"><b><a href="https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md">The full research record: all 49 results with their verification, scope and a milestone timeline →</a></b></div>
+<div align="center"><b><a href="https://github.com/christopher-sl-labs/christopher-sl-labs/blob/main/RESEARCH_RECORD.md">The full research record: all 51 results with their verification, scope and a milestone timeline →</a></b></div>
 
 ## How these papers differ from a typical Lean paper
 
@@ -263,14 +263,16 @@ Every paper is also re-verified **weekly on GitHub's own clean servers**, outsid
 | 2026-11-25 | [Khrapchenko's Formula-Size Bound in Lean 4](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/) | [PDF](papers/2026-11-25-khrapchenko-s-formula-size-bound-in-lean-4/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24543149) | CC BY-NC 4.0 |
 | 2026-11-25 | [Two Constant-Language Witnesses and the Inclusion of P in EXPTIME for Platform Definitions in Lean 4](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/) | [PDF](papers/2026-11-25-two-constant-language-witnesses-and-the-inclusion-of-p/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24545081) | CC BY-NC 4.0 |
 
-### <img src="assets/area_hubbard.jpg" width="36" align="center" alt=""> Mathematical physics and lattice models (15)
+### <img src="assets/area_hubbard.jpg" width="36" align="center" alt=""> Mathematical physics and lattice models (17)
 
 | Date | Paper | Links | Licence |
 |---|---|---|---|
+| 2026-12-29 | [Certified Brackets for the Sharp Gaussian-Sampled Quantum Energy Inequality for the Massive Scalar Field in Four Dimensions](papers/2026-12-29-certified-brackets-for-the-sharp-gaussian-sampled-quantum-energy/) | [PDF](papers/2026-12-29-certified-brackets-for-the-sharp-gaussian-sampled-quantum-energy/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25759836) | CC BY-NC 4.0 |
 | 2026-12-29 | [Exact Extremal Hessians and Quantitative Stability for a Finite SU(2) Gauge-Decimation Model](papers/2026-12-29-exact-extremal-hessians-and-quantitative-stability-for-a-finite/) | [PDF](papers/2026-12-29-exact-extremal-hessians-and-quantitative-stability-for-a-finite/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25629707) | CC BY-NC 4.0 |
 | 2026-12-27 | [The Sharp Lorentzian-Sampled Quantum Energy Inequality for the Massive Scalar Field in Four Dimensions](papers/2026-12-27-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/) | [PDF](papers/2026-12-27-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25693230) | CC BY-NC 4.0 |
 | 2026-12-26 | [Certified Brackets for the Sharp Four-Dimensional Quantum Energy Inequality with Gaussian and Compactly Supported Sampling](papers/2026-12-26-certified-brackets-for-the-sharp-four-dimensional-quantum-energy/) | [PDF](papers/2026-12-26-certified-brackets-for-the-sharp-four-dimensional-quantum-energy/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25686430) | CC BY-NC 4.0 |
 | 2026-12-26 | [The Sharp Lorentzian-Sampled Quantum Energy Inequality for the Massless Scalar Field in Four Dimensions](papers/2026-12-26-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/) | [PDF](papers/2026-12-26-the-sharp-lorentzian-sampled-quantum-energy-inequality-for-the/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25671295) | CC BY-NC 4.0 |
+| 2026-12-24 | [Transfer-Matrix Gaps at Every Coupling of an Interval for Lattice Gauge Theories with Finite Gauge Group](papers/2026-12-24-transfer-matrix-gaps-at-every-coupling-of-an-interval/) | [PDF](papers/2026-12-24-transfer-matrix-gaps-at-every-coupling-of-an-interval/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25757987) | CC BY-NC 4.0 |
 | 2026-12-20 | [Energy Conditions of a Positive-Energy Warp Shell, Certified at Every Point and for Every Observer](papers/2026-12-20-energy-conditions-of-a-positive-energy-warp-shell-certified/) | [PDF](papers/2026-12-20-energy-conditions-of-a-positive-energy-warp-shell-certified/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25456814) | CC BY-NC 4.0 |
 | 2026-12-20 | [Certified Adiabatic Preparation of the SU(N) Lattice Gauge Vacuum at Strong Coupling](papers/2026-12-20-certified-adiabatic-preparation-of-the-su-n-lattice-gauge/) | [PDF](papers/2026-12-20-certified-adiabatic-preparation-of-the-su-n-lattice-gauge/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25453948) | CC BY-NC 4.0 |
 | 2026-12-20 | [A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory](papers/2026-12-20-a-partition-function-finite-size-criterion-for-wilson-lattice/) | [PDF](papers/2026-12-20-a-partition-function-finite-size-criterion-for-wilson-lattice/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25452047) | CC BY-NC 4.0 |

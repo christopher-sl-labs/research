@@ -1,0 +1,44 @@
+{
+ "concept_doi": "10.5281/zenodo.25759836",
+ "record": 25759837,
+ "version": "1.0.0",
+ "publication_date": "2026-12-29",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Daugherty, Bryan W.",
+  "Ward, Gregory",
+  "Ryan, Shawn"
+ ],
+ "files": [
+  {
+   "key": "README.md",
+   "size": 3510,
+   "checksum": "md5:822669c258dfb3ad90f280b10561bc14",
+   "url": "https://zenodo.org/api/records/25759837/files/README.md/content"
+  },
+  {
+   "key": "qei_massive_gaussian.pdf",
+   "size": 527282,
+   "checksum": "md5:eafe21e1616a18f525614d7ace7629e3",
+   "url": "https://zenodo.org/api/records/25759837/files/qei_massive_gaussian.pdf/content"
+  },
+  {
+   "key": "zenodo_massgaussqei_v1.0.0_2026-12-29.zip.sha256",
+   "size": 108,
+   "checksum": "md5:e970148ef5842f075618ad16b2bd010f",
+   "url": "https://zenodo.org/api/records/25759837/files/zenodo_massgaussqei_v1.0.0_2026-12-29.zip.sha256/content"
+  },
+  {
+   "key": "LICENSE.md",
+   "size": 958,
+   "checksum": "md5:7fe632960c47181f02c22947df729c0b",
+   "url": "https://zenodo.org/api/records/25759837/files/LICENSE.md/content"
+  },
+  {
+   "key": "zenodo_massgaussqei_v1.0.0_2026-12-29.zip",
+   "size": 236133475,
+   "checksum": "md5:ca204d3943f41e2d5016a2af725e21bd",
+   "url": "https://zenodo.org/api/records/25759837/files/zenodo_massgaussqei_v1.0.0_2026-12-29.zip/content"
+  }
+ ]
+}

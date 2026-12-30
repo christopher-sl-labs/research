@@ -1,0 +1,26 @@
+{
+ "concept_doi": "10.5281/zenodo.25757987",
+ "record": 25757988,
+ "version": "1.0.0",
+ "publication_date": "2026-12-24",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  "Ryan, Shawn",
+  "Daugherty, Bryan W.",
+  "Ward, Gregory"
+ ],
+ "files": [
+  {
+   "key": "zenodo_ymci_v1.0.0_2026-12-24.zip",
+   "size": 393664,
+   "checksum": "md5:73cf21e092c75fd13fc716dbd1a531e0",
+   "url": "https://zenodo.org/api/records/25757988/files/zenodo_ymci_v1.0.0_2026-12-24.zip/content"
+  },
+  {
+   "key": "coupling_interval_gaps.pdf",
+   "size": 92256,
+   "checksum": "md5:9d6d2a44612a2d9f516e127a7fc38eb5",
+   "url": "https://zenodo.org/api/records/25757988/files/coupling_interval_gaps.pdf/content"
+  }
+ ]
+}

@@ -21,6 +21,27 @@
     "files": 3
   },
   {
+    "folder": "2026-12-29-certified-brackets-for-the-sharp-gaussian-sampled-quantum-energy",
+    "title": "Certified Brackets for the Sharp Gaussian-Sampled Quantum Energy Inequality for the Massive Scalar Field in Four Dimensions",
+    "result": "Certified brackets for the sharp constant C_G(μ), μ = mτ, of the Gaussian-sampled quantum energy inequality for the free massive scalar field in four dimensions, at 37 masses in [0, 5] with certified relative gaps from 1.0×10⁻⁵ to 3.2×10⁻¹; for example 1.6904543×10⁻⁴ ≤ C_F(1) ≤ C_G(1) ≤ 1.6905076×10⁻⁴. The vacuum-Fock variational constant C_F(μ) ≤ C_G(μ) is proved strictly decreasing on [0, ∞), which turns the certified masses into an envelope for C_F at every mass in between and a lower envelope for C_G.",
+    "verification": "Lower bounds from explicit finite-mode squeezed Hadamard states adapted to the mass threshold; upper bounds from the Fewster–Eveson sum-of-squares identity projected onto Laguerre frames with all cross terms kept; both sides in ball arithmetic (Arb) with every quadrature, truncation and tail error enclosed; each certificate stores the exact matrices it is re-verified from",
+    "scope": "Free minimally coupled massive scalar field in four-dimensional Minkowski spacetime, static worldline, Gaussian sampling; the analytic arguments are not machine-checked; the identification C_G = C_F, convergence of the hierarchies at positive mass and the large-mass asymptotics are not proved",
+    "area": "Mathematical physics and lattice models",
+    "date": "2026-12-29",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25759836",
+    "record": 25759837,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Daugherty, Bryan W.",
+      "Ward, Gregory",
+      "Ryan, Shawn"
+    ],
+    "pdf_kb": 514,
+    "bundle_bytes": 236665333,
+    "files": 5
+  },
+  {
     "folder": "2026-12-29-carries-and-the-limits-of-recursive-bimagic-balance",
     "title": "Carries and the Limits of Recursive Bimagic Balance",
     "result": "For the family of squares of order 8ᵏ read from the binary digits of an affine map over Z/2ᵏ, the largest possible share of bimagic aligned 8×8 blocks is determined exactly for every k ≥ 1; it decreases to 3/5, and no square of the family with k ≥ 2 has all of its aligned blocks bimagic. For 2 ≤ k ≤ 12 a square of the family is bimagic exactly when a cancellation between two pairs of rows holds separately at each binary level. The family is counted exactly at orders 8, 64 and 512.",
@@ -86,14 +107,14 @@
   {
     "folder": "2026-12-26-certified-brackets-for-the-sharp-four-dimensional-quantum-energy",
     "title": "Certified Brackets for the Sharp Four-Dimensional Quantum Energy Inequality with Gaussian and Compactly Supported Sampling",
-    "result": "Certified two-sided bounds on the sharp constant C_f of the four-dimensional quantum energy inequality for two sampling functions whose pairing kernels have infinite rank: the Gaussian, 2.1728204353×10⁻³ ≤ C_G ≤ 2.1728204383×10⁻³ (C_G/C_FE ∈ [0.4574907334, 0.4574907341]), and the compactly supported cos³² window, 3.61081087 ≤ C_cos³² ≤ 3.61081236 (ratio to C_FE in [0.467188, 0.467189]). Version 1.1.0 adds a proof that the frame and Laguerre trial hierarchies converge to the sharp constant (no rate is proved) and narrows the cos³² bracket from a relative width of 1.1×10⁻⁵ to 4.1×10⁻⁷.",
+    "result": "Certified two-sided bounds on the sharp constant C_f of the four-dimensional quantum energy inequality for two sampling functions whose pairing kernels have infinite rank: the Gaussian, 2.1728204353×10⁻³ ≤ C_G ≤ 2.1728204383×10⁻³ (C_G/C_FE ∈ [0.4574907334, 0.4574907341]), and the compactly supported cos³² window, 3.610810877508 ≤ C_cos³² ≤ 3.610811078866 (ratio to C_FE in [0.467188, 0.467189]). Version 1.1.0 added a proof that the frame and Laguerre trial hierarchies converge to the sharp constant (no rate is proved); version 1.2.0 narrows the cos³² bracket to a relative width of 5.6×10⁻⁸ (from 1.1×10⁻⁵ in version 1.0.0).",
     "verification": "Lower bounds from explicit finite-mode squeezed states (Hadamard states); upper bounds from the Fewster–Eveson sum-of-squares identity projected onto finitely many Laguerre functions and evaluated exactly with the canonical uncertainty relation; every quadrature and truncation error enclosed in ball arithmetic (Arb)",
     "scope": "Free massless minimally coupled scalar field in four-dimensional Minkowski spacetime, static worldline, the two named sampling functions; for Gaussian sampling the upper bound holds as a cutoff limit inferior when the sampled energy is not absolutely integrable",
     "area": "Mathematical physics and lattice models",
-    "date": "2026-12-28",
-    "version": "1.1.0",
+    "date": "2026-12-29",
+    "version": "1.2.0",
     "doi": "10.5281/zenodo.25686430",
-    "record": 25717346,
+    "record": 25772920,
     "license": "cc-by-nc-4.0",
     "creators": [
       "Daugherty, Bryan W.",
@@ -101,8 +122,29 @@
       "Ryan, Shawn"
     ],
     "pdf_kb": 523,
-    "bundle_bytes": 45136681,
+    "bundle_bytes": 49437194,
     "files": 5
+  },
+  {
+    "folder": "2026-12-24-transfer-matrix-gaps-at-every-coupling-of-an-interval",
+    "title": "Transfer-Matrix Gaps at Every Coupling of an Interval for Lattice Gauge Theories with Finite Gauge Group: paper and verification bundle v1.0.0",
+    "result": "An interpolation lemma turns finitely many certificates of a partition-function finite-size test into a certificate at every coupling of an interval. With it a transfer-matrix gap is certified, uniformly along dyadic cross-sections, for two three-dimensional lattice gauge theories: Z₂ at every β in [0, 0.5925] and the non-abelian group S₃ at every β in [0, 0.47349].",
+    "verification": "Recorded grid files checked by an interval-arithmetic checker; replay script in the bundle; companion to the finite-size criterion paper (10.5281/zenodo.25452047)",
+    "scope": "Fixed lattice spacing and finite gauge groups; nothing is claimed about the continuum limit",
+    "area": "Mathematical physics and lattice models",
+    "date": "2026-12-24",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25757987",
+    "record": 25757988,
+    "license": "cc-by-nc-4.0",
+    "creators": [
+      "Ryan, Shawn",
+      "Daugherty, Bryan W.",
+      "Ward, Gregory"
+    ],
+    "pdf_kb": 90,
+    "bundle_bytes": 485920,
+    "files": 2
   },
   {
     "folder": "2026-12-22-the-exact-joint-mean-energy-and-energy-variance-quantum",
