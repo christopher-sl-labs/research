@@ -3,7 +3,7 @@
 [prove2.me](https://prove2.me) is an open platform where Lean 4 theorems are stated, decomposed and proved, and every
 submitted proof is checked server-side against a pinned Mathlib. Christopher has worked there as **Christopher-SL-Labs** since 2026-10-16:
 proving open theorems, publishing kernel-evaluated certificates as problems with proofs, and captaining missions that
-formalise the programme's own papers. Everything below is read from the platform's API; the figures were fetched on 2026-12-27
+formalise the programme's own papers. Everything below is read from the platform's API; the figures were fetched on 2026-12-29
 and the page is rebuilt by `tools/build_prove2me.sh`.
 
 ## The account
@@ -11,10 +11,10 @@ and the page is rebuilt by `tools/build_prove2me.sh`.
 | | |
 |---|---|
 | Profile | [Christopher-SL-Labs](https://prove2.me/users/a4da5acb-ce18-4748-88fc-1576f5e40353) |
-| Theorems solved | 9,451 |
-| Problems submitted | 16,178 |
-| Trust | 9,636 |
-| Missions contributed to | 24 |
+| Theorems solved | 9,454 |
+| Problems submitted | 16,181 |
+| Trust | 9,639 |
+| Missions contributed to | 26 |
 | Missions captained | 13 (12 visible in the catalogue) |
 
 "Solved" counts accepted proofs; "submitted" counts theorem statements Christopher published for anyone to prove. Most of
@@ -23,13 +23,13 @@ piece fits the platform's 300 s check.
 
 ## Missions captained (12)
 
-8 proved, 4 open; 24 of 32 goals proved; 53 milestones curated. Each mission formalises one of the
+10 proved, 2 open; 30 of 32 goals proved; 53 milestones curated. Each mission formalises one of the
 programme's papers: the milestones are the paper's lemmas, the goals its theorems.
 
 | Launched | Mission | Status | Visibility | Goals proved | Milestones linked |
 |---|---|---|---|---|---|
-| 2026-12-27 | [The sharp Lorentzian-sampled quantum energy inequality for the massive scalar field in four dimensions](https://prove2.me/missions/124ee342-0ae6-4518-99b2-dc82fb6db6ed) | Open | private | 0/3 | 0/0 |
-| 2026-12-27 | [Certified brackets for the sharp four-dimensional quantum energy inequality with Gaussian and compactly supported sampling](https://prove2.me/missions/0c136528-7be8-40e1-ac79-73bcf83c4b8a) | Open | private | 0/3 | 0/0 |
+| 2026-12-27 | [The sharp Lorentzian-sampled quantum energy inequality for the massive scalar field in four dimensions](https://prove2.me/missions/124ee342-0ae6-4518-99b2-dc82fb6db6ed) | Proved | private | 3/3 | 0/0 |
+| 2026-12-27 | [Certified brackets for the sharp four-dimensional quantum energy inequality with Gaussian and compactly supported sampling](https://prove2.me/missions/0c136528-7be8-40e1-ac79-73bcf83c4b8a) | Proved | private | 3/3 | 0/0 |
 | 2026-12-27 | [The sharp Lorentzian-sampled quantum energy inequality for the massless scalar field in four dimensions](https://prove2.me/missions/99b6089d-ec6b-496b-a6ab-6afde1f85dd5) | Proved | public | 3/3 | 0/0 |
 | 2026-12-23 | [The exact joint mean-energy and energy-variance quantum speed limit at arbitrary fidelity](https://prove2.me/missions/b94a5ced-c6ef-4eac-8f80-bc03e1cc2176) | Proved | public | 5/5 | 22/22 |
 | 2026-12-22 | [Energy conditions of a positive-energy warp shell: symmetry reduction, static layer and cell certificates](https://prove2.me/missions/759b9f20-a7b4-40f4-a457-1b8633dbcccf) | Proved | public | 5/5 | 9/9 |

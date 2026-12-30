@@ -264,24 +264,24 @@
   "url": "https://prove2.me/missions/0c136528-7be8-40e1-ac79-73bcf83c4b8a",
   "name": "Certified brackets for the sharp four-dimensional quantum energy inequality with Gaussian and compactly supported sampling",
   "created_at": "2026-12-27",
-  "status": "Open",
+  "status": "Proved",
   "visibility": "private",
   "mission_type": "ResearchPaper",
   "goals": [
    {
     "theorem_id": "4b215526-e0d2-58e6-8a0c-84b80b23c018",
     "theorem_name": "SamplingsQEI.trace_le_nuclear",
-    "status": "Open"
+    "status": "Proved"
    },
    {
     "theorem_id": "c9a2e3ae-54c1-5786-beee-6b2be4e0028c",
     "theorem_name": "SamplingsQEI.gaussian_moment_recursion",
-    "status": "Open"
+    "status": "Proved"
    },
    {
     "theorem_id": "152b0b5a-fc8b-5e05-b4f5-77a50f3ea997",
     "theorem_name": "SamplingsQEI.laguerre_envelope_decay",
-    "status": "Open"
+    "status": "Proved"
    }
   ],
   "milestones_total": 0,
@@ -292,24 +292,24 @@
   "url": "https://prove2.me/missions/124ee342-0ae6-4518-99b2-dc82fb6db6ed",
   "name": "The sharp Lorentzian-sampled quantum energy inequality for the massive scalar field in four dimensions",
   "created_at": "2026-12-27",
-  "status": "Open",
+  "status": "Proved",
   "visibility": "private",
   "mission_type": "ResearchPaper",
   "goals": [
    {
     "theorem_id": "2d2392e7-cbac-5500-ad45-b806f5dff9e6",
     "theorem_name": "MassiveQEI.envelope_grid",
-    "status": "Open"
+    "status": "Proved"
    },
    {
     "theorem_id": "880f8941-beef-5258-9269-ebad6663cd63",
     "theorem_name": "MassiveQEI.det_block",
-    "status": "Open"
+    "status": "Proved"
    },
    {
     "theorem_id": "ddc401a3-983a-57f6-8a59-137594c851da",
     "theorem_name": "MassiveQEI.integral_log_one_add_sq_div",
-    "status": "Open"
+    "status": "Proved"
    }
   ],
   "milestones_total": 0,
